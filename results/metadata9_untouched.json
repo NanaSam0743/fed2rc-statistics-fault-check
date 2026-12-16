@@ -1,0 +1,1542 @@
+{
+ "archive_total": 128,
+ "used_counts": {
+  "large12": 12,
+  "development24": 24,
+  "confirmatory21": 21
+ },
+ "used_total": 57,
+ "used_unique": 57,
+ "used_not_in_archive": [],
+ "band_100_249": [
+  {
+   "ds": "ACSF1",
+   "n_train": 100,
+   "C": 10,
+   "class_counts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "n_train": 100,
+   "C": 2,
+   "class_counts": [
+    31,
+    69
+   ]
+  },
+  {
+   "ds": "FacesUCR",
+   "n_train": 200,
+   "C": 14,
+   "class_counts": [
+    13,
+    8,
+    4,
+    11,
+    33,
+    6,
+    12,
+    10,
+    22,
+    15,
+    13,
+    14,
+    27,
+    12
+   ]
+  },
+  {
+   "ds": "Fish",
+   "n_train": 175,
+   "C": 7,
+   "class_counts": [
+    26,
+    25,
+    28,
+    21,
+    22,
+    25,
+    28
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "n_train": 150,
+   "C": 2,
+   "class_counts": [
+    75,
+    75
+   ]
+  },
+  {
+   "ds": "GestureMidAirD1",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "ds": "GestureMidAirD2",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "ds": "GestureMidAirD3",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "ds": "GesturePebbleZ1",
+   "n_train": 132,
+   "C": 6,
+   "class_counts": [
+    21,
+    20,
+    22,
+    22,
+    25,
+    22
+   ]
+  },
+  {
+   "ds": "GesturePebbleZ2",
+   "n_train": 146,
+   "C": 6,
+   "class_counts": [
+    25,
+    23,
+    24,
+    24,
+    24,
+    26
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "n_train": 135,
+   "C": 2,
+   "class_counts": [
+    68,
+    67
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "n_train": 135,
+   "C": 2,
+   "class_counts": [
+    71,
+    64
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "n_train": 136,
+   "C": 2,
+   "class_counts": [
+    65,
+    71
+   ]
+  },
+  {
+   "ds": "Ham",
+   "n_train": 109,
+   "C": 2,
+   "class_counts": [
+    52,
+    57
+   ]
+  },
+  {
+   "ds": "Haptics",
+   "n_train": 155,
+   "C": 5,
+   "class_counts": [
+    18,
+    34,
+    34,
+    36,
+    33
+   ]
+  },
+  {
+   "ds": "InlineSkate",
+   "n_train": 100,
+   "C": 7,
+   "class_counts": [
+    9,
+    14,
+    18,
+    18,
+    16,
+    14,
+    11
+   ]
+  },
+  {
+   "ds": "InsectWingbeatSound",
+   "n_train": 220,
+   "C": 11,
+   "class_counts": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "ds": "MixedShapesSmallTrain",
+   "n_train": 100,
+   "C": 5,
+   "class_counts": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "ds": "OSULeaf",
+   "n_train": 200,
+   "C": 6,
+   "class_counts": [
+    34,
+    29,
+    33,
+    53,
+    36,
+    15
+   ]
+  },
+  {
+   "ds": "Phoneme",
+   "n_train": 214,
+   "C": 39,
+   "class_counts": [
+    4,
+    1,
+    7,
+    7,
+    4,
+    4,
+    3,
+    2,
+    11,
+    8,
+    2,
+    5,
+    10,
+    13,
+    7,
+    15,
+    2,
+    3,
+    1,
+    6,
+    11,
+    12,
+    24,
+    3,
+    15,
+    1,
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3,
+    5,
+    1,
+    8
+   ]
+  },
+  {
+   "ds": "PigAirwayPressure",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "ds": "PigArtPressure",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "ds": "PigCVP",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "ds": "Plane",
+   "n_train": 105,
+   "C": 7,
+   "class_counts": [
+    15,
+    14,
+    9,
+    16,
+    13,
+    18,
+    20
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "n_train": 180,
+   "C": 2,
+   "class_counts": [
+    90,
+    90
+   ]
+  },
+  {
+   "ds": "SmoothSubspace",
+   "n_train": 150,
+   "C": 3,
+   "class_counts": [
+    50,
+    50,
+    50
+   ]
+  },
+  {
+   "ds": "Trace",
+   "n_train": 100,
+   "C": 4,
+   "class_counts": [
+    26,
+    21,
+    22,
+    31
+   ]
+  },
+  {
+   "ds": "Worms",
+   "n_train": 181,
+   "C": 5,
+   "class_counts": [
+    76,
+    31,
+    25,
+    32,
+    17
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "n_train": 181,
+   "C": 2,
+   "class_counts": [
+    76,
+    105
+   ]
+  }
+ ],
+ "included": [
+  {
+   "ds": "ACSF1",
+   "n_train": 100,
+   "C": 10,
+   "class_counts": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "ds": "FacesUCR",
+   "n_train": 200,
+   "C": 14,
+   "class_counts": [
+    13,
+    8,
+    4,
+    11,
+    33,
+    6,
+    12,
+    10,
+    22,
+    15,
+    13,
+    14,
+    27,
+    12
+   ]
+  },
+  {
+   "ds": "Fish",
+   "n_train": 175,
+   "C": 7,
+   "class_counts": [
+    26,
+    25,
+    28,
+    21,
+    22,
+    25,
+    28
+   ]
+  },
+  {
+   "ds": "GesturePebbleZ1",
+   "n_train": 132,
+   "C": 6,
+   "class_counts": [
+    21,
+    20,
+    22,
+    22,
+    25,
+    22
+   ]
+  },
+  {
+   "ds": "GesturePebbleZ2",
+   "n_train": 146,
+   "C": 6,
+   "class_counts": [
+    25,
+    23,
+    24,
+    24,
+    24,
+    26
+   ]
+  },
+  {
+   "ds": "Haptics",
+   "n_train": 155,
+   "C": 5,
+   "class_counts": [
+    18,
+    34,
+    34,
+    36,
+    33
+   ]
+  },
+  {
+   "ds": "InlineSkate",
+   "n_train": 100,
+   "C": 7,
+   "class_counts": [
+    9,
+    14,
+    18,
+    18,
+    16,
+    14,
+    11
+   ]
+  },
+  {
+   "ds": "InsectWingbeatSound",
+   "n_train": 220,
+   "C": 11,
+   "class_counts": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "ds": "MixedShapesSmallTrain",
+   "n_train": 100,
+   "C": 5,
+   "class_counts": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "ds": "OSULeaf",
+   "n_train": 200,
+   "C": 6,
+   "class_counts": [
+    34,
+    29,
+    33,
+    53,
+    36,
+    15
+   ]
+  },
+  {
+   "ds": "Phoneme",
+   "n_train": 214,
+   "C": 39,
+   "class_counts": [
+    4,
+    1,
+    7,
+    7,
+    4,
+    4,
+    3,
+    2,
+    11,
+    8,
+    2,
+    5,
+    10,
+    13,
+    7,
+    15,
+    2,
+    3,
+    1,
+    6,
+    11,
+    12,
+    24,
+    3,
+    15,
+    1,
+    1,
+    2,
+    3,
+    2,
+    1,
+    2,
+    1,
+    3,
+    1,
+    3,
+    5,
+    1,
+    8
+   ]
+  },
+  {
+   "ds": "Plane",
+   "n_train": 105,
+   "C": 7,
+   "class_counts": [
+    15,
+    14,
+    9,
+    16,
+    13,
+    18,
+    20
+   ]
+  },
+  {
+   "ds": "SmoothSubspace",
+   "n_train": 150,
+   "C": 3,
+   "class_counts": [
+    50,
+    50,
+    50
+   ]
+  },
+  {
+   "ds": "Trace",
+   "n_train": 100,
+   "C": 4,
+   "class_counts": [
+    26,
+    21,
+    22,
+    31
+   ]
+  },
+  {
+   "ds": "Worms",
+   "n_train": 181,
+   "C": 5,
+   "class_counts": [
+    76,
+    31,
+    25,
+    32,
+    17
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "ds": "ECG200",
+   "n_train": 100,
+   "C": 2,
+   "class_counts": [
+    31,
+    69
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "severe"
+    },
+    {
+     "seed": 1,
+     "dist": "severe"
+    },
+    {
+     "seed": 2,
+     "dist": "severe"
+    },
+    {
+     "seed": 3,
+     "dist": "severe"
+    },
+    {
+     "seed": 4,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "n_train": 150,
+   "C": 2,
+   "class_counts": [
+    75,
+    75
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 3,
+     "dist": "severe"
+    },
+    {
+     "seed": 4,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "GestureMidAirD1",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    }
+   ]
+  },
+  {
+   "ds": "GestureMidAirD2",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    }
+   ]
+  },
+  {
+   "ds": "GestureMidAirD3",
+   "n_train": 208,
+   "C": 26,
+   "class_counts": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    }
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "n_train": 135,
+   "C": 2,
+   "class_counts": [
+    68,
+    67
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 2,
+     "dist": "severe"
+    },
+    {
+     "seed": 3,
+     "dist": "severe"
+    },
+    {
+     "seed": 4,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "n_train": 135,
+   "C": 2,
+   "class_counts": [
+    71,
+    64
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "severe"
+    },
+    {
+     "seed": 2,
+     "dist": "severe"
+    },
+    {
+     "seed": 3,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "n_train": 136,
+   "C": 2,
+   "class_counts": [
+    65,
+    71
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 2,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "Ham",
+   "n_train": 109,
+   "C": 2,
+   "class_counts": [
+    52,
+    57
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "severe"
+    },
+    {
+     "seed": 1,
+     "dist": "severe"
+    },
+    {
+     "seed": 2,
+     "dist": "severe"
+    },
+    {
+     "seed": 3,
+     "dist": "severe"
+    },
+    {
+     "seed": 4,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "PigAirwayPressure",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 0,
+     "dist": "noniid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "noniid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "noniid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "noniid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "noniid"
+    }
+   ]
+  },
+  {
+   "ds": "PigArtPressure",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 0,
+     "dist": "noniid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "noniid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "noniid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "noniid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "noniid"
+    }
+   ]
+  },
+  {
+   "ds": "PigCVP",
+   "n_train": 104,
+   "C": 52,
+   "class_counts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 0,
+     "dist": "iid"
+    },
+    {
+     "seed": 0,
+     "dist": "noniid"
+    },
+    {
+     "seed": 1,
+     "dist": "iid"
+    },
+    {
+     "seed": 1,
+     "dist": "noniid"
+    },
+    {
+     "seed": 2,
+     "dist": "iid"
+    },
+    {
+     "seed": 2,
+     "dist": "noniid"
+    },
+    {
+     "seed": 3,
+     "dist": "iid"
+    },
+    {
+     "seed": 3,
+     "dist": "noniid"
+    },
+    {
+     "seed": 4,
+     "dist": "iid"
+    },
+    {
+     "seed": 4,
+     "dist": "noniid"
+    }
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "n_train": 180,
+   "C": 2,
+   "class_counts": [
+    90,
+    90
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 2,
+     "dist": "severe"
+    },
+    {
+     "seed": 4,
+     "dist": "severe"
+    }
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "n_train": 181,
+   "C": 2,
+   "class_counts": [
+    76,
+    105
+   ],
+   "reason": "partition failed within 20000-attempt cap",
+   "failed_partitions": [
+    {
+     "seed": 1,
+     "dist": "severe"
+    },
+    {
+     "seed": 3,
+     "dist": "severe"
+    }
+   ]
+  }
+ ],
+ "included_names": [
+  "ACSF1",
+  "FacesUCR",
+  "Fish",
+  "GesturePebbleZ1",
+  "GesturePebbleZ2",
+  "Haptics",
+  "InlineSkate",
+  "InsectWingbeatSound",
+  "MixedShapesSmallTrain",
+  "OSULeaf",
+  "Phoneme",
+  "Plane",
+  "SmoothSubspace",
+  "Trace",
+  "Worms"
+ ],
+ "expected": [
+  "ACSF1",
+  "FacesUCR",
+  "Fish",
+  "GesturePebbleZ1",
+  "GesturePebbleZ2",
+  "Haptics",
+  "InlineSkate",
+  "InsectWingbeatSound",
+  "MixedShapesSmallTrain",
+  "OSULeaf",
+  "Phoneme",
+  "Plane",
+  "SmoothSubspace",
+  "Trace",
+  "Worms"
+ ],
+ "match": true
+}

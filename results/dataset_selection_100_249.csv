@@ -1,0 +1,30 @@
+dataset,n_train,classes,status,reason,failed_partitions
+ACSF1,100,10,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+ECG200,100,2,excluded,partition failed within 20000-attempt cap,seed0/severe;seed1/severe;seed2/severe;seed3/severe;seed4/severe
+FacesUCR,200,14,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+Fish,175,7,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+FreezerRegularTrain,150,2,excluded,partition failed within 20000-attempt cap,seed3/severe;seed4/severe
+GestureMidAirD1,208,26,excluded,partition failed within 20000-attempt cap,seed0/iid;seed1/iid;seed2/iid;seed3/iid;seed4/iid
+GestureMidAirD2,208,26,excluded,partition failed within 20000-attempt cap,seed0/iid;seed1/iid;seed2/iid;seed3/iid;seed4/iid
+GestureMidAirD3,208,26,excluded,partition failed within 20000-attempt cap,seed0/iid;seed1/iid;seed2/iid;seed3/iid;seed4/iid
+GesturePebbleZ1,132,6,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+GesturePebbleZ2,146,6,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+GunPointAgeSpan,135,2,excluded,partition failed within 20000-attempt cap,seed2/severe;seed3/severe;seed4/severe
+GunPointMaleVersusFemale,135,2,excluded,partition failed within 20000-attempt cap,seed0/severe;seed2/severe;seed3/severe
+GunPointOldVersusYoung,136,2,excluded,partition failed within 20000-attempt cap,seed2/severe
+Ham,109,2,excluded,partition failed within 20000-attempt cap,seed0/severe;seed1/severe;seed2/severe;seed3/severe;seed4/severe
+Haptics,155,5,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+InlineSkate,100,7,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+InsectWingbeatSound,220,11,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+MixedShapesSmallTrain,100,5,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+OSULeaf,200,6,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+Phoneme,214,39,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+PigAirwayPressure,104,52,excluded,partition failed within 20000-attempt cap,seed0/iid;seed0/noniid;seed1/iid;seed1/noniid;seed2/iid;seed2/noniid;seed3/iid;seed3/noniid;seed4/iid;seed4/noniid
+PigArtPressure,104,52,excluded,partition failed within 20000-attempt cap,seed0/iid;seed0/noniid;seed1/iid;seed1/noniid;seed2/iid;seed2/noniid;seed3/iid;seed3/noniid;seed4/iid;seed4/noniid
+PigCVP,104,52,excluded,partition failed within 20000-attempt cap,seed0/iid;seed0/noniid;seed1/iid;seed1/noniid;seed2/iid;seed2/noniid;seed3/iid;seed3/noniid;seed4/iid;seed4/noniid
+Plane,105,7,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+PowerCons,180,2,excluded,partition failed within 20000-attempt cap,seed2/severe;seed4/severe
+SmoothSubspace,150,3,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+Trace,100,4,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+Worms,181,5,included,never used; 100-249 train; all 15 exact N=10 partitions succeed,
+WormsTwoClass,181,2,excluded,partition failed within 20000-attempt cap,seed1/severe;seed3/severe

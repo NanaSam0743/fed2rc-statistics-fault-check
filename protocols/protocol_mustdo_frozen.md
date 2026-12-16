@@ -1,0 +1,24 @@
+# Fed2RC three must-do tests — frozen amendment (before any new test evaluation)
+Frozen 2026-12-16, after Saqib 14:27 PKT approval, before evaluating any condition below. Local CPU only; no drafting/contact/upload/submission. Our method and headline thresholds unchanged (feasibility suite; conditional-outlier downweight z>3, reject z>5); no redesign in this run, even if an attacker breaks it. Sensitivity grids are reported only, never used to pick a new headline threshold/lambda on test. All datasets/conditions/failures reported.
+
+Note on splits: phase-2 code used Python hash() in seed offsets, so its exact partitions are not recoverable across processes. This run uses deterministic offsets and re-runs every method on identical splits internally; comparisons within this run are exact, cross-run numbers may differ slightly.
+
+## Test B (spectral baseline) + Test A (smart attacker), same pass
+24 phase-2 UCR datasets, N=10, K=924 MiniFed2RC, seeds 0-4, IID + Dirichlet beta=0.5 (min client 5), plus severe beta=0.1 for honest/labelflip20/boundary_eff20/A_rank1-20. Lambda=1. Conditions (IID/non-IID): honest; 20% scale x20, gaussian, partial50, stealth25, selfreported (5x claimed counts, flipped); labelflip 10/20/30/40%; smart attacks at 20% below.
+Methods: exact, clipping, normalisation, multi-Krum-like, DnC, DnC-full, ours, oracle. Krum and DnC are GIVEN the true malicious count m (advantage ours does not get); honest condition uses m=2 budget (20%). Krum: keep N-m, score = sum distances to N-m-2 nearest on [diag(A)/n, B/n].
+DnC verified from Shejwalkar & Houmansadr, NDSS 2021, Algorithm 2 and Sec VII-C (niters=1, c=1, b=10,000): centre subsampled updates, top right singular vector, outlier score = squared projection, remove c*m highest, aggregate survivors. Adaptation (stated, not original gradients): per-sample statistics instead of gradients; survivors' A/B summed (Fed2RC exact sum, preserves sample weighting) instead of averaged. DnC (strong summary): vector [diag(A)/n, B/n flattened], all coordinates if <=10,000 else 10,000 seeded subsample — same information as Krum. DnC-full (faithful flattened update): 10,000 seeded random coordinates from [upper triangle A/n, B/n]. Both reported; neither chosen post hoc.
+
+Smart fully informed attackers (20%, colluding, know defence+thresholds and all honest clients' A/B/counts, no test data):
+1. boundary_full: B=(1-a)B_honest+a B_cyclic-flip, own A/counts honest (feasible: convex combination, same row sums); colluders simulate the exact defence and take the largest a in 0..1 step .01 keeping every malicious weight =1.
+2. boundary_eff: same family, a maximising a * mean malicious defence weight (effective poison after downweighting/rejection).
+3. A_rank1: B/counts honest, A = v v^T, v=sqrt(diag(A_honest)) — PSD, diag unchanged, passes every implemented feasibility check and the B-only outlier check by construction.
+4. A_anti: B/counts honest, A_jk=-sqrt(d_j d_k) j!=k, diag d — passes implemented checks (Cauchy at equality) but is indefinite; a true PSD check, which ours does NOT implement, would catch it. Included to quantify that hole honestly.
+Report chosen a, detection/weights, damage vs exact/oracle/baselines, honest false flags.
+
+## Test C (scale, fractions, sensitivity)
+Scale: 12 phase-1 large datasets, N=20 and 50, seeds 0-2, IID + non-IID (N=20 beta=0.5 min10; N=50 beta=2.0 min5 — beta=0.5 with min5 is essentially impossible at N=50 on 1,000-sample 2-class data, checked by partition simulation before freezing; heterogeneity is therefore milder at scale, stated). N=100 (beta=2.0 min5) only on the 4 datasets with >=3,600 train (Crop, ElectricDevices, FordA, FordB), chosen by size only. Conditions: honest, labelflip 10/20/30/40%, scale20, boundary_eff20. Methods exact, Krum (true m), DnC (true m), ours, oracle.
+Sensitivity (in Test A/B pass, 24 datasets, IID+non-IID, honest+labelflip20): threshold pairs (down,reject) = (2,4),(3,5 frozen),(4,6),(5,8) for ours; lambda = 1e-3,1e-2,0.1,1,10 for exact/ours/oracle/Krum/DnC.
+
+## Metrics / interpretation
+Accuracy + Macro-F1; dataset-cluster bootstrap 95% CIs and dataset wins for key paired comparisons; honest cost vs exact, honest false rejects/downweights/exclusions, malicious detection (weight 0) and mean weight, aggregation runtime per method. Interpretation pre-stated: DnC comparison judged jointly on attack accuracy + honest cost; smart attacker "breaks" ours if ours is materially below oracle (report exact gap) — say so plainly, no redesign this run; scale judged on whether near-oracle attack accuracy and low honest cost persist at N=50/100 and 40% (40% may legitimately fail; report as limit). Nothing accepted/rejected; Saqib decides.
+Implementation fix before any results inspected (first AB attempt crashed, no results file): boundary_full has no feasible alpha when a malicious client's honest statistics are already flagged; alpha=0 fallback then. Rule otherwise unchanged.

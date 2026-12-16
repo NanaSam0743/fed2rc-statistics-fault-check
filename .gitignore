@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+code/ucr.zip
+code/*.log
+code/results*_shard*.json
+code/*_times_shard*.json
+code/*_clients_shard*.json
+code/splits*_shard*.json
+code/joint_honest_shard*.json
+.venv/
+venv/

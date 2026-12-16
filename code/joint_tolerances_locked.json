@@ -1,0 +1,8 @@
+{
+ "tol_range": 10.0,
+ "tol_slack": 0.02,
+ "honest_max_rho": 0.22819046005013033,
+ "honest_min_slack": -4.574278685513996e-05,
+ "n_honest": 3600,
+ "rule": "protocol_joint_step1_frozen.md: max(floor,4*worst honest dev margin)"
+}
