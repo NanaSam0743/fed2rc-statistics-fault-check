@@ -1,0 +1,424 @@
+{
+  "check": "Fed2RC multivariate licence/URL check; Zenodo record metadata only",
+  "checked_at_utc": "2026-12-16T22:09:04.732036+00:00",
+  "primary_sources": [
+    "https://tsml-archive.readthedocs.io/en/latest/usage.html",
+    "https://raw.githubusercontent.com/aeon-toolkit/aeon/main/aeon/datasets/tsc_datasets.py",
+    "Zenodo API record metadata for each record_url/api_metadata_url below"
+  ],
+  "tsml_note": "TSML usage page: repository code/manifests/docs BSD 3-Clause; consult each Zenodo record for terms that apply to its data. Per-record licences below are therefore used, not an assumed archive-level licence.",
+  "dataset_count": 14,
+  "licences_found": [
+    "cc-by-4.0"
+  ],
+  "problems": [],
+  "verdict": "CLEAR licence/URL check",
+  "datasets": [
+    {
+      "dataset": "ArticularyWordRecognition",
+      "zenodo_record_id": 11204924,
+      "zenodo_title": "ArticularyWordRecognition",
+      "record_url": "https://zenodo.org/records/11204924",
+      "api_metadata_url": "https://zenodo.org/api/records/11204924",
+      "doi": "10.5281/zenodo.11204924",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "ArticularyWordRecognition_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11204924/files/ArticularyWordRecognition_TRAIN.ts/content",
+          "size_bytes": 2884471,
+          "checksum": "md5:1e1ac46ddbdec567de40601957b2a8a8"
+        },
+        "TEST": {
+          "filename": "ArticularyWordRecognition_TEST.ts",
+          "url": "https://zenodo.org/api/records/11204924/files/ArticularyWordRecognition_TEST.ts/content",
+          "size_bytes": 3148724,
+          "checksum": "md5:0a559bc59ec12ed786d4096ff6f17701"
+        }
+      },
+      "all_file_keys_in_record": [
+        "ArticularyWordRecognition_TEST.ts",
+        "ArticularyWordRecognition_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "Cricket",
+      "zenodo_record_id": 11206185,
+      "zenodo_title": "Cricket",
+      "record_url": "https://zenodo.org/records/11206185",
+      "api_metadata_url": "https://zenodo.org/api/records/11206185",
+      "doi": "10.5281/zenodo.11206185",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "Cricket_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206185/files/Cricket_TRAIN.ts/content",
+          "size_bytes": 6374234,
+          "checksum": "md5:d8e869c65445516a9d837215b377cd52"
+        },
+        "TEST": {
+          "filename": "Cricket_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206185/files/Cricket_TEST.ts/content",
+          "size_bytes": 4264223,
+          "checksum": "md5:64fbe3c1fdd2d81db6a85b7608a9f5db"
+        }
+      },
+      "all_file_keys_in_record": [
+        "Cricket_TEST.ts",
+        "Cricket_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "Epilepsy",
+      "zenodo_record_id": 11206204,
+      "zenodo_title": "Epilepsy",
+      "record_url": "https://zenodo.org/records/11206204",
+      "api_metadata_url": "https://zenodo.org/api/records/11206204",
+      "doi": "10.5281/zenodo.11206204",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "Epilepsy_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206204/files/Epilepsy_TRAIN.ts/content",
+          "size_bytes": 463710,
+          "checksum": "md5:5a91e56945516fe08b857ad5c94337b2"
+        },
+        "TEST": {
+          "filename": "Epilepsy_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206204/files/Epilepsy_TEST.ts/content",
+          "size_bytes": 471837,
+          "checksum": "md5:603bf7354d26d8af695dd191486fc3b0"
+        }
+      },
+      "all_file_keys_in_record": [
+        "Epilepsy_TEST.ts",
+        "Epilepsy_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "EthanolConcentration",
+      "zenodo_record_id": 11206212,
+      "zenodo_title": "EthanolConcentration",
+      "record_url": "https://zenodo.org/records/11206212",
+      "api_metadata_url": "https://zenodo.org/api/records/11206212",
+      "doi": "10.5281/zenodo.11206212",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "EthanolConcentration_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206212/files/EthanolConcentration_TRAIN.ts/content",
+          "size_bytes": 10105014,
+          "checksum": "md5:7cd458ae798716ab23d1fcd301b81ec3"
+        },
+        "TEST": {
+          "filename": "EthanolConcentration_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206212/files/EthanolConcentration_TEST.ts/content",
+          "size_bytes": 10171799,
+          "checksum": "md5:4a1574a4ae951888cc90ccd62a85fafc"
+        }
+      },
+      "all_file_keys_in_record": [
+        "EthanolConcentration_TEST.ts",
+        "EthanolConcentration_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "FingerMovements",
+      "zenodo_record_id": 11206220,
+      "zenodo_title": "FingerMovements",
+      "record_url": "https://zenodo.org/records/11206220",
+      "api_metadata_url": "https://zenodo.org/api/records/11206220",
+      "doi": "10.5281/zenodo.11206220",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "FingerMovements_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206220/files/FingerMovements_TRAIN.ts/content",
+          "size_bytes": 2278167,
+          "checksum": "md5:9c29ef8253b497514007599cfe5b5439"
+        },
+        "TEST": {
+          "filename": "FingerMovements_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206220/files/FingerMovements_TEST.ts/content",
+          "size_bytes": 724312,
+          "checksum": "md5:e442e2451a2f7e9d1561147decd80e2f"
+        }
+      },
+      "all_file_keys_in_record": [
+        "FingerMovements_TEST.ts",
+        "FingerMovements_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "HandMovementDirection",
+      "zenodo_record_id": 11206224,
+      "zenodo_title": "HandMovementDirection",
+      "record_url": "https://zenodo.org/records/11206224",
+      "api_metadata_url": "https://zenodo.org/api/records/11206224",
+      "doi": "10.5281/zenodo.11206224",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "HandMovementDirection_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206224/files/HandMovementDirection_TRAIN.ts/content",
+          "size_bytes": 6976068,
+          "checksum": "md5:0999fac0f6c986ef02e80676a7ec71f9"
+        },
+        "TEST": {
+          "filename": "HandMovementDirection_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206224/files/HandMovementDirection_TEST.ts/content",
+          "size_bytes": 3229786,
+          "checksum": "md5:6e6b936940caa978ea16b6eeab537648"
+        }
+      },
+      "all_file_keys_in_record": [
+        "HandMovementDirection_TEST.ts",
+        "HandMovementDirection_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "Handwriting",
+      "zenodo_record_id": 11206227,
+      "zenodo_title": "Handwriting",
+      "record_url": "https://zenodo.org/records/11206227",
+      "api_metadata_url": "https://zenodo.org/api/records/11206227",
+      "doi": "10.5281/zenodo.11206227",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "Handwriting_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206227/files/Handwriting_TRAIN.ts/content",
+          "size_bytes": 591601,
+          "checksum": "md5:13ebeffc8186263e88bde79d7e3c558c"
+        },
+        "TEST": {
+          "filename": "Handwriting_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206227/files/Handwriting_TEST.ts/content",
+          "size_bytes": 3343809,
+          "checksum": "md5:230cbc221d42c491c85f9979d62d4494"
+        }
+      },
+      "all_file_keys_in_record": [
+        "Handwriting_TEST.ts",
+        "Handwriting_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "Libras",
+      "zenodo_record_id": 11206239,
+      "zenodo_title": "Libras",
+      "record_url": "https://zenodo.org/records/11206239",
+      "api_metadata_url": "https://zenodo.org/api/records/11206239",
+      "doi": "10.5281/zenodo.11206239",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "Libras_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206239/files/Libras_TRAIN.ts/content",
+          "size_bytes": 133343,
+          "checksum": "md5:6103d6c4896978a02c7a0b3767ccc312"
+        },
+        "TEST": {
+          "filename": "Libras_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206239/files/Libras_TEST.ts/content",
+          "size_bytes": 133315,
+          "checksum": "md5:2261b028cc99344c7cd608001653d0b6"
+        }
+      },
+      "all_file_keys_in_record": [
+        "Libras_TEST.ts",
+        "Libras_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "LSST",
+      "zenodo_record_id": 11206243,
+      "zenodo_title": "LSST",
+      "record_url": "https://zenodo.org/records/11206243",
+      "api_metadata_url": "https://zenodo.org/api/records/11206243",
+      "doi": "10.5281/zenodo.11206243",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "LSST_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206243/files/LSST_TRAIN.ts/content",
+          "size_bytes": 4003924,
+          "checksum": "md5:6200dab27388daa1e12b2d826f0f2246"
+        },
+        "TEST": {
+          "filename": "LSST_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206243/files/LSST_TEST.ts/content",
+          "size_bytes": 4013881,
+          "checksum": "md5:d9e294166d2ebb6b3c03578ce8493060"
+        }
+      },
+      "all_file_keys_in_record": [
+        "LSST_TEST.ts",
+        "LSST_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "NATOPS",
+      "zenodo_record_id": 11206248,
+      "zenodo_title": "NATOPS",
+      "record_url": "https://zenodo.org/records/11206248",
+      "api_metadata_url": "https://zenodo.org/api/records/11206248",
+      "doi": "10.5281/zenodo.11206248",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "NATOPS_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206248/files/NATOPS_TRAIN.ts/content",
+          "size_bytes": 2119514,
+          "checksum": "md5:9638c27c76d8a7d8be585f6b03b6c022"
+        },
+        "TEST": {
+          "filename": "NATOPS_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206248/files/NATOPS_TEST.ts/content",
+          "size_bytes": 2119227,
+          "checksum": "md5:b4fdd06b13f16ef24f9e2aa23fe112d3"
+        }
+      },
+      "all_file_keys_in_record": [
+        "NATOPS_TEST.ts",
+        "NATOPS_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "RacketSports",
+      "zenodo_record_id": 11206263,
+      "zenodo_title": "RacketSports",
+      "record_url": "https://zenodo.org/records/11206263",
+      "api_metadata_url": "https://zenodo.org/api/records/11206263",
+      "doi": "10.5281/zenodo.11206263",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "RacketSports_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206263/files/RacketSports_TRAIN.ts/content",
+          "size_bytes": 261503,
+          "checksum": "md5:4d6b5d3351de0361216da67e77cbeaff"
+        },
+        "TEST": {
+          "filename": "RacketSports_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206263/files/RacketSports_TEST.ts/content",
+          "size_bytes": 262999,
+          "checksum": "md5:965e15556649bbd106a480716b765977"
+        }
+      },
+      "all_file_keys_in_record": [
+        "RacketSports_TEST.ts",
+        "RacketSports_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "SelfRegulationSCP1",
+      "zenodo_record_id": 11206265,
+      "zenodo_title": "SelfRegulationSCP1",
+      "record_url": "https://zenodo.org/records/11206265",
+      "api_metadata_url": "https://zenodo.org/api/records/11206265",
+      "doi": "10.5281/zenodo.11206265",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "SelfRegulationSCP1_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206265/files/SelfRegulationSCP1_TRAIN.ts/content",
+          "size_bytes": 8452683,
+          "checksum": "md5:d3bda5fbcc2beadea3adf6318d6b8ced"
+        },
+        "TEST": {
+          "filename": "SelfRegulationSCP1_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206265/files/SelfRegulationSCP1_TEST.ts/content",
+          "size_bytes": 9389096,
+          "checksum": "md5:9a306cdc0d4aecb2d614222ea2749032"
+        }
+      },
+      "all_file_keys_in_record": [
+        "SelfRegulationSCP1_TEST.ts",
+        "SelfRegulationSCP1_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "SelfRegulationSCP2",
+      "zenodo_record_id": 11206269,
+      "zenodo_title": "SelfRegulationSCP2",
+      "record_url": "https://zenodo.org/records/11206269",
+      "api_metadata_url": "https://zenodo.org/api/records/11206269",
+      "doi": "10.5281/zenodo.11206269",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "SelfRegulationSCP2_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206269/files/SelfRegulationSCP2_TRAIN.ts/content",
+          "size_bytes": 9308948,
+          "checksum": "md5:8bb161022da61740e3da133e14c00851"
+        },
+        "TEST": {
+          "filename": "SelfRegulationSCP2_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206269/files/SelfRegulationSCP2_TEST.ts/content",
+          "size_bytes": 8349428,
+          "checksum": "md5:cebd0d5995d132b751617ea1d984990c"
+        }
+      },
+      "all_file_keys_in_record": [
+        "SelfRegulationSCP2_TEST.ts",
+        "SelfRegulationSCP2_TRAIN.ts"
+      ]
+    },
+    {
+      "dataset": "UWaveGestureLibrary",
+      "zenodo_record_id": 11206282,
+      "zenodo_title": "UWaveGestureLibrary",
+      "record_url": "https://zenodo.org/records/11206282",
+      "api_metadata_url": "https://zenodo.org/api/records/11206282",
+      "doi": "10.5281/zenodo.11206282",
+      "licence": "cc-by-4.0",
+      "rights": null,
+      "access_right": "open",
+      "files": {
+        "TRAIN": {
+          "filename": "UWaveGestureLibrary_TRAIN.ts",
+          "url": "https://zenodo.org/api/records/11206282/files/UWaveGestureLibrary_TRAIN.ts/content",
+          "size_bytes": 918539,
+          "checksum": "md5:a5469b8697378d343239329dd7579eb2"
+        },
+        "TEST": {
+          "filename": "UWaveGestureLibrary_TEST.ts",
+          "url": "https://zenodo.org/api/records/11206282/files/UWaveGestureLibrary_TEST.ts/content",
+          "size_bytes": 2445046,
+          "checksum": "md5:af2fd28d69a3faf1173f3c13b18c00de"
+        }
+      },
+      "all_file_keys_in_record": [
+        "UWaveGestureLibrary_TEST.ts",
+        "UWaveGestureLibrary_TRAIN.ts"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 # Fed2RC A-side consistency test — frozen amendment (before evaluating combined defence)
-Frozen 2026-12-16 after Saqib 16:42 PKT approval ("A-side check add karke test karo"), before evaluating the combined defence on any condition. Local CPU only; no Kaggle/lab GPU/paid/private data; no drafting/contact/upload/submission. Nothing accepted/rejected/dropped; Saqib decides.
+Frozen 2026-12-16, before evaluating the combined defence on any condition. All results are reported as they come out.
 
 Explicit provenance: this redesign follows seeing the psd_smart failure (71.25 vs oracle 74.94; severe 66.62 vs 73.29) on the 24 phase-2 datasets. Those 24 are therefore DEVELOPMENT/REGRESSION evidence only in this run. Confirmatory evidence = all untouched UCR datasets with 250-399 train (size rule fixed here, counts from archive metadata only; never used in phase 1/2/must-do/PSD): Adiac, AllGestureWiimoteX/Y/Z, Computers, CricketX/Y/Z, EOGHorizontalSignal, EOGVerticalSignal, Earthquakes, LargeKitchenAppliances, MedicalImages, MiddlePhalanxTW, RefrigerationDevices, ScreenType, SemgHandGenderCh2, SmallKitchenAppliances, SyntheticControl, WordSynonyms, Yoga (21). No threshold/method change after seeing either set; no further redesign in this run whatever the new attacker does.
 

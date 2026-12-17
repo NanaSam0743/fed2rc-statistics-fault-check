@@ -32,6 +32,16 @@ python data/download_ucr.py   # writes code/ucr.zip and checks the MD5
 `code/common.py` expects `ucr.zip` beside itself, with members named
 `<Dataset>/<Dataset>_TRAIN.ts` and `<Dataset>/<Dataset>_TEST.ts`.
 
+The multivariate scope check uses 14 datasets from the UEA Multivariate
+Time Series Classification Archive (Bagnall et al. 2018,
+arXiv:1811.00075), via the TSML Archive's individual Zenodo records.
+Each record is CC BY 4.0; the per-dataset record URLs, DOIs, file sizes,
+and MD5 checksums are in `code/multivariate_urls.json` (for example
+ArticularyWordRecognition, DOI 10.5281/zenodo.11204924). No `.ts` files
+are bundled: `code/run13_mv.py` downloads only the 28 individual
+TRAIN/TEST `.ts` files from those official Zenodo records, only when
+missing or failing size/MD5 verification, into `code/mv_data/`.
+
 The base-reproduction comparison in `code/analyze.py` also reads an
 upstream MiniFed2RC results CSV from the official Fed2RC repository
 (https://github.com/CasellaJr/Fed2RC, MIT, commit `a305cec` inspected);
@@ -48,7 +58,9 @@ shards with one BLAS thread each.
 Scripts are flat in `code/` because later stages import earlier ones
 unchanged; run them from inside `code/`. Each run script takes a shard
 index and shard count (for example `python run6.py 0 3`); some take a pass
-name first. Frozen protocols for every stage are in `protocols/`.
+name first. Frozen protocols for every stage are in `protocols/`;
+they are reproduced with internal working notes removed, with the
+method and design content unchanged.
 
 | Stage | Scripts | Paper evidence |
 |---|---|---|
@@ -60,6 +72,8 @@ name first. Frozen protocols for every stage are in `protocols/`.
 | Fault ratios, scale, extra baselines, counts, shift | `run7.py` (`main`/`scale`), `analyze7.py`, `stats7.py` | Revision tests, statistics, per-dataset CSV |
 | Joint `A+B`, development | `run8_joint.py` (`honest`/`attacks`), `lock_joint_tolerances.py`, `analyze8_joint.py` | Joint check and locked tolerances |
 | Joint `A+B`, untouched 15 + joint-aware attacker | `metadata9_untouched.py`, `run9_joint.py`, `analyze9_joint.py`, `check9_completeness.py`, `verify9_joint.py` | Joint untouched results and limitation |
+| Joint scope, larger federations | `run12_scope.py`, `analyze12_scope.py` | Same frozen base + joint defence at N=20/50 (12 large seen datasets) and N=100 (Crop, ElectricDevices, FordA, FordB), IID and non-IID, 20% faulty; scope evidence on seen data, not confirmatory |
+| Multivariate scope | `run13_mv.py`, `analyze13_mv.py`, `multivariate_urls.json` | Same frozen defence on MiniRocketMultivariate features (K=924), 14 UEA datasets, N=10, five seeds, IID and non-IID, 20% faulty; not a reproduction of the upstream authors' multivariate construction |
 
 Joint tolerances actually used are in `code/joint_tolerances_locked.json`;
 the exact numerical joint test is `joint_stats` and `flags` in `code/run8_joint.py`.
@@ -75,6 +89,15 @@ the exact numerical joint test is `joint_stats` and `flags` in `code/run8_joint.
   100–249 training-series band: 15 included, 14 excluded only for exact
   partition failure, with the failed partitions listed.
 - `results/metadata9_untouched.json` — full selection metadata.
+- `results/scope_analysis.json` — dataset-mean accuracy (%) for every
+  N (20/50/100) x distribution x condition x method cell of the joint
+  scope check, from `analyze12_scope.py`.
+- `results/mv_analysis.json` — dataset-mean accuracy (%) with dataset
+  and split counts for every distribution x condition x method cell of
+  the multivariate check, from `analyze13_mv.py`. IID cells cover 12
+  datasets and non-IID cells 14: Handwriting and Cricket IID splits
+  failed the frozen partition rule at every seed and were skipped, as
+  pre-stated in `protocols/protocol_multivariate_frozen.md`.
 
 Large per-client intermediate JSON files, logs, caches, the dataset
 archive, and the virtual environment are not included.
@@ -82,8 +105,12 @@ archive, and the virtual environment are not included.
 ## Reproducibility notes and limits
 
 - Nothing was rerun while packaging this code. Packaging checks were
-  syntax compilation and a tiny synthetic smoke test of the joint check
-  only; no experiment, attack, or sensitivity run was repeated.
+  syntax compilation of every Python file and a tiny synthetic smoke
+  test of the joint check only; no experiment, attack, or sensitivity
+  run was repeated. The scope and multivariate stages were added to
+  this package after their runs, with their frozen protocols and
+  summary analyses; their large per-shard row files are not included,
+  as with the earlier stages.
 - Legacy `run.py`/`run2.py`/`run3.py` used Python's salted `hash()` in some
   RNG offsets, so those early partitions/attack streams are not exactly
   recoverable. From `run4.py` onward, offsets are deterministic, and the

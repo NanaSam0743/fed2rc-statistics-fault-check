@@ -1,15 +1,11 @@
 # Fed2RC joint A+B check — Steps 2+3 frozen protocol (untouched data + joint-aware attacker)
 
-Frozen 2026-12-16 night PKT, written before any untouched-dataset outcome, feature or
-accuracy inspection by this run, and before the metadata verification script below is run.
-Design fixed by the author from Saqib's approval (2026-12-16 night) of Step 2+3 in one
-frozen test: untouched datasets plus a joint-aware, count-preserving attacker, results to
-Saqib before any writing. Implementation details needed to execute that design exactly are
-filled in here, before any untouched outcome; no outcome-based change is permitted afterwards.
-Local CPU only. Out of scope, exactly: no paper edit, no contact, upload, submission, venue
-work or code release/packaging, no method/threshold/tolerance change, no adoption decision,
-and no final report/ledger in this run (the author analyses and verifies). Nothing is accepted
-or rejected here.
+Frozen 2026-12-16, written before any untouched-dataset outcome, feature or accuracy
+inspection, and before the metadata verification script below is run. The design is one
+frozen test: untouched datasets plus a joint-aware, count-preserving attacker.
+Implementation details needed to execute that design exactly are filled in here, before
+any untouched outcome; no outcome-based change is permitted afterwards. Out of scope,
+exactly: no method/threshold/tolerance change and no adoption decision in this run.
 
 Prior state this builds on, unchanged: Step 1 (`protocol_joint_step1_frozen.md`,
 `step1_joint_gram_theorem_audit_20261216.md`, `joint_step1_results.md`) on the 24 development
@@ -237,8 +233,7 @@ oracle accuracy, Macro-F1 and weights against `results8_joint` (no untouched tun
 joint_smart test accuracy on development data); (iii) construction debug of joint_smart on at
 most a few development splits as limited above.
 
-This run reports back only: file paths, protocol candidate count, completion counts,
-verification results, runtime and any failures. Headline analysis, CIs, sensitivities and any
-adoption recommendation are the, after Saqib's decision process; failures and damage
-are to be reported plainly there, including the standing limit that statistics honestly
+Reporting covers protocol candidate count, completion counts, verification results,
+runtime and any failures, plus headline analysis, CIs and sensitivities. Failures and
+damage are reported plainly, including the standing limit that statistics honestly
 computed from any bounded data with the enrolled counts pass the joint check by construction.

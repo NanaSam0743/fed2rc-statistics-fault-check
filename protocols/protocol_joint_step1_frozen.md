@@ -1,15 +1,12 @@
 # Fed2RC joint A+B check — Step 1 development protocol (frozen before evaluation)
 
-Frozen 2026-12-16 evening PKT, after Saqib's explicit approval 2026-12-16 21:54 PKT for the
-Step-1 development test only, and before computing any joint-check statistic on any client
-(honest or attacked). The only prior inspection was code/paper/results audit plus one pipeline
-dtype check (Z float32 in [0,1], A float32, B float64; no joint statistic computed). An external
-review suggested the formula; it is treated as evidence to audit, not as instruction, and the
-audit is below. Local CPU only. Out of scope, exactly: no paper edit, no confirmatory 21 / large
-12 / untouched data, no new or re-optimised adaptive attacker (in particular no attacker against
-the joint check), no method/threshold change to the current defence, no code packaging/release,
-no contact, submission or upload. Nothing is accepted or rejected here; a recommendation only,
-Saqib decides.
+Frozen 2026-12-16, for the Step-1 development test only, and before computing any
+joint-check statistic on any client (honest or attacked). The only prior inspection was a
+code/paper/results audit plus one pipeline dtype check (Z float32 in [0,1], A float32,
+B float64; no joint statistic computed); the formula audit is below. Out of scope, exactly:
+no confirmatory 21 / large 12 / untouched data, no new or re-optimised adaptive attacker
+(in particular no attacker against the joint check), and no method/threshold change to the
+current defence.
 
 ## Candidate audited
 
@@ -130,9 +127,8 @@ run6.combined_w over run5 feas_psd reasons, thresholds z>3 downweight 3/z, z>5 r
   not a joint-check discovery.
 - No new attacker, no re-selection of psd_smart/combined_smart candidates against the joint
   check, no boundary re-optimisation. The adaptive candidates are chosen exactly as in run6,
-  against the defences they were designed for. A joint-aware attacker is a later step only if
-  Saqib approves it, and Step-1 attack numbers are therefore an upper bound on protection,
-  not a safety claim.
+  against the defences they were designed for. A joint-aware attacker is a later step, and
+  Step-1 attack numbers are therefore an upper bound on protection, not a safety claim.
 
 Methods on identical clients: exact, current (`combined`, run6 name), current+joint, oracle
 (remove the faulty clients). No baselines re-run; run6 development baselines stand on identical

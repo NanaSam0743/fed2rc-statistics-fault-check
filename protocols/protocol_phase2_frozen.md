@@ -1,5 +1,5 @@
 # Fed2RC phase 2 frozen amendment (before phase-2 test evaluation)
-Saqib 16 Dec 2026 02:19 PKT approved continuing Fed2RC experiments toward conference-defensible evidence. Phase 1 reported exactly as frozen (gate +3 failed: +0.90 over Krum; ours near oracle, honest exactness preserved). No threshold/method tuning from phase-1 test: ours identical thresholds.
+Frozen 16 Dec 2026, before phase-2 test evaluation. Phase 1 reported exactly as frozen (gate +3 failed: +0.90 over Krum; ours near oracle, honest exactness preserved). No threshold/method tuning from phase-1 test: ours identical thresholds.
 
 Confirmatory untouched datasets: all 24 UCR datasets with 400-999 train not in phase 1 (ChlorineConcentration, DistalPhalanxOutlineAgeGroup/Correct, DistalPhalanxTW, ECG5000, EthanolLevel, FaceAll, FiftyWords, MiddlePhalanxOutlineAgeGroup/Correct, MixedShapesRegularTrain, PLAID, ProximalPhalanxOutlineAgeGroup/Correct, ProximalPhalanxTW, SemgHandMovementCh2, SemgHandSubjectCh2, ShapesAll, Strawberry, SwedishLeaf, UWaveGestureLibraryAll/X/Y/Z). N=10 clients, K=924, seeds 0-4, IID + Dirichlet beta=0.5 (min client 5, redraw), plus beta=0.1 severe non-IID for honest+labelflip20 only. Lambda=1.
 

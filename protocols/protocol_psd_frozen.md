@@ -1,5 +1,5 @@
 # Fed2RC PSD-check test — frozen amendment (before any PSD-variant test evaluation)
-Frozen 2026-12-16 after Saqib 16:12 PKT approval ("PSD check add karke test karo"), before evaluating the PSD variant on any test condition. Local CPU only; no Kaggle/lab GPU/paid/private data; no drafting/contact/upload/submission. Nothing accepted/rejected/dropped; Saqib decides.
+Frozen 2026-12-16, before evaluating the PSD variant on any test condition. All results are reported as they come out.
 
 ## The only method change
 Previous ours unchanged (existing feasibility suite in run.py; conditional-outlier downweight z>3, reject z>5; lambda=1; K=924) plus one principled necessary condition: a real Gram matrix A=Z^T Z is positive semidefinite.

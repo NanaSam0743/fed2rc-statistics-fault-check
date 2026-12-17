@@ -1,0 +1,242 @@
+{
+ "iid|honest|exact": {
+  "acc": 73.71377484842411,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|honest|combined": {
+  "acc": 73.62923375040636,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|honest|combined_joint": {
+  "acc": 73.62923375040636,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|honest|krum": {
+  "acc": 73.11513252215867,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|honest|dnc": {
+  "acc": 72.86342039461378,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|honest|oracle": {
+  "acc": 73.71377484842411,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|exact": {
+  "acc": 66.8665335896389,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|combined": {
+  "acc": 69.93400346643179,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|combined_joint": {
+  "acc": 69.86336980516023,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|krum": {
+  "acc": 71.81183606868841,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|dnc": {
+  "acc": 71.02602379044907,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|labelflip|oracle": {
+  "acc": 72.6941058027761,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|exact": {
+  "acc": 67.86174649661105,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|combined": {
+  "acc": 72.67754233835467,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|combined_joint": {
+  "acc": 72.67030355557874,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|krum": {
+  "acc": 67.350823083654,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|dnc": {
+  "acc": 66.9889864723092,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|A_rank1|oracle": {
+  "acc": 72.6941058027761,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|exact": {
+  "acc": 72.43781317043214,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|combined": {
+  "acc": 72.67030355557874,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|combined_joint": {
+  "acc": 72.67030355557874,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|krum": {
+  "acc": 72.6941058027761,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|dnc": {
+  "acc": 72.6941058027761,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "iid|scale|oracle": {
+  "acc": 72.6941058027761,
+  "n_ds": 12,
+  "n_splits": 60
+ },
+ "noniid|honest|exact": {
+  "acc": 72.48403121574214,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|honest|combined": {
+  "acc": 72.41348500382779,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|honest|combined_joint": {
+  "acc": 72.41348500382779,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|honest|krum": {
+  "acc": 70.70686724812948,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|honest|dnc": {
+  "acc": 71.36035104145112,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|honest|oracle": {
+  "acc": 72.48403121574214,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|exact": {
+  "acc": 63.69774586331658,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|combined": {
+  "acc": 66.38480995780093,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|combined_joint": {
+  "acc": 71.0801263131141,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|krum": {
+  "acc": 60.889124484405755,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|dnc": {
+  "acc": 61.22832830819449,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|labelflip|oracle": {
+  "acc": 71.08767492368295,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|exact": {
+  "acc": 67.39321152840763,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|combined": {
+  "acc": 69.4987654073079,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|combined_joint": {
+  "acc": 71.0801263131141,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|krum": {
+  "acc": 65.58829834703387,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|dnc": {
+  "acc": 66.2010470658025,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|A_rank1|oracle": {
+  "acc": 71.08767492368295,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|exact": {
+  "acc": 71.53891139953856,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|combined": {
+  "acc": 71.0801263131141,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|combined_joint": {
+  "acc": 71.0801263131141,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|krum": {
+  "acc": 71.08767492368295,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|dnc": {
+  "acc": 71.08767492368295,
+  "n_ds": 14,
+  "n_splits": 70
+ },
+ "noniid|scale|oracle": {
+  "acc": 71.08767492368295,
+  "n_ds": 14,
+  "n_splits": 70
+ }
+}

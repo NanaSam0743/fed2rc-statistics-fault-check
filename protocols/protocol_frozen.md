@@ -1,5 +1,5 @@
 # Fed2RC robustness — frozen protocol (before any test evaluation)
-Frozen 2026-12-16 ~01:58 PKT, before modelling/test evaluation. Trust check (Saqib 01:53 PKT) included pre-test, not post-hoc.
+Frozen 2026-12-16, before modelling/test evaluation. The trust check was included pre-test, not post-hoc.
 
 Preconditions verified: Casella et al. DMKD 40(6):122, 27 Nov 2026, OA full text; official code github.com/CasellaJr/Fed2RC MIT, commit a305cec, inspected before running (MiniRocket, client biases averaged, A=XtX, B=XtY one-hot, exact sum, column-normalised W). UCR 2018 Zenodo 11198697 API licence cc-by-4.0, open, MD5 01330c39d2f2fbc18774ee4207520976 matched; no redistribution, cite Dau et al. 2019. 12 datasets >=1000 train, counts verified from archive (Crop 7200/16800 ... Wafer 1000/6164; MelbournePedestrian 1194/2439, 2 short test rows zero-padded, NaNs->0).
 

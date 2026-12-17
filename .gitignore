@@ -9,3 +9,6 @@ code/splits*_shard*.json
 code/joint_honest_shard*.json
 .venv/
 venv/
+code/mv_data/
+code/scope_analysis.json
+code/mv_analysis.json
