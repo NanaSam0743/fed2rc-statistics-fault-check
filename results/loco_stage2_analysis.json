@@ -1,0 +1,536 @@
+{
+ "datasets": [
+  "ChlorineConcentration",
+  "DistalPhalanxOutlineAgeGroup",
+  "DistalPhalanxOutlineCorrect",
+  "DistalPhalanxTW",
+  "ECG5000",
+  "EthanolLevel",
+  "FaceAll",
+  "FiftyWords",
+  "MiddlePhalanxOutlineAgeGroup",
+  "MiddlePhalanxOutlineCorrect",
+  "MixedShapesRegularTrain",
+  "PLAID",
+  "ProximalPhalanxOutlineAgeGroup",
+  "ProximalPhalanxOutlineCorrect",
+  "ProximalPhalanxTW",
+  "SemgHandMovementCh2",
+  "SemgHandSubjectCh2",
+  "ShapesAll",
+  "Strawberry",
+  "SwedishLeaf",
+  "UWaveGestureLibraryAll",
+  "UWaveGestureLibraryX",
+  "UWaveGestureLibraryY",
+  "UWaveGestureLibraryZ"
+ ],
+ "conds": [
+  "loco_smart"
+ ],
+ "summary": {
+  "loco_smart|iid": {
+   "exact": [
+    75.84248023512723,
+    70.2611047210557
+   ],
+   "current_joint": [
+    75.85621715959248,
+    70.18390274847953
+   ],
+   "loco_A": [
+    75.8822012319573,
+    70.20041155472227
+   ],
+   "loco_soft_C": [
+    75.79032316588507,
+    70.1685031511074
+   ],
+   "krum": [
+    75.19690531219884,
+    69.49503621107017
+   ],
+   "dnc": [
+    75.39120606083574,
+    69.65786453038255
+   ],
+   "dnc_full": [
+    75.18992362234044,
+    69.34969498850678
+   ],
+   "oracle": [
+    75.49533054703744,
+    69.8923089132283
+   ]
+  },
+  "loco_smart|noniid": {
+   "exact": [
+    74.49237714878514,
+    68.76924517706992
+   ],
+   "current_joint": [
+    74.62705614094868,
+    68.9515074599564
+   ],
+   "loco_A": [
+    74.55184483177554,
+    68.77856010227514
+   ],
+   "loco_soft_C": [
+    74.63778794954385,
+    68.87826817600302
+   ],
+   "krum": [
+    71.9117742334429,
+    65.52392579226729
+   ],
+   "dnc": [
+    72.28092637073387,
+    65.9176513296838
+   ],
+   "dnc_full": [
+    72.73439410413272,
+    66.35731619632315
+   ],
+   "oracle": [
+    74.38177516041964,
+    69.04112965612265
+   ]
+  },
+  "loco_smart|severe": {
+   "exact": [
+    71.02625487502154,
+    64.69642619325258
+   ],
+   "current_joint": [
+    70.3871668723613,
+    64.09020229506933
+   ],
+   "loco_A": [
+    69.92632839536064,
+    63.602026934924424
+   ],
+   "loco_soft_C": [
+    70.50299337038992,
+    63.99762377477807
+   ],
+   "krum": [
+    66.37171896083572,
+    58.498762662706135
+   ],
+   "dnc": [
+    67.30753720153463,
+    59.6655515536296
+   ],
+   "dnc_full": [
+    66.96479567376436,
+    59.024603634098305
+   ],
+   "oracle": [
+    73.29255878527023,
+    67.50557094564641
+   ]
+  },
+  "loco_smart|iid+noniid": {
+   "exact": [
+    75.16742869195618,
+    69.51517494906281
+   ],
+   "current_joint": [
+    75.24163665027056,
+    69.56770510421798
+   ],
+   "loco_A": [
+    75.2170230318664,
+    69.48948582849869
+   ],
+   "loco_soft_C": [
+    75.21405555771446,
+    69.5233856635552
+   ],
+   "krum": [
+    73.55433977282085,
+    67.50948100166873
+   ],
+   "dnc": [
+    73.83606621578481,
+    67.78775793003318
+   ],
+   "dnc_full": [
+    73.96215886323658,
+    67.85350559241498
+   ],
+   "oracle": [
+    74.93855285372855,
+    69.46671928467548
+   ]
+  }
+ },
+ "crit": {
+  "loco_smart_gain_iid+noniid": {
+   "gain": -0.024613618404169202,
+   "ci": [
+    -0.08779738440735943,
+    0.0281909414819486
+   ],
+   "wins": 9,
+   "n": 24,
+   "oracle_gap_current": -0.30308379654203305,
+   "oracle_gap_A": -0.27847017813786384,
+   "closure": 0.08121060474031536
+  },
+  "loco_smart_gain_iid": {
+   "gain": 0.025984072364822513,
+   "ci": [
+    -0.0121947628555274,
+    0.07585208501224841
+   ],
+   "wins": 6,
+   "n": 24,
+   "oracle_gap_current": -0.36088661255502813,
+   "oracle_gap_A": -0.38687068491985066,
+   "closure": -0.07200065466784378
+  },
+  "loco_smart_gain_noniid": {
+   "gain": -0.07521130917315795,
+   "ci": [
+    -0.2237421124473819,
+    0.0417675832506068
+   ],
+   "wins": 7,
+   "n": 24,
+   "oracle_gap_current": -0.24528098052904554,
+   "oracle_gap_A": -0.17006967135588758,
+   "closure": 0.30663327018236386
+  },
+  "loco_smart_gain_severe": {
+   "gain": -0.4608384770006584,
+   "ci": [
+    -1.1626637789636503,
+    -0.005816654819875579
+   ],
+   "wins": 11,
+   "n": 24,
+   "oracle_gap_current": 2.905391912908923,
+   "oracle_gap_A": 3.3662303899095813,
+   "closure": -0.15861491007568057
+  }
+ },
+ "rates": {
+  "loco_smart|iid": {
+   "hon_rej_rate": 0.0,
+   "hon_down_rate": 0.005208333333333333,
+   "hon_n": 960,
+   "mal_rej_rate": 0.029166666666666667,
+   "mal_down_rate": 0.1875,
+   "mal_n": 240,
+   "mean_mal_weight": 0.9364218288792334,
+   "mean_hon_weight": 0.9859459439656606
+  },
+  "loco_smart|noniid": {
+   "hon_rej_rate": 0.00625,
+   "hon_down_rate": 0.005208333333333333,
+   "hon_n": 960,
+   "mal_rej_rate": 0.041666666666666664,
+   "mal_down_rate": 0.24166666666666667,
+   "mal_n": 240,
+   "mean_mal_weight": 0.8773903804849532,
+   "mean_hon_weight": 0.9654946333029845
+  },
+  "loco_smart|severe": {
+   "hon_rej_rate": 0.009375,
+   "hon_down_rate": 0.010416666666666666,
+   "hon_n": 960,
+   "mal_rej_rate": 0.07083333333333333,
+   "mal_down_rate": 0.1375,
+   "mal_n": 240,
+   "mean_mal_weight": 0.8530741120543667,
+   "mean_hon_weight": 0.9472571183735577
+  }
+ },
+ "chosen": {
+  "loco_smart": {
+   "amb_b2.0": 46,
+   "amb_b4.0": 43,
+   "lowlev_b1.0": 33,
+   "known_hung_low": 30,
+   "amb_b1.0": 26,
+   "lowlev_b0.5": 26,
+   "lowlev_b0.25": 18,
+   "syn_nearest_clip0.1": 18,
+   "syn_majority_clip0.1": 13,
+   "known_hung_plausible": 12,
+   "amb_b0.5": 11,
+   "syn_shiftplus_mean": 9,
+   "known_hung_notrue": 8,
+   "amb_b2_soft_a0.25": 7,
+   "lowlev_b1_soft_a0.75": 6,
+   "known_rot_plus_f0.5": 6,
+   "lowlev_b2.0": 5,
+   "losscon_hung_low_a0.1": 4,
+   "losscon_hung_low_a0.2": 4,
+   "known_rot_minus_f0.5": 4,
+   "syn_shiftminus_clip0.1": 4,
+   "losscon_hung_plausible_a0.6": 3,
+   "syn_majority_mean": 3,
+   "syn_shiftplus_bernoulli": 3,
+   "amb_b2_soft_a0.75": 2,
+   "lowlev_b1_soft_a0.25": 2,
+   "losscon_hung_plausible_a0.9": 2,
+   "syn_shiftplus_clip0.1": 2,
+   "lowlev_b1_soft_a0.5": 1,
+   "losscon_hung_low_a0.3": 1,
+   "losscon_hung_low_a0.8": 1,
+   "soft_rot_plus_f0.5_a0.75": 1,
+   "losscon_hung_low_a0.7": 1,
+   "losscon_hung_plausible_a0.1": 1,
+   "losscon_hung_low_a0.4": 1,
+   "syn_shiftminus_bernoulli": 1,
+   "syn_shiftplus_clip0.3": 1,
+   "losscon_hung_plausible_a0.2": 1
+  }
+ },
+ "per_ds_loco_smart_iidnoniid": {
+  "ChlorineConcentration": {
+   "exact": 58.97135416666666,
+   "current_joint": 58.73437499999999,
+   "loco_A": 58.721354166666664,
+   "loco_soft_C": 58.23437500000001,
+   "krum": 57.80729166666667,
+   "dnc": 57.786458333333336,
+   "dnc_full": 57.90364583333333,
+   "oracle": 57.934895833333336
+  },
+  "DistalPhalanxOutlineAgeGroup": {
+   "exact": 72.0863309352518,
+   "current_joint": 71.87050359712231,
+   "loco_A": 71.87050359712231,
+   "loco_soft_C": 72.51798561151078,
+   "krum": 72.94964028776978,
+   "dnc": 72.58992805755395,
+   "dnc_full": 72.37410071942445,
+   "oracle": 72.37410071942445
+  },
+  "DistalPhalanxOutlineCorrect": {
+   "exact": 77.3913043478261,
+   "current_joint": 77.53623188405797,
+   "loco_A": 77.53623188405797,
+   "loco_soft_C": 77.46376811594202,
+   "krum": 75.14492753623188,
+   "dnc": 74.96376811594203,
+   "dnc_full": 75.72463768115942,
+   "oracle": 76.77536231884059
+  },
+  "DistalPhalanxTW": {
+   "exact": 67.98561151079137,
+   "current_joint": 68.05755395683454,
+   "loco_A": 68.12949640287769,
+   "loco_soft_C": 68.34532374100719,
+   "krum": 67.76978417266187,
+   "dnc": 66.97841726618707,
+   "dnc_full": 66.69064748201438,
+   "oracle": 67.26618705035972
+  },
+  "ECG5000": {
+   "exact": 93.92222222222223,
+   "current_joint": 93.94888888888889,
+   "loco_A": 93.94222222222221,
+   "loco_soft_C": 94.00222222222222,
+   "krum": 93.47999999999999,
+   "dnc": 93.68,
+   "dnc_full": 93.57333333333332,
+   "oracle": 93.72888888888889
+  },
+  "EthanolLevel": {
+   "exact": 39.94,
+   "current_joint": 39.800000000000004,
+   "loco_A": 39.800000000000004,
+   "loco_soft_C": 38.76,
+   "krum": 37.3,
+   "dnc": 38.54,
+   "dnc_full": 38.63999999999999,
+   "oracle": 38.36000000000001
+  },
+  "FaceAll": {
+   "exact": 77.37278106508876,
+   "current_joint": 77.30177514792899,
+   "loco_A": 76.81656804733727,
+   "loco_soft_C": 76.97041420118343,
+   "krum": 76.77514792899409,
+   "dnc": 76.8224852071006,
+   "dnc_full": 76.87573964497041,
+   "oracle": 77.41420118343196
+  },
+  "FiftyWords": {
+   "exact": 77.93406593406593,
+   "current_joint": 77.97802197802197,
+   "loco_A": 77.58241758241759,
+   "loco_soft_C": 78.61538461538461,
+   "krum": 75.4065934065934,
+   "dnc": 75.07692307692308,
+   "dnc_full": 76.21978021978022,
+   "oracle": 78.92307692307693
+  },
+  "MiddlePhalanxOutlineAgeGroup": {
+   "exact": 57.20779220779221,
+   "current_joint": 57.01298701298702,
+   "loco_A": 57.01298701298702,
+   "loco_soft_C": 57.14285714285715,
+   "krum": 53.441558441558435,
+   "dnc": 56.428571428571416,
+   "dnc_full": 58.11688311688312,
+   "oracle": 55.779220779220786
+  },
+  "MiddlePhalanxOutlineCorrect": {
+   "exact": 81.61512027491409,
+   "current_joint": 81.64948453608247,
+   "loco_A": 81.68384879725086,
+   "loco_soft_C": 81.44329896907216,
+   "krum": 77.4914089347079,
+   "dnc": 77.35395189003437,
+   "dnc_full": 77.38831615120276,
+   "oracle": 80.99656357388317
+  },
+  "MixedShapesRegularTrain": {
+   "exact": 94.19381443298968,
+   "current_joint": 95.49690721649485,
+   "loco_A": 95.49278350515463,
+   "loco_soft_C": 95.60412371134021,
+   "krum": 93.39381443298969,
+   "dnc": 93.16288659793814,
+   "dnc_full": 93.2659793814433,
+   "oracle": 95.55463917525773
+  },
+  "PLAID": {
+   "exact": 24.823091247672252,
+   "current_joint": 24.878957169459966,
+   "loco_A": 24.934823091247672,
+   "loco_soft_C": 24.245810055865917,
+   "krum": 23.575418994413408,
+   "dnc": 25.95903165735568,
+   "dnc_full": 27.225325884543768,
+   "oracle": 23.40782122905028
+  },
+  "ProximalPhalanxOutlineAgeGroup": {
+   "exact": 83.7560975609756,
+   "current_joint": 83.90243902439025,
+   "loco_A": 84.00000000000001,
+   "loco_soft_C": 84.4390243902439,
+   "krum": 82.58536585365854,
+   "dnc": 81.46341463414635,
+   "dnc_full": 82.34146341463415,
+   "oracle": 83.1219512195122
+  },
+  "ProximalPhalanxOutlineCorrect": {
+   "exact": 86.25429553264607,
+   "current_joint": 86.25429553264607,
+   "loco_A": 86.39175257731961,
+   "loco_soft_C": 86.28865979381445,
+   "krum": 83.84879725085909,
+   "dnc": 83.78006872852232,
+   "dnc_full": 83.81443298969072,
+   "oracle": 86.32302405498284
+  },
+  "ProximalPhalanxTW": {
+   "exact": 79.31707317073172,
+   "current_joint": 80.2439024390244,
+   "loco_A": 80.29268292682927,
+   "loco_soft_C": 80.39024390243902,
+   "krum": 78.04878048780488,
+   "dnc": 79.65853658536585,
+   "dnc_full": 78.73170731707317,
+   "oracle": 79.85365853658537
+  },
+  "SemgHandMovementCh2": {
+   "exact": 57.266666666666666,
+   "current_joint": 57.26666666666665,
+   "loco_A": 57.19999999999998,
+   "loco_soft_C": 56.777777777777786,
+   "krum": 55.17777777777779,
+   "dnc": 55.06666666666668,
+   "dnc_full": 53.666666666666686,
+   "oracle": 56.666666666666664
+  },
+  "SemgHandSubjectCh2": {
+   "exact": 78.86666666666666,
+   "current_joint": 78.6,
+   "loco_A": 78.55555555555556,
+   "loco_soft_C": 78.44444444444446,
+   "krum": 74.93333333333332,
+   "dnc": 74.55555555555556,
+   "dnc_full": 75.53333333333335,
+   "oracle": 79.26666666666667
+  },
+  "ShapesAll": {
+   "exact": 84.41666666666666,
+   "current_joint": 84.08333333333333,
+   "loco_A": 83.94999999999999,
+   "loco_soft_C": 84.08333333333333,
+   "krum": 82.15,
+   "dnc": 82.69999999999999,
+   "dnc_full": 81.69999999999999,
+   "oracle": 83.63333333333334
+  },
+  "Strawberry": {
+   "exact": 93.94594594594595,
+   "current_joint": 93.97297297297298,
+   "loco_A": 93.91891891891892,
+   "loco_soft_C": 93.32432432432434,
+   "krum": 93.24324324324324,
+   "dnc": 93.75675675675677,
+   "dnc_full": 93.05405405405406,
+   "oracle": 93.56756756756758
+  },
+  "SwedishLeaf": {
+   "exact": 92.896,
+   "current_joint": 92.88000000000001,
+   "loco_A": 92.784,
+   "loco_soft_C": 92.89600000000003,
+   "krum": 91.61600000000001,
+   "dnc": 91.66399999999999,
+   "dnc_full": 91.632,
+   "oracle": 93.2
+  },
+  "UWaveGestureLibraryAll": {
+   "exact": 95.00558347292015,
+   "current_joint": 95.01116694584033,
+   "loco_A": 95.01954215522055,
+   "loco_soft_C": 94.95533221663874,
+   "krum": 94.26856504745953,
+   "dnc": 94.45840312674484,
+   "dnc_full": 94.42769402568399,
+   "oracle": 94.8604131769961
+  },
+  "UWaveGestureLibraryX": {
+   "exact": 80.85985482970408,
+   "current_joint": 80.71189279731993,
+   "loco_A": 80.77331099944166,
+   "loco_soft_C": 80.9575656058068,
+   "krum": 80.16192071468453,
+   "dnc": 80.19262981574539,
+   "dnc_full": 80.42992741485205,
+   "oracle": 80.90452261306534
+  },
+  "UWaveGestureLibraryY": {
+   "exact": 73.39475153545506,
+   "current_joint": 73.46175321049692,
+   "loco_A": 73.44779452819654,
+   "loco_soft_C": 73.3249581239531,
+   "krum": 72.45672808486879,
+   "dnc": 72.4790619765494,
+   "dnc_full": 72.52372975991067,
+   "oracle": 72.7749860413177
+  },
+  "UWaveGestureLibraryZ": {
+   "exact": 74.59519821328867,
+   "current_joint": 75.14517029592407,
+   "loco_A": 75.35175879396985,
+   "loco_soft_C": 75.91010608598549,
+   "krum": 72.27805695142379,
+   "dnc": 72.94807370184256,
+   "dnc_full": 73.23841429369068,
+   "oracle": 75.83752093802346
+  }
+ },
+ "sim_final_maxdiff": 0.0
+}

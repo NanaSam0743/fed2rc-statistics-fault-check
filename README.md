@@ -10,13 +10,21 @@ This code implements a statistics-aware fault check before that sum:
 bounded-feature feasibility and PSD checks, a class-conditional `B`
 consistency check, an off-diagonal Gram correlation check, and a later
 joint `A+B` layer (standard Schur feasibility plus the authenticated
-class-count bound), together with the attacks, baseline adaptations
+class-count bound), and a server-computed leave-one-client-out (LOCO)
+excess-loss layer, together with the attacks, baseline adaptations
 (clipping, normalisation, coordinate/trimmed/geometric medians, Krum,
 divide-and-conquer spectral filtering), and analyses reported in the paper.
 
 The claim is bounded fault tolerance, not safety against every informed
 attacker. A joint-aware, count-preserving attacker still does substantial
-damage; see the paper's limitations.
+damage against the base + joint defence. The LOCO layer, which scores
+each client under a ridge model fitted without that client, improves
+accuracy on eight untouched datasets from 88.34% to 90.22% against the
+joint-aware attacker and from 89.86% to 90.21% against a bounded
+LOCO-aware attacker search (oracle 91.05% in both cases). Its limit is
+plain: under severe label skew with very small clients, honest clients
+can be wrongly downweighted and accuracy can fall substantially, so no
+severe-skew robustness claim is made; see the paper's Future Work.
 
 ## Data
 
@@ -74,6 +82,8 @@ method and design content unchanged.
 | Joint `A+B`, untouched 15 + joint-aware attacker | `metadata9_untouched.py`, `run9_joint.py`, `analyze9_joint.py`, `check9_completeness.py`, `verify9_joint.py` | Joint untouched results and limitation |
 | Joint scope, larger federations | `run12_scope.py`, `analyze12_scope.py` | Same frozen base + joint defence at N=20/50 (12 large seen datasets) and N=100 (Crop, ElectricDevices, FordA, FordB), IID and non-IID, 20% faulty; scope evidence on seen data, not confirmatory |
 | Multivariate scope | `run13_mv.py`, `analyze13_mv.py`, `multivariate_urls.json` | Same frozen defence on MiniRocketMultivariate features (K=924), 14 UEA datasets, N=10, five seeds, IID and non-IID, 20% faulty; not a reproduction of the upstream authors' multivariate construction |
+| LOCO diagnostic and Stage 1/1b | `run10_loco_diag.py`, `analyze10_loco.py`, `run11_loco_stage1.py`, `analyze11_loco_stage1.py`, `run12_loco_stage1b.py`, `analyze12_loco_stage1b.py` | Server-computed LOCO excess-loss score on the 24 development datasets; Stage 1 candidate A is the adopted rule, Stage 1b redesign was tested and not adopted |
+| LOCO Stage 2/3 | `metadata_loco_stage3.py`, `run14_loco_stage23.py`, `analyze14_loco_stage23.py` | LOCO-aware attacker on development data, then untouched confirmation on 14 never-used datasets (strict IID + non-IID subset: eight datasets) |
 
 Joint tolerances actually used are in `code/joint_tolerances_locked.json`;
 the exact numerical joint test is `joint_stats` and `flags` in `code/run8_joint.py`.
@@ -92,6 +102,10 @@ the exact numerical joint test is `joint_stats` and `flags` in `code/run8_joint.
 - `results/scope_analysis.json` — dataset-mean accuracy (%) for every
   N (20/50/100) x distribution x condition x method cell of the joint
   scope check, from `analyze12_scope.py`.
+- `results/loco_diag_analysis.json`, `results/loco_stage1_analysis.json`,
+  `results/loco_stage1b_analysis.json`, `results/loco_stage2_analysis.json`,
+  `results/loco_stage3_analysis.json` — LOCO diagnostic, development,
+  LOCO-aware attacker, and untouched-confirmation analysis outputs.
 - `results/mv_analysis.json` — dataset-mean accuracy (%) with dataset
   and split counts for every distribution x condition x method cell of
   the multivariate check, from `analyze13_mv.py`. IID cells cover 12
