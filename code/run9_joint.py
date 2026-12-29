@@ -10,6 +10,7 @@ for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS', 'NUMEXP
     os.environ.setdefault(_v, '1')
 import numpy as np, json, sys, time, resource
 import run as R, run4 as R4, run5 as R5, run6 as R6, run8_joint as R8
+import validate as VAL
 from common import load
 from scipy.optimize import linear_sum_assignment
 from sklearn.metrics import accuracy_score, f1_score
@@ -58,7 +59,7 @@ def prepare_shared(base, mal, Z, y, idx, C):
     honest = [i for i in range(len(base)) if i not in mal]
     Ah = sum(base[i][0] for i in honest); Bh = sum(base[i][1] for i in honest)
     Hcnt = sum(np.asarray(base[i][3], float) for i in honest)
-    Wh = R5.normW(Ah, Bh); Wc = Wh - Wh.mean(1, keepdims=True)
+    Wh = R5.normW(Ah, Bh, C_expected=C); Wc = Wh - Wh.mean(1, keepdims=True)
     U, _, _ = np.linalg.svd(Wc, full_matrices=False)
     pool = {}
     for c in range(C):
@@ -211,12 +212,13 @@ def joint_smart(base, mal, Z, y, idx, C, base_feas, base_joint, tol, seed, dc):
                 fb.append(int(i)); continue
             A, B = res
             cl[i] = [A, B, base[i][2], base[i][3]]
-            feas[i] = R5.feas_psd(cl[i])
-            jst[i] = R8.joint_stats(A, B, base[i][3])
+            feas[i] = R5.feas_psd(cl[i], C_expected=C)
+            jst[i] = R8.joint_stats(A, B, base[i][3], C_expected=C)
         jfl = [R8.flags(s, tol) for s in jst]
-        feas_j = [(list(feas[i][0]) + jfl[i], feas[i][1]) for i in range(len(base))]
-        w, _, _, _ = R6.combined_w(cl, feas_j)
-        A, B = R.agg(cl, w); W = R5.normW(A, B)
+        feas_j = [VAL.combine_bound_feas_joint(feas[i], jst[i], jfl[i], cl[i],
+                  base[i][3], K, C) for i in range(len(base))]
+        w, _, _, _ = R6.combined_w(cl, feas_j, C_expected=C)
+        A, B = R.agg(cl, w, C_expected=C); W = R5.normW(A, B, C_expected=C)
         obj = float(np.trace(W.T @ sh['Ah'] @ W) - 2 * np.trace(W.T @ sh['Bh']))
         objs[label] = obj; sim_w[label] = [float(w[i]) for i in mal]
         sim_jf[label] = [jfl[i] for i in mal]; fallbacks[label] = fb
@@ -233,8 +235,8 @@ def joint_smart(base, mal, Z, y, idx, C, base_feas, base_joint, tol, seed, dc):
 
 def run_conditions(rows, jrows, d, seed, dc, dist, idx, Z, Zt, base, y, yt, C, tol, conds=CONDS,
                    base_feas=None, base_joint=None):
-    if base_feas is None: base_feas = [R5.feas_psd(c) for c in base]
-    if base_joint is None: base_joint = [R8.joint_stats(c[0], c[1], c[3]) for c in base]
+    if base_feas is None: base_feas = [R5.feas_psd(c, C_expected=C) for c in base]
+    if base_joint is None: base_joint = [R8.joint_stats(c[0], c[1], c[3], C_expected=C) for c in base]
     for kind, frac in conds:
         mal = []
         if frac:
@@ -249,29 +251,37 @@ def run_conditions(rows, jrows, d, seed, dc, dist, idx, Z, Zt, base, y, yt, C, t
         else:
             r = np.random.default_rng(7000 + seed * 1000 + int(frac * 100) * 10 + R4.KC[kind])
             cl, meta = R4.attack(base, mal, kind, Z, y, idx, C, r)
-            for i in mal: feas[i] = R5.feas_psd(cl[i])
+            for i in mal: feas[i] = R5.feas_psd(cl[i], C_expected=C)
         jst = list(base_joint)
         for i in mal:
             assert np.array_equal(np.asarray(cl[i][3], float), np.asarray(base[i][3], float)) \
                 and cl[i][2] == base[i][2], (kind, d, seed, dist, i)
-            jst[i] = R8.joint_stats(cl[i][0], cl[i][1], base[i][3])
+            jst[i] = R8.joint_stats(cl[i][0], cl[i][1], base[i][3], C_expected=C)
         jfl = [R8.flags(s, tol) for s in jst]
         for i in range(10):
             jrows.append(dict(ds=d, seed=seed, dist=dist, cond=kind, client=i, mal=bool(i in mal),
                               chosen=meta.get('chosen'), flags=jfl[i],
                               **{k: v for k, v in jst[i].items() if k != 'counts'},
                               counts=np.asarray(base[i][3], float).tolist()))
-        feas_j = [(list(feas[i][0]) + jfl[i], feas[i][1]) for i in range(10)]
-        meths = R4.get_methods(cl, mal, full=True, extra=False); meths.pop('ours', None)
+        feas_j = [VAL.combine_bound_feas_joint(feas[i], jst[i], jfl[i], cl[i],
+                  base[i][3], K, C) for i in range(10)]
+        meths = R4.get_methods(cl, mal, full=True, extra=False, C_expected=C); meths.pop('ours', None)
         extra = {}
-        t = time.time(); w, rs, sc, zs = R6.combined_w(cl, feas)
-        meths['combined'] = (R.agg(cl, w), w, rs, time.time() - t); extra['combined'] = (sc, zs)
-        t = time.time(); w, rs, sc, zs = R6.combined_w(cl, feas_j)
-        meths['combined_joint'] = (R.agg(cl, w), w, rs, time.time() - t); extra['combined_joint'] = (sc, zs)
+        t = time.time(); w, rs, sc, zs = R6.combined_w(cl, feas, C_expected=C)
+        meths['combined'] = (R.agg(cl, w, C_expected=C), w, rs, time.time() - t); extra['combined'] = (sc, zs)
+        t = time.time(); w, rs, sc, zs = R6.combined_w(cl, feas_j, C_expected=C)
+        meths['combined_joint'] = (R.agg(cl, w, C_expected=C), w, rs, time.time() - t); extra['combined_joint'] = (sc, zs)
         order = ['exact', 'combined', 'combined_joint', 'krum', 'dnc', 'dnc_full', 'oracle']
         for meth in order:
             (A, B), w, reasons, ta = meths[meth]
-            pred = R4.solve_pred(A, B, Zt)
+            try: pred = R4.solve_pred(A, B, Zt, C_expected=C)
+            except Exception as exc:
+                fail = (reasons.get('baseline_failure') if isinstance(reasons, dict) else None) or VAL.failure_record(exc)
+                rows.append(dict(set='untouched15', ds=d, seed=seed, dist=dist, N=10, cond=kind, frac=frac,
+                                 method=meth, acc=None, f1=None, mal=list(mal),
+                                 weights=np.asarray(w, float).tolist(), reasons=reasons,
+                                 t_agg=ta, meta=meta, failure=fail,
+                                 a_scores=None, a_zs=None)); continue
             sc = extra.get(meth)
             rows.append(dict(set='untouched15', ds=d, seed=seed, dist=dist, N=10, cond=kind, frac=frac,
                              method=meth, acc=float(accuracy_score(yt, pred)),
@@ -305,8 +315,8 @@ def main():
                 idx = R4.partition(y, 10, beta, np.random.default_rng(5000 + seed * 10 + dc), 5)
                 t = time.time(); Z, Zt = R.features(X, Xt, idx, seed); tfeat = time.time() - t
                 base = R.stats(Z, y, idx, C)
-                t = time.time(); base_feas = [R5.feas_psd(c) for c in base]; tfeas = time.time() - t
-                t = time.time(); base_joint = [R8.joint_stats(c[0], c[1], c[3]) for c in base]; tjoint = time.time() - t
+                t = time.time(); base_feas = [R5.feas_psd(c, C_expected=C) for c in base]; tfeas = time.time() - t
+                t = time.time(); base_joint = [R8.joint_stats(c[0], c[1], c[3], C_expected=C) for c in base]; tjoint = time.time() - t
                 splits.append(dict(ds=d, seed=seed, dist=dist, N=10, sizes=[int(len(i)) for i in idx],
                                    C=int(C), n_train=int(len(y)), n_test=int(len(yt)), t_features=tfeat,
                                    t_feas_psd_base=tfeas, t_joint_base=tjoint,

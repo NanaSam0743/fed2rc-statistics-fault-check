@@ -34,6 +34,7 @@ import run4 as R4
 import run5 as R5
 import run6 as R6
 import run8_joint as R8
+import validate as VAL
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE, 'mv_data')
@@ -355,8 +356,8 @@ def main():
                 base = R.stats(Z, y, idx, C)
                 counts = np.stack([c[3] for c in base])  # clients x classes
                 b_active = int(((counts >= 3).sum(axis=0) >= 5).sum())
-                base_feas = [R5.feas_psd(c) for c in base]
-                base_joint = [R8.joint_stats(c[0], c[1], c[3]) for c in base]
+                base_feas = [R5.feas_psd(c, C_expected=C) for c in base]  # C: trusted dataset metadata
+                base_joint = [R8.joint_stats(c[0], c[1], c[3], C_expected=C) for c in base]
                 for kind, frac in CONDS:
                     mal = []
                     if frac:
@@ -373,39 +374,49 @@ def main():
                                                   + R4.KC[kind])
                         cl, meta = R4.attack(base, mal, kind, Z, y, idx, C, r)
                         for i in mal:
-                            feas[i] = R5.feas_psd(cl[i])
+                            feas[i] = R5.feas_psd(cl[i], C_expected=C)
                     jst = list(base_joint)
                     for i in mal:
                         assert np.array_equal(np.asarray(cl[i][3], float),
                                               np.asarray(base[i][3], float)) \
                             and cl[i][2] == base[i][2], (kind, d, seed, dist, i)
-                        jst[i] = R8.joint_stats(cl[i][0], cl[i][1], base[i][3])
+                        jst[i] = R8.joint_stats(cl[i][0], cl[i][1], base[i][3], C_expected=C)
                     jfl = [R8.flags(s, tol) for s in jst]
-                    feas_j = [(list(feas[i][0]) + jfl[i], feas[i][1])
+                    feas_j = [VAL.combine_bound_feas_joint(
+                                  feas[i], jst[i], jfl[i], cl[i], base[i][3], K, C)
                               for i in range(N)]
-                    meths = R4.get_methods(cl, mal, full=False, extra=False)
+                    meths = R4.get_methods(cl, mal, full=False, extra=False, C_expected=C)
                     meths.pop('ours', None)
                     for nm, fl in [('combined', feas),
                                    ('combined_joint', feas_j)]:
                         t = time.time()
-                        w, rs, _, _ = R6.combined_w(cl, fl)
-                        meths[nm] = (R.agg(cl, w), w, rs, time.time() - t)
+                        w, rs, _, _ = R6.combined_w(cl, fl, C_expected=C)
+                        meths[nm] = (R.agg(cl, w, C_expected=C), w, rs, time.time() - t)
                     for meth in METHODS:
                         (A, B), w, reasons, ta = meths[meth]
-                        pred = R4.solve_pred(A, B, Zt)
-                        rows.append(dict(
+                        try:
+                            pred = R4.solve_pred(A, B, Zt, C_expected=C)
+                            _acc = float(accuracy_score(yt, pred))
+                            _f1 = float(f1_score(yt, pred, average='macro',
+                                                 zero_division=0)); _fail = None
+                        except Exception as exc:
+                            _acc = _f1 = None
+                            _fail = (reasons.get('baseline_failure')
+                                     if isinstance(reasons, dict) else None) \
+                                or VAL.failure_record(exc)
+                        _row = dict(
                             ds=d, seed=seed, dist=dist, N=N, cond=kind,
                             frac=frac, method=meth,
-                            acc=float(accuracy_score(yt, pred)),
-                            f1=float(f1_score(yt, pred, average='macro',
-                                              zero_division=0)),
+                            acc=_acc, f1=_f1,
                             mal=list(mal),
                             weights=np.asarray(w, float).tolist(),
                             reasons=reasons, meta=meta, t_agg=float(ta),
                             joint_flags=jfl if meth == 'combined_joint' else None,
                             b_active_classes=b_active, C=C,
                             client_sizes=[int(len(i)) for i in idx],
-                            z_min=zmeta['z_min'], z_max=zmeta['z_max']))
+                            z_min=zmeta['z_min'], z_max=zmeta['z_max'])
+                        if _fail: _row['failure'] = _fail
+                        rows.append(_row)
                 done_splits.add(key)
                 checkpoint()
                 print(d, seed, dist, 'rows', len(rows),

@@ -2,6 +2,7 @@ import numpy as np, json, sys, time, os
 from common import *
 from sktime.transformations.panel.rocket import MiniRocket
 from sklearn.metrics import accuracy_score, f1_score
+import validate as VAL
 K=924; N=20; LAM=1.0
 def partition(y,nc,dist,rng):
  C=len(set(y))
@@ -26,12 +27,72 @@ def stats(Z,y,idx,C):
  for i in idx:
   A=Z[i].T@Z[i]; B=Z[i].T@np.eye(C)[y[i]]; out.append([A,B,len(i),np.bincount(y[i],minlength=C).astype(float)])
  return out
-def solve_pred(A,B,Zt):
- A=(A+A.T)/2; W=np.linalg.solve(A+LAM*np.eye(K),B); W=W/(np.linalg.norm(W,axis=0,keepdims=True)+1e-10)
+def solve_pred(A,B,Zt,K_expected=None,C_expected=None):
+ # Phase 1.1.2 final solve guard: expected K (from trusted test
+ # features Zt unless explicitly given) and trusted C_expected are
+ # mandatory; wrong-dimension/masked/non-finite aggregates are
+ # refused with a structured failure.  A/B are snapshotted so the
+ # exact guarded data is solved.
+ if K_expected is None:
+  K_expected=Zt.shape[1] if isinstance(Zt,np.ndarray) and Zt.ndim==2 else K
+ if isinstance(A,np.ndarray) and not np.ma.is_masked(A): A=VAL.snapshot_array(A)
+ if isinstance(B,np.ndarray) and not np.ma.is_masked(B): B=VAL.snapshot_array(B)
+ VAL.require_valid_aggregate(A,B,K_expected=K_expected,C_expected=C_expected)
+ A=(A+A.T)/2; W=np.linalg.solve(A+LAM*np.eye(A.shape[0]),B); W=W/(np.linalg.norm(W,axis=0,keepdims=True)+1e-10)
  return np.argmax(Zt@W,axis=1)
-def agg(clients,weights):
- A=sum(w*c[0] for w,c in zip(weights,clients) if w>0); B=sum(w*c[1] for w,c in zip(weights,clients) if w>0); return A,B
-def feasibility(c):
+def agg(clients,weights,C_expected=None,K_expected=None):
+ # DEFENCE aggregation boundary (Phase 1.1.2, priority 1): trusted
+ # C_expected is mandatory -- there is no defence caller path that
+ # silently bypasses final validation.  Clients are snapshotted,
+ # re-validated, and weights masked by validation eligibility, so no
+ # earlier scoring/fallback bug can resurrect a rejected client.
+ # Undefended baselines/oracle must use agg_undefended_baseline below,
+ # which is explicitly named and excluded from defence claims.
+ if C_expected is None:
+  raise ValueError('agg is the defence aggregation boundary and requires '
+   'trusted C_expected from experiment configuration / dataset metadata; '
+   'undefended baselines must call agg_undefended_baseline explicitly')
+ C_expected=VAL.require_trusted_C(C_expected)
+ Kx=K if K_expected is None else K_expected
+ clients=VAL.snapshot_federation(clients)
+ results=VAL.validate_federation(clients,Kx,C_expected)
+ weights=VAL.effective_weights(weights,results)
+ contrib=[(i,float(w),c[0],c[1]) for i,(w,c) in enumerate(zip(weights,clients)) if w>0]
+ if not contrib:
+  raise VAL.NoValidClientsError(dict(client_id=None,accepted=False,stage=VAL.STAGE,
+   reason_code='no_valid_clients',
+   reason='no valid client has positive weight; aggregation refused (fail-closed)',
+   metadata={}))
+ return VAL.checked_weighted_sum(contrib,K_expected=Kx,C_expected=C_expected)
+def agg_undefended_baseline(clients,weights,baseline_name='undefended'):
+ # UNDEFENDED baseline/oracle aggregation BY DESIGN (exact, clipping,
+ # krum, oracle, clean_only): no validation, eligibility masking, or
+ # trusted-C check is claimed, and this path cannot be reached through
+ # defence APIs (agg/aggregate_validated require trusted C_expected).
+ # Masked/non-finite/overflow contributions and malformed weights are
+ # still refused structurally rather than silently coerced.
+ clients=VAL.snapshot_federation(clients)
+ w,mask=VAL.parse_weights(weights,len(clients))
+ contrib=[(i,float(wi),c[0],c[1]) for i,(wi,c) in enumerate(zip(w,clients))
+          if wi>0 and np.isfinite(wi) and (mask is None or not mask[i])]
+ if not contrib:
+  raise VAL.NoValidClientsError(dict(client_id=None,accepted=False,stage=VAL.STAGE,
+   reason_code='no_valid_clients',
+   reason='undefended baseline %s: no client has positive finite weight; '
+          'aggregation refused (fail-closed)' % baseline_name,
+   metadata={'baseline':baseline_name}))
+ return VAL._checked_weighted_sum_undefended_baseline(contrib)
+def feasibility(c,K_expected=None,C_expected=None,client_id=None,validation_out=None):
+ # Phase 1.1 step-0 validation before any norm/comparison.
+ # C_expected: trusted dataset/protocol class count (main: len(set(y)));
+ # never inferred from the untrusted client (Phase 1.1.1).
+ C_expected=VAL.require_trusted_C(C_expected)
+ Kx=K if K_expected is None else K_expected
+ c=VAL.snapshot_client(c)  # exact validated data is scored (TOCTOU)
+ rec=VAL.validate_client(c,Kx,C_expected,client_id=client_id)
+ if validation_out is not None: validation_out.append(rec)
+ if not rec['accepted']:
+  return VAL.bind_client_result([rec['reason_code']],c,Kx,C_expected)
  A,B,n,cnt=c; d=np.diag(A); reasons=[]
  if np.linalg.norm(A-A.T)>1e-4*(np.linalg.norm(A)+1e-9): reasons.append('asymmetry')
  if (d<-1e-6).any() or (d>n+1e-4*n).any(): reasons.append('diag_bound')
@@ -40,13 +101,21 @@ def feasibility(c):
  if (np.abs(A)>bound*(1+1e-4)+1e-6).mean()>0.001: reasons.append('cauchy_A')
  s=B.sum(1)
  if (s<d-1e-4*n-1e-6).mean()>0.001 or (s**2>n*dc*(1+1e-4)+1e-6).mean()>0.001: reasons.append('B_consistency')
- return reasons
-def ours(clients):
- w=np.ones(len(clients)); reasons=[[] for _ in clients]
+ return VAL.bind_client_result(reasons,c,Kx,C_expected)
+def ours(clients,K_expected=None,C_expected=None,client_ids=None,validation_out=None):
+ clients=VAL.snapshot_federation(clients)
+ C_expected=VAL.require_trusted_C(C_expected)  # trusted config/metadata only
+ # Phase 1.1: validate before feasibility/median scoring; invalid -> weight 0.
+ results=VAL.validate_federation(clients,K if K_expected is None else K_expected,
+  C_expected,client_ids)
+ if validation_out is not None: validation_out.extend(results)
+ w=np.array([1.0 if r['accepted'] else 0.0 for r in results]); reasons=[[] for _ in clients]
  for i,c in enumerate(clients):
-  r=feasibility(c); reasons[i]+=r
+  if not results[i]['accepted']:
+   reasons[i].append(results[i]['reason_code']); continue
+  r=feasibility(c,K_expected=K_expected,C_expected=C_expected,client_id=i); reasons[i]+=r
   if r: w[i]=0
- C=clients[0][1].shape[1]; scores=np.full(len(clients),np.nan)
+ C=C_expected; scores=np.full(len(clients),np.nan)
  med={}
  for c in range(C):
   ms=[cl[1][:,c]/cl[3][c] for i,cl in enumerate(clients) if w[i]>0 and cl[3][c]>=3]
@@ -63,21 +132,44 @@ def ours(clients):
     z=(scores[i]-m)/mad
     if z>5: w[i]=0; reasons[i].append('conditional_outlier_reject')
     elif z>3: w[i]=3/z; reasons[i].append('conditional_outlier_downweight')
- return w,reasons
-def methods(clients,mal):
+ return VAL.effective_weights(w,results),reasons  # eligibility immutable
+def methods(clients,mal,C_expected=None):
+ C_expected=VAL.require_trusted_C(C_expected)  # trusted: main len(set(y))
+ clients=VAL.snapshot_federation(clients)
  res={}; flags={}
- res['exact']=agg(clients,np.ones(len(clients)))
- norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in clients]); med=np.median(norms)
- w=np.minimum(1,med/np.maximum(norms,1e-12)); res['clipping']=agg(clients,w); flags['clipping']=w.tolist()
- tot=sum(c[2] for c in clients)
- A=np.median(np.stack([c[0]/c[2] for c in clients]).astype(np.float32),axis=0).astype(float)*tot
- B=np.median(np.stack([c[1]/c[2] for c in clients]),axis=0)*tot; res['median']=(A,B)
- V=np.stack([np.r_[np.diag(c[0])/c[2],(c[1]/c[2]).ravel()] for c in clients])
- D=np.linalg.norm(V[:,None]-V[None],axis=2); np.fill_diagonal(D,np.inf)
- score=np.sort(D,axis=1)[:,:13].sum(1); keep=np.argsort(score)[:16]; w=np.zeros(len(clients)); w[keep]=1
- res['krum']=agg(clients,w); flags['krum']=w.tolist()
- w=np.ones(len(clients)); w[list(mal)]=0; res['oracle']=agg(clients,w)
- w,reasons=ours(clients); res['ours']=agg(clients,w); flags['ours']=w.tolist(); flags['reasons']=reasons
+ # Phase 1.1.2 (priority 7): each undefended baseline is isolated --
+ # a baseline crash/malformed handling is recorded accurately under
+ # flags['baseline_failures'][name] with res[name]=(None,None) and
+ # never aborts or is misreported as the defence evaluation, which
+ # always runs.  Comparison protocol/results on clean data unchanged.
+ def baseline(name,fn):
+  try: res[name]=fn()
+  except Exception as exc:
+   res[name]=(None,None)
+   flags.setdefault('baseline_failures',{})[name]=VAL.failure_record(exc)
+ baseline('exact',lambda: agg_undefended_baseline(clients,np.ones(len(clients)),baseline_name='exact'))
+ def _clipping():
+  norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in clients]); med=np.median(norms)
+  w=np.minimum(1,med/np.maximum(norms,1e-12)); flags['clipping']=w.tolist()
+  return agg_undefended_baseline(clients,w,baseline_name='clipping')
+ baseline('clipping',_clipping)
+ def _median():
+  tot=sum(c[2] for c in clients)
+  A=np.median(np.stack([c[0]/c[2] for c in clients]).astype(np.float32),axis=0).astype(float)*tot
+  B=np.median(np.stack([c[1]/c[2] for c in clients]),axis=0)*tot; return (A,B)
+ baseline('median',_median)
+ def _krum():
+  V=np.stack([np.r_[np.diag(c[0])/c[2],(c[1]/c[2]).ravel()] for c in clients])
+  D=np.linalg.norm(V[:,None]-V[None],axis=2); np.fill_diagonal(D,np.inf)
+  score=np.sort(D,axis=1)[:,:13].sum(1); keep=np.argsort(score)[:16]; w=np.zeros(len(clients)); w[keep]=1
+  flags['krum']=w.tolist()
+  return agg_undefended_baseline(clients,w,baseline_name='krum')
+ baseline('krum',_krum)
+ def _oracle():
+  w=np.ones(len(clients)); w[list(mal)]=0
+  return agg_undefended_baseline(clients,w,baseline_name='oracle')
+ baseline('oracle',_oracle)
+ w,reasons=ours(clients,C_expected=C_expected); res['ours']=agg(clients,w,C_expected=C_expected); flags['ours']=w.tolist(); flags['reasons']=reasons
  return res,flags
 def attack(clients,mal,kind,Z,y,idx,C,rng):
  import copy; cl=[[c[0].copy(),c[1].copy(),c[2],c[3].copy()] for c in clients]
@@ -105,7 +197,7 @@ def main():
      a=accuracy_score(y[idx[i]],np.argmax(Z[idx[i]]@W,axis=1))
      if a>best[0] or (a==best[0] and lam>best[1]): best=(a,lam)
     lams.append(best[1]*best[0]); accs.append(best[0])
-   lam=sum(lams)/sum(accs); W=np.linalg.solve(Ag+lam*np.eye(K),Bg); W=W/(np.linalg.norm(W,axis=0,keepdims=True)+1e-10)
+   lam=sum(lams)/sum(accs); VAL.require_valid_aggregate(Ag,Bg,K_expected=K,C_expected=C); W=np.linalg.solve(Ag+lam*np.eye(K),Bg); W=W/(np.linalg.norm(W,axis=0,keepdims=True)+1e-10)
    pred=np.argmax(Zt@W,axis=1)
    rows.append(dict(ds=d,seed=seed,dist='repro',cond='honest',frac=0,method='upstream_lambda',acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),lam=float(lam)))
    for dist in ['iid','noniid']:
@@ -118,10 +210,14 @@ def main():
     for kind,frac,mal in conds:
      r=np.random.default_rng(4000+seed*100+int(frac*10)+hash(kind)%50)
      cl=base if kind=='honest' else attack(base,mal,kind,Z,y,idx,C,r)
-     res,flags=methods(cl,mal)
+     res,flags=methods(cl,mal,C_expected=C)
      for meth,(A,B) in res.items():
-      pred=solve_pred(A,B,Zt)
-      rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,frac=frac,method=meth,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=mal,flags=flags if meth=='ours' else None))
+      try:
+       pred=solve_pred(A,B,Zt,C_expected=C)
+       rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,frac=frac,method=meth,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=mal,flags=flags if meth=='ours' else None))
+      except Exception as exc:  # per-method failure, accurately attributed
+       rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,frac=frac,method=meth,acc=None,f1=None,mal=mal,flags=flags if meth=='ours' else None,
+        failure=flags.get('baseline_failures',{}).get(meth) or VAL.failure_record(exc)))
     print(d,seed,dist,round(time.time()-t0),flush=True)
  json.dump(rows,open(f'results_shard{shard}.json','w'))
  print('DONE',shard,len(rows),round(time.time()-t0))

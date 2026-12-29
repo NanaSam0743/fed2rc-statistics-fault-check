@@ -16,21 +16,48 @@ def partition(y,beta,rng):
    for i,pt in enumerate(parts):idx[i].extend(pt.tolist())
   if min(len(i) for i in idx)>=5:return [np.array(i) for i in idx]
  raise RuntimeError('partition')
-def methods(cl,mal):
- res={};flags={};res['exact']=R.agg(cl,np.ones(N))
- norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in cl]);w=np.minimum(1,np.median(norms)/np.maximum(norms,1e-12))
- res['clipping']=R.agg(cl,w);flags['clipping']=w.tolist()
- tot=sum(c[2] for c in cl);res['normalisation']=(np.mean([c[0]/c[2] for c in cl],axis=0)*tot,np.mean([c[1]/c[2] for c in cl],axis=0)*tot)
- V=np.stack([np.r_[np.diag(c[0])/c[2],(c[1]/c[2]).ravel()] for c in cl]);D=np.linalg.norm(V[:,None]-V[None],axis=2);np.fill_diagonal(D,np.inf)
- keep=np.argsort(np.sort(D,axis=1)[:,:6].sum(1))[:8];w=np.zeros(N);w[keep]=1;res['krum']=R.agg(cl,w);flags['krum']=w.tolist()
- w=np.ones(N);w[list(mal)]=0;res['oracle']=R.agg(cl,w)
- w,reasons=R.ours(cl);res['ours']=R.agg(cl,w);flags['ours']=w.tolist();flags['reasons']=reasons
- wf=np.array([0.0 if R.feasibility(c) else 1.0 for c in cl]);res['feas_only']=R.agg(cl,wf if wf.sum() else np.ones(N))
- # outlier only: ours weights but restore feasibility-rejected to 1 unless outlier flagged
- wo=np.ones(N)
+def methods(cl,mal,C_expected=None):
+ # C_expected trusted dataset class count (main: len(set(y))); never client-inferred
+ import validate as VAL; C_expected=VAL.require_trusted_C(C_expected)
+ cl=VAL.snapshot_federation(cl)
+ res={};flags={}
+ # Phase 1.1.2 (priority 7): undefended baselines isolated; a baseline
+ # failure is recorded under flags['baseline_failures'] and never
+ # aborts/misreports the defence evaluation below.
+ def baseline(name,fn):
+  try: res[name]=fn()
+  except Exception as exc:
+   res[name]=(None,None)
+   flags.setdefault('baseline_failures',{})[name]=VAL.failure_record(exc)
+ baseline('exact',lambda: R.agg_undefended_baseline(cl,np.ones(N),baseline_name='exact'))
+ def _clipping():
+  norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in cl]);w=np.minimum(1,np.median(norms)/np.maximum(norms,1e-12))
+  flags['clipping']=w.tolist()
+  return R.agg_undefended_baseline(cl,w,baseline_name='clipping')
+ baseline('clipping',_clipping)
+ def _normalisation():
+  tot=sum(c[2] for c in cl);return (np.mean([c[0]/c[2] for c in cl],axis=0)*tot,np.mean([c[1]/c[2] for c in cl],axis=0)*tot)
+ baseline('normalisation',_normalisation)
+ def _krum():
+  V=np.stack([np.r_[np.diag(c[0])/c[2],(c[1]/c[2]).ravel()] for c in cl]);D=np.linalg.norm(V[:,None]-V[None],axis=2);np.fill_diagonal(D,np.inf)
+  keep=np.argsort(np.sort(D,axis=1)[:,:6].sum(1))[:8];w=np.zeros(N);w[keep]=1;flags['krum']=w.tolist()
+  return R.agg_undefended_baseline(cl,w,baseline_name='krum')
+ baseline('krum',_krum)
+ def _oracle():
+  w=np.ones(N);w[list(mal)]=0;return R.agg_undefended_baseline(cl,w,baseline_name='oracle')
+ baseline('oracle',_oracle)
+ records=[]; w,reasons=R.ours(cl,C_expected=C_expected,validation_out=records);res['ours']=R.agg(cl,w,C_expected=C_expected);flags['ours']=w.tolist();flags['reasons']=reasons
+ wf=np.array([0.0 if R.feasibility(c,C_expected=C_expected) else 1.0 for c in cl]);res['feas_only']=R.agg(cl,wf,C_expected=C_expected)  # Phase 1.1 fail-closed: no all-ones fallback
+ # outlier only ablation: restore feasibility-rejected (but validation-
+ # accepted) clients to 1 unless outlier flagged.  Phase 1.1.1:
+ # validation acceptance is immutable eligibility -- a validation-
+ # rejected client stays at exactly 0 and can never be restored here.
+ wo=np.zeros(N)
  for i in range(N):
-  if any('conditional' in x for x in reasons[i]):wo[i]=w[i]
- res['outlier_only']=R.agg(cl,wo)
+  if not records[i]['accepted']: wo[i]=0.0
+  elif any('conditional' in x for x in reasons[i]): wo[i]=w[i]
+  else: wo[i]=1.0
+ res['outlier_only']=R.agg(cl,wo,C_expected=C_expected)
  return res,flags
 def attack(base,mal,kind,Z,y,idx,C,rng):
  cl=[[c[0].copy(),c[1].copy(),c[2],c[3].copy()] for c in base]
@@ -66,9 +93,13 @@ def main():
     for kind,frac,mal in conds:
      r=np.random.default_rng(7000+seed*100+int(frac*10)+abs(hash(kind))%50)
      cl=base if kind=='honest' else attack(base,mal,kind,Z,y,idx,C,r)
-     res,flags=methods(cl,mal)
+     res,flags=methods(cl,mal,C_expected=C)
      for meth,(A,B) in res.items():
-      pred=R.solve_pred(A,B,Zt)
+      try: pred=R.solve_pred(A,B,Zt,C_expected=C)
+      except Exception as exc:
+       import validate as VAL
+       rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,frac=frac,method=meth,acc=None,f1=None,mal=mal,flags=flags if meth=='ours' else None,
+        failure=flags.get('baseline_failures',{}).get(meth) or VAL.failure_record(exc))); continue
       rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,frac=frac,method=meth,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=mal,flags=flags if meth=='ours' else None))
     print(d,seed,dist,round(time.time()-t0),flush=True)
  json.dump(rows,open(f'results3_shard{shard}.json','w'));print('DONE',shard,len(rows),round(time.time()-t0))

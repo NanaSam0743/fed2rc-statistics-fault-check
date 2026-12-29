@@ -1,0 +1,113 @@
+{
+ "study": "Fed2RC Phase 2 E6 Holm across exactly P01-P14 (m=14)",
+ "generated": "2026-12-28 remediation; script remediate_holm_pilot44.py (unit-tested Holm)",
+ "raw_p_recovered": {
+  "P01": {
+   "raw_signflip_p": 3.4332275390625e-05,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P01.signflip_p"
+  },
+  "P05": {
+   "raw_signflip_p": 1.0,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P05.signflip_p"
+  },
+  "P06": {
+   "raw_signflip_p": 0.5,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P06.signflip_p"
+  },
+  "P07": {
+   "raw_signflip_p": 0.5,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P07.signflip_p"
+  },
+  "P08": {
+   "raw_signflip_p": 1.0,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P08.signflip_p"
+  },
+  "P09": {
+   "raw_signflip_p": 0.3125,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P09.signflip_p"
+  },
+  "P10": {
+   "raw_signflip_p": 0.75,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P10.signflip_p"
+  },
+  "P11": {
+   "raw_signflip_p": 0.4375,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P11.signflip_p"
+  },
+  "P13": {
+   "raw_signflip_p": 0.013671875,
+   "source": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json:primaries.P13_quantity.signflip_p"
+  }
+ },
+ "raw_p_unrecovered_locally": {
+  "P02": {
+   "reported_holm_p": 0.16,
+   "note": "Stage B/C rows / final E6 JSON not present in local tree (lab-only); value traceable only to files/fed2rc-phase2-e6-final-20261227.md and tex tab:e6"
+  },
+  "P03": {
+   "reported_holm_p": 1.0,
+   "note": "Stage B/C rows / final E6 JSON not present in local tree (lab-only); value traceable only to files/fed2rc-phase2-e6-final-20261227.md and tex tab:e6"
+  },
+  "P04": {
+   "reported_holm_p": 1.0,
+   "note": "Stage B/C rows / final E6 JSON not present in local tree (lab-only); value traceable only to files/fed2rc-phase2-e6-final-20261227.md and tex tab:e6"
+  },
+  "P12": {
+   "reported_holm_p": 0.005,
+   "note": "Stage B/C rows / final E6 JSON not present in local tree (lab-only); value traceable only to files/fed2rc-phase2-e6-final-20261227.md and tex tab:e6"
+  },
+  "P14": {
+   "reported_holm_p": "<0.0001",
+   "note": "Stage B/C rows / final E6 JSON not present in local tree (lab-only); value traceable only to files/fed2rc-phase2-e6-final-20261227.md and tex tab:e6"
+  }
+ },
+ "reported_holm_p_all": {
+  "P01": 0.0004,
+  "P02": 0.16,
+  "P03": 1.0,
+  "P04": 1.0,
+  "P05": 1.0,
+  "P06": 1.0,
+  "P07": 1.0,
+  "P08": 1.0,
+  "P09": 1.0,
+  "P10": 1.0,
+  "P11": 1.0,
+  "P12": 0.005,
+  "P13": 0.15,
+  "P14": "<0.0001"
+ },
+ "p01": {
+  "raw_signflip_p": 3.4332275390625e-05,
+  "rank_of_14": 2,
+  "multiplier": 13,
+  "holm_adjusted_p_exact": 0.000446319580078125,
+  "holm_adjusted_p_rounded_4dp": 0.0004,
+  "manuscript_value": 0.0004,
+  "verdict": "CONFIRMED: 13*3.4332275390625e-05 = 0.00044632..., rounds to 0.0004 at 4dp",
+  "bound_without_rank_proof": [
+   0.000446319580078125,
+   0.00048065185546875
+  ]
+ },
+ "proof_rank2": "All recovered raw p except P01 are >=0.013671875 >> P01 raw 3.4332275390625e-05. Holm adjusted p is >= raw p, non-decreasing in raw-p order, and adj(P01) <= 14*raw(P01)=0.00048065. P02/P03/P04/P12 reported adj >=0.005, so none can have raw p <= raw(P01) (such a raw p would get adj <= adj(P01) <= 0.000481 < 0.005). P14 reported adj <0.0001 < adj(P01) (>=13*raw(P01)=0.00044632 at any rank>=2, 14*raw at rank 1), so by monotonicity raw(P14) < raw(P01). Exactly one raw p lies below P01: rank 2, multiplier 13, previous adj <0.0001 < 13*raw(P01), hence adj(P01)=13*raw(P01) exactly. This proof takes the reported Holm table's P02/P03/P04/P12/P14 values as given; their raw p-values remain unrecovered locally.",
+ "consistency_checks": {
+  "P13_if_rank4_11x_raw": 0.150390625,
+  "P13_reported": 0.15,
+  "note": "11*0.013671875=0.15039 rounds to reported 0.15, consistent with order P14<P01<P12<P13; not an independent recovery of P12 raw p.",
+  "known_large_raw_all_holm_1": "P05=1.0,P06=P07=0.5,P08=1.0,P09=0.3125,P10=0.75,P11=0.4375: any Holm multiplier >=4 caps P09 at 1; reported 1.0 for all is consistent."
+ },
+ "holm_unit_test": {
+  "input": {
+   "a": 0.01,
+   "b": 0.04,
+   "c": 0.03
+  },
+  "expected": {
+   "a": 0.03,
+   "b": 0.06,
+   "c": 0.06
+  },
+  "pass": true
+ }
+}

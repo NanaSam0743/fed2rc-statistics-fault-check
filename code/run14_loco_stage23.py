@@ -5,12 +5,23 @@ for _v in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_N
     os.environ.setdefault(_v,'1')
 import numpy as np, json, sys, time, resource, math
 import run as R, run4 as R4, run5 as R5, run6 as R6, run8_joint as R8, run9_joint as R9
-from run10_loco_diag import loco_scores as loco_scores_ref
+from run10_loco_diag import loco_scores as loco_scores_ref, _valid_eligible
+import validate as VAL
 def loco_weights(scores, eligible, w_existing):
     # Stage1 Candidate A/C rule verbatim; stable sigmoid for soft arm only
     # (math.exp overflowed at huge z in Stage3 shard1; value identical).
-    wA=np.array(w_existing,float); wC=np.array(w_existing,float)
+    _w,_mask=VAL.parse_weights(w_existing,len(w_existing))
+    _w=np.where(np.isfinite(_w)&(_w>0),_w,0.0)
+    if _mask is not None: _w=np.where(_mask,0.0,_w)
+    w_existing=_w; wA=_w.copy(); wC=_w.copy()
     z={}; act={}
+    # Phase 1.1.1: eligibility is immutable -- non-eligible and
+    # unscored (e.g. validation-rejected) clients stay at exactly 0;
+    # LOCO scoring can only downweight eligible clients, never restore.
+    _elig={i for i in eligible if i in scores and 0<=i<len(wA)}
+    for i in range(len(wA)):
+        if i not in _elig: wA[i]=0.0; wC[i]=0.0
+    eligible=[i for i in eligible if i in _elig]
     if len(eligible)>=5:
         s=np.array([scores[i][1] for i in eligible],float)
         m=np.median(s); mad=np.median(np.abs(s-m))*1.4826
@@ -30,30 +41,37 @@ from scipy.optimize import linear_sum_assignment
 from sklearn.metrics import accuracy_score, f1_score
 K=924
 
-def loco_scores_fast(cl, base, eligible, weights):
+def loco_scores_fast(cl, base, eligible, weights, K_expected=None, C_expected=None):
+    # Phase 1.1: validate before LOCO scoring; invalid excluded fail-closed.
+    eligible,C_expected,cl,base_counts,weights=_valid_eligible(
+        cl,base,eligible,weights,K_expected,C_expected)
+    Kx=K if K_expected is None else K_expected
     if len(eligible)<2: return {}
     L={}
     for i in eligible:
-        A=sum(weights[j]*np.asarray(cl[j][0],float) for j in eligible if j!=i)
-        B=sum(weights[j]*np.asarray(cl[j][1],float) for j in eligible if j!=i)
-        A=(A+A.T)/2+np.eye(K)
+        A,B=VAL.checked_weighted_sum(
+            [(j,float(weights[j]),np.asarray(cl[j][0],float),np.asarray(cl[j][1],float))
+             for j in eligible if j!=i and weights[j]>0],
+            K_expected=Kx,C_expected=C_expected)
+        VAL.require_valid_aggregate(A,B,K_expected=Kx,C_expected=C_expected)
+        A=(A+A.T)/2+np.eye(A.shape[0])
         try:
             cf=cho_factor(A); W=cho_solve(cf,B)
         except Exception:
             W=np.linalg.lstsq(A,B,rcond=None)[0]
         Ai=np.asarray(cl[i][0],float); Bi=np.asarray(cl[i][1],float)
-        cnt=np.asarray(base[i][3],float)
+        cnt=np.asarray(base_counts[i],float)
         L[i]=np.einsum('kc,kc->c',W,Ai@W)-2*np.einsum('kc,kc->c',W,Bi)+cnt
-    C=len(np.asarray(base[0][3],float)); E=np.full(C,np.nan)
+    C=C_expected; E=np.full(C,np.nan)
     for c in range(C):
         num=den=0.0
         for j in eligible:
-            cnt=np.asarray(base[j][3],float)
+            cnt=np.asarray(base_counts[j],float)
             if cnt[c]>0: num+=L[j][c]; den+=cnt[c]
         if den>0: E[c]=num/den
     out={}
     for i in eligible:
-        cnt=np.asarray(base[i][3],float); n=cnt.sum(); pos=cnt>0
+        cnt=np.asarray(base_counts[i],float); n=cnt.sum(); pos=cnt>0
         out[i]=(float(L[i].sum()/n), float((L[i][pos]-cnt[pos]*E[pos]).sum()/n))
     return out
 
@@ -142,14 +160,33 @@ def construct2(cand, cand_idx, ctx, j, seed, dc, sh):
     raise ValueError(cand)
 
 
-def joint_stats_cached(A,B,counts,cache):
-    """run8.joint_stats formulas with cached eigh(A); cache=(lam,Q) or None."""
-    if cache is None:
-        return R8.joint_stats(A,B,counts)
+def joint_stats_cached(A,B,counts,cache,K_expected=None,C_expected=None,client_id=None,cache_basis_A=None):
+    """run8.joint_stats formulas with cached eigh(A); cache=(lam,Q) or None.
+
+    Phase 1.1.2 (priority 5): the cache is trusted only if content-
+    bound to the exact A it was computed from, and that A is either
+    the current A or an explicitly declared cache_basis_A (frozen
+    loco_smart simulation basis).  Unbound/stale caches are ignored
+    and joint_stats is recomputed exactly.
+    """
+    C_expected=VAL.require_trusted_C(C_expected)  # trusted metadata only
+    Kx=K if K_expected is None else K_expected
+    if isinstance(A,np.ndarray) and not np.ma.is_masked(A): A=VAL.snapshot_array(A)
+    if isinstance(B,np.ndarray) and not np.ma.is_masked(B): B=VAL.snapshot_array(B)
+    if isinstance(counts,np.ndarray) and not np.ma.is_masked(counts): counts=VAL.snapshot_array(counts)
+    rec=VAL.validate_arrays(A,B,counts,Kx,C_expected,client_id=client_id)
+    basis_ok = cache is not None and (
+        VAL.is_bound_to(cache,'matrix',VAL.matrix_fingerprint(A,Kx)) or
+        (cache_basis_A is not None and VAL.is_bound_to(
+            cache,'matrix',VAL.matrix_fingerprint(cache_basis_A,Kx))))
+    if not rec['accepted'] or not basis_ok:
+        return R8.joint_stats(A,B,counts,K_expected=K_expected,
+                              C_expected=C_expected,client_id=client_id)
+    _A0,_B0,_cnt0=A,B,counts
     lam,Q=cache; counts=np.asarray(counts,float); n=float(counts.sum()); C=len(counts)
     A=np.asarray(A,float); B=np.asarray(B,float)
     As=(A+A.T)/2; tr=float(np.trace(As)); lmax=float(lam[-1]); S=max(tr,lmax); cut=R8.CUTOFF*S
-    keep=lam>cut if S>0 else np.zeros(K,bool)
+    keep=lam>cut if S>0 else np.zeros(A.shape[0],bool)
     Qr=Q[:,keep]; lr=lam[keep]; Br=Qr.T@B if Qr.shape[1] else np.zeros((0,C))
     Resid=B-Qr@Br if Qr.shape[1] else B.copy()
     rho=float((Resid**2).sum()/(cut*n)) if S>0 and n>0 else (0.0 if not B.any() else float('inf'))
@@ -157,20 +194,49 @@ def joint_stats_cached(A,B,counts,cache):
     pos=counts>0
     slack=np.diag(counts[pos])-G[np.ix_(pos,pos)]; slack=(slack+slack.T)/2
     d=np.sqrt(counts[pos]); sn=slack/np.outer(d,d)
-    return dict(n=n,C=int(C),counts=counts.tolist(),numerical=None,trace=tr,lam_max=lmax,
+    return VAL.bind_arrays_result(dict(n=n,C=int(C),counts=counts.tolist(),numerical=None,trace=tr,lam_max=lmax,
         scale=float(S),cutoff=float(cut),rank=int(keep.sum()),rho=rho,
         slack_norm=float(np.linalg.eigvalsh(sn)[0]) if pos.any() else None,
         slack_raw=float(np.linalg.eigvalsh(slack)[0]) if pos.any() else None,
-        bound_flag=bool(R8.bound_flag(B,counts)),t=0.0)
+        bound_flag=bool(R8.bound_flag(B,counts)),t=0.0),_A0,_B0,_cnt0,Kx,C_expected)
 
-def defence_weights(cl, feas, jst, tol, base):
+def defence_weights(cl, feas, jst, tol, base, K_expected=None, C_expected=None):
+    # Phase 1.1: validate first; invalid clients are hard-rejected with
+    # their validation reason code and excluded from LOCO eligibility.
+    cl=VAL.snapshot_federation(cl)
+    base=VAL.snapshot_federation(base)
+    C_expected=VAL.require_trusted_C(C_expected)  # trusted config/metadata only
+    Kx=K if K_expected is None else K_expected
+    results=VAL.validate_federation(cl,Kx,C_expected)
+    if len(feas)!=len(cl) or len(jst)!=len(cl):
+        raise ValueError('feas/jst length does not match federation size')
+    # Priority 5: precomputed feas/joint trusted only if content-bound
+    # to the exact client (joint: exact A/B with base reference
+    # counts); unbound/stale entries are recomputed, never trusted.
+    feas=list(feas); jst=list(jst)
+    for i,c in enumerate(cl):
+        if not VAL.is_bound_to(feas[i],'client',
+                               VAL.client_fingerprint(c,Kx,C_expected)):
+            feas[i]=R5.feas_psd(c,K_expected=K_expected,C_expected=C_expected,
+                                client_id=i)
+        if not VAL.is_bound_to(jst[i],'arrays',VAL.arrays_fingerprint(
+                c[0],c[1],base[i][3],Kx,C_expected)):
+            jst[i]=R8.joint_stats(c[0],c[1],base[i][3],
+                                  K_expected=K_expected,C_expected=C_expected,
+                                  client_id=i)
     jfl=[R8.flags(s,tol) for s in jst]
-    feas_j=[(list(feas[i][0])+jfl[i],feas[i][1]) for i in range(len(cl))]
+    feas_j=[VAL.bind_client_result(
+             (list(feas[i][0])+jfl[i]+([] if results[i]['accepted']
+              else [results[i]['reason_code']]),feas[i][1]),cl[i],Kx,C_expected)
+            for i in range(len(cl))]
     hard=R6.feas_reasons(feas_j)
-    eligible=[i for i in range(len(cl)) if not hard[i]]
-    w,rs,_,_=R6.combined_w(cl,feas_j)
-    prim=loco_scores_fast(cl,base,eligible,np.asarray(w,float))
+    eligible=[i for i in range(len(cl)) if not hard[i] and results[i]['accepted']]
+    w,rs,_,_=R6.combined_w(cl,feas_j,K_expected=K_expected,C_expected=C_expected)
+    w=VAL.effective_weights(w,results)
+    prim=loco_scores_fast(cl,base,eligible,np.asarray(w,float),
+                          K_expected=K_expected,C_expected=C_expected)
     wA,wC,zs,act=loco_weights(prim,eligible,np.asarray(w,float))
+    wA=VAL.effective_weights(wA,results); wC=VAL.effective_weights(wC,results)
     return dict(w=w,wA=wA,wC=wC,zs=zs,act=act,eligible=eligible,hard=hard,
                 feas_j=feas_j,jfl=jfl,prim=prim,rs=rs)
 
@@ -180,7 +246,7 @@ def loco_smart(base,mal,Z,y,idx,C,base_feas,base_joint,tol,seed,dc):
     eig_cache={}; psd_cache={}
     for i in mal:
         As=(np.asarray(base[i][0],float)+np.asarray(base[i][0],float).T)/2
-        try: eig_cache[i]=np.linalg.eigh(As)
+        try: eig_cache[i]=VAL.bind_eig_cache(np.linalg.eigh(As),base[i][0],K)
         except np.linalg.LinAlgError: eig_cache[i]=None
         psd_cache[i]=R5.psd_check(base[i][0])
     objs,sim_w,sim_wA,sim_z,fallbacks={},{},{},{},{}
@@ -197,12 +263,14 @@ def loco_smart(base,mal,Z,y,idx,C,base_feas,base_joint,tol,seed,dc):
             # count preservation: B class mass row-sum check via counts for hard/soft/syn
             cl[i]=[A,B,base[i][2],base[i][3]]
             if A is ctxs[i]['A'] or np.array_equal(A,base[i][0]):
-                r=R.feasibility(cl[i]); feas[i]=(r,None if r else psd_cache[i])
-                jst[i]=joint_stats_cached(A,B,base[i][3],eig_cache[i])
+                r=R.feasibility(cl[i],C_expected=C)
+                feas[i]=VAL.bind_feas_entry_from_parts((r,None if r else psd_cache[i]),cl[i],K,C)
+                jst[i]=joint_stats_cached(A,B,base[i][3],eig_cache[i],C_expected=C,cache_basis_A=base[i][0])
             else:
-                feas[i]=R5.feas_psd(cl[i]); jst[i]=R8.joint_stats(A,B,base[i][3])
-        dv=defence_weights(cl,feas,jst,tol,base)
-        A,B=R.agg(cl,dv['wA'])
+                feas[i]=R5.feas_psd(cl[i],C_expected=C); jst[i]=R8.joint_stats(A,B,base[i][3],C_expected=C)
+        dv=defence_weights(cl,feas,jst,tol,base,C_expected=C)
+        A,B=R.agg(cl,dv['wA'],C_expected=C)
+        VAL.require_valid_aggregate(A,B,K_expected=K,C_expected=C)
         As=(A+A.T)/2+np.eye(K)
         try: W=cho_solve(cho_factor(As),B)
         except Exception: W=np.linalg.lstsq(As,B,rcond=None)[0]
@@ -244,8 +312,8 @@ def splits_stage3(d,failures):
 def run_dataset(rows,d,conds,tol,verify,failures=None):
     split_iter=R8.splits(d) if failures is None else splits_stage3(d,failures)
     for seed,dc,dist,idx,Z,Zt,base,y,yt,C in split_iter:
-        base_feas=[R5.feas_psd(c) for c in base]
-        base_joint=[R8.joint_stats(c[0],c[1],c[3]) for c in base]
+        base_feas=[R5.feas_psd(c,C_expected=C) for c in base]
+        base_joint=[R8.joint_stats(c[0],c[1],c[3],C_expected=C) for c in base]
         for kind in conds:
             mal=[]
             if kind!='honest':
@@ -256,10 +324,10 @@ def run_dataset(rows,d,conds,tol,verify,failures=None):
             elif kind=='loco_smart': cl,feas,meta=loco_smart(base,mal,Z,y,idx,C,base_feas,base_joint,tol,seed,dc)
             else: raise ValueError(kind)
             jst=list(base_joint)
-            for i in mal: jst[i]=R8.joint_stats(cl[i][0],cl[i][1],base[i][3])
-            t=time.time(); dv=defence_weights(cl,feas,jst,tol,base); tloco=time.time()-t
+            for i in mal: jst[i]=R8.joint_stats(cl[i][0],cl[i][1],base[i][3],C_expected=C)
+            t=time.time(); dv=defence_weights(cl,feas,jst,tol,base,C_expected=C); tloco=time.time()-t
             if verify and not verify.get('done'):
-                ref=loco_scores_ref(cl,base,dv['eligible'],np.asarray(dv['w'],float))
+                ref=loco_scores_ref(cl,base,dv['eligible'],np.asarray(dv['w'],float),C_expected=C)
                 diffs=[abs(ref[i][1]-dv['prim'][i][1]) for i in dv['eligible'] if i in ref and i in dv['prim']]
                 verify['max_score_diff_vs_run10']=float(max(diffs)) if diffs else None
                 verify['done']=True
@@ -267,16 +335,20 @@ def run_dataset(rows,d,conds,tol,verify,failures=None):
             if kind=='loco_smart':
                 simdiff=float(max(abs(meta['sim_mal_weights_locoA'][meta['chosen']][j]-dv['wA'][i])
                                   for j,i in enumerate(mal)))
-            meths=R4.get_methods(cl,mal,full=True,extra=False); meths.pop('ours',None)
-            meths['current_joint']=(R.agg(cl,dv['w']),np.asarray(dv['w'],float),dv['rs'],0)
-            meths['loco_A']=(R.agg(cl,dv['wA']),dv['wA'],None,tloco)
-            meths['loco_soft_C']=(R.agg(cl,dv['wC']),dv['wC'],None,tloco)
-            for meth,((A,B),mw,_,_) in meths.items():
-                pred=R4.solve_pred(A,B,Zt)
+            meths=R4.get_methods(cl,mal,full=True,extra=False,C_expected=C); meths.pop('ours',None)
+            meths['current_joint']=(R.agg(cl,dv['w'],C_expected=C),np.asarray(dv['w'],float),dv['rs'],0)
+            meths['loco_A']=(R.agg(cl,dv['wA'],C_expected=C),dv['wA'],None,tloco)
+            meths['loco_soft_C']=(R.agg(cl,dv['wC'],C_expected=C),dv['wC'],None,tloco)
+            for meth,((A,B),mw,_rs,_) in meths.items():
+                try:
+                    pred=R4.solve_pred(A,B,Zt,C_expected=C)
+                    _acc=float(accuracy_score(yt,pred)); _f1=float(f1_score(yt,pred,average='macro',zero_division=0)); _fail=None
+                except Exception as exc:
+                    _acc=_f1=None
+                    _fail=(_rs.get('baseline_failure') if isinstance(_rs,dict) else None) or VAL.failure_record(exc)
                 m=dict(meta) if meth=='loco_A' else {k:meta[k] for k in meta if k!='objectives'}
-                rows.append(dict(ds=d,seed=seed,dist=dist,cond=kind,method=meth,
-                    acc=float(accuracy_score(yt,pred)),
-                    f1=float(f1_score(yt,pred,average='macro',zero_division=0)),
+                _row=dict(ds=d,seed=seed,dist=dist,cond=kind,method=meth,
+                    acc=_acc,f1=_f1,
                     mal=list(mal),weights=np.asarray(mw,float).tolist(),
                     chosen=meta.get('chosen'),meta=m,t_defence_split=tloco,
                     sim_final_wA_maxdiff=simdiff,
@@ -284,7 +356,9 @@ def run_dataset(rows,d,conds,tol,verify,failures=None):
                     hard=dv['hard'],existing_weights=np.asarray(dv['w'],float).tolist(),
                     excess=[dv['prim'].get(i,(None,None))[1] for i in range(10)],
                     loco_z=[dv['zs'].get(i) for i in range(10)],
-                    loco_action=[dv['act'].get(i) for i in range(10)]))
+                    loco_action=[dv['act'].get(i) for i in range(10)])
+                if _fail: _row['failure']=_fail
+                rows.append(_row)
         print(d,seed,dist,flush=True)
 
 def main():

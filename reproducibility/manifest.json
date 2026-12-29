@@ -1,0 +1,1757 @@
+{
+ "package": "Fed2RC PBSS/integration/SAC/non-UCR/Ed25519 reproducibility package 2026-12-28 (claim-audit extension)",
+ "status": "local only; submission HOLD; nothing submitted/sent/uploaded; manuscript claim-audit edits applied 2026-12-28, hash updated",
+ "goal_workspace": "repository root",
+ "paths_relative_to": "goal workspace root",
+ "environment": {
+  "python": "3.12.3",
+  "venv": "a local venv (recreate from requirements.txt) (outside goal workspace; recreate from requirements)",
+  "packages_present_in_venv": {
+   "numpy": "1.26.4",
+   "scipy": "1.17.1",
+   "scikit-learn": "1.9.1",
+   "sktime": "1.3.0",
+   "pandas": "3.0.6",
+   "scikit-base": "1.2.2"
+  },
+  "note": "system python3 has numpy 1.26.4 only of the above (no scipy/sklearn/sktime); use the venv or install requirements.txt pins"
+ },
+ "studies": [
+  {
+   "id": "pbss_pilot1",
+   "dir": "studies/pbss_pilot_20261228",
+   "title": "PBSS pilot 1 (FAILED as registered, cap-stopped)",
+   "datasets": [
+    "DistalPhalanxTW",
+    "ECG5000",
+    "Plane",
+    "SyntheticControl",
+    "Earthquakes",
+    "WormsTwoClass"
+   ],
+   "seeds": [
+    30,
+    31
+   ],
+   "cap": 1200,
+   "spent": "1183.0 (incl. smoke 28.55)",
+   "verdict": "FAIL",
+   "config": "UCR MiniRocket K=924, N=10, 2 malicious, iid/beta0.5/beta0.1/shifted; leaf=salt|idx|label|row (early schema)",
+   "run": "lab 3 workers nice-10 (historical); code: pilot.py + analyze.py; needs ucr.zip + code-package",
+   "files": [
+    {
+     "path": "studies/pbss_pilot_20261228/PILOT_REPORT.md",
+     "sha256": "71d50b618344cd396db3bc7ebe58161ca48ed742c5b689734d7a08a69fbd3f6d",
+     "bytes": 2107
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/PREREGISTRATION.md",
+     "sha256": "5337d4c52de32e2dc66a4a1d8a47e87dbe4dab0671b4b46215ec5733cb6a7161",
+     "bytes": 3754
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/analyze.py",
+     "sha256": "58094d9872d2461ca670fc421d8a6fedb9098600a1ccef13165a309d20493030",
+     "bytes": 5567
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/pilot.py",
+     "sha256": "efb7f00344a88a4401c9c85be021744c1abdce1873f396e658602dc9b59ed53b",
+     "bytes": 14590
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/pilot_result.json",
+     "sha256": "c538efd21cd6296f31ed2bf7aa12509d2dd58591f2074a2ce404bfc37f600815",
+     "bytes": 6943
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/worker0.log",
+     "sha256": "6d47dc88e8469f856ca4746faa74f531c580b70790eaa3d6983ce1b5e5855017",
+     "bytes": 1468
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/worker1.log",
+     "sha256": "3a38fa25a27216da3fef08b141c6d2956fd3e11f5e970e8b8461b4cb87b19a6a",
+     "bytes": 1489
+    },
+    {
+     "path": "studies/pbss_pilot_20261228/worker2.log",
+     "sha256": "60935131225e9225243714394e2c577b501d2125455950a37ac71c75a225e90a",
+     "bytes": 1534
+    }
+   ],
+   "out": {
+    "path": "studies/pbss_pilot_20261228/out",
+    "task_files": 40,
+    "note": "per-task checkpoints referenced by path, not copied/hashed individually; schedule.json/budget_ledger.json inside"
+   }
+  },
+  {
+   "id": "pbss_pilot2",
+   "dir": "studies/pbss_pilot2_20261228",
+   "title": "PBSS pilot 2 (realised-tamper denominator preregistered)",
+   "datasets": [
+    "TwoPatterns",
+    "StarLightCurves",
+    "EthanolLevel",
+    "ChlorineConcentration",
+    "MixedShapesRegularTrain",
+    "SwedishLeaf"
+   ],
+   "seeds": [
+    40,
+    41
+   ],
+   "cap": 3000,
+   "spent": "~1485.5 (1456.0 tasks + ~29.5 smoke)",
+   "verdict": "PASS",
+   "config": "UCR MiniRocket K=924, N=10, 2 malicious, iid/beta0.5/beta0.1/shifted; early leaf schema",
+   "run": "lab 3 workers nice-10 (historical); pilot.py + analyze.py",
+   "files": [
+    {
+     "path": "studies/pbss_pilot2_20261228/PILOT_REPORT.md",
+     "sha256": "55efbb41da12d2f8234be14b842938cf5e65e0749cae840f6199b811ae864c27",
+     "bytes": 2009
+    },
+    {
+     "path": "studies/pbss_pilot2_20261228/PREREGISTRATION.md",
+     "sha256": "c75871a44ef29fc8a808947a2d1d575f751de1d44ee9338bbae15376e34b6163",
+     "bytes": 3214
+    },
+    {
+     "path": "studies/pbss_pilot2_20261228/analyze.py",
+     "sha256": "8117a4c1794736856e6fb1f4af6ded2b69756e77785cd090a11622cf8dad01eb",
+     "bytes": 5757
+    },
+    {
+     "path": "studies/pbss_pilot2_20261228/pilot.py",
+     "sha256": "e0e8efeda6265416bbad9db2b0e20399c7a8046e97fb2346d688d1f8fc82c548",
+     "bytes": 14624
+    },
+    {
+     "path": "studies/pbss_pilot2_20261228/pilot_result.json",
+     "sha256": "a930e245c1cb724c8da3f96f6c658f5de4b6c37ea1e91c4dae5e9d8778b3ab83",
+     "bytes": 7809
+    }
+   ],
+   "out": null
+  },
+  {
+   "id": "pbss_provenance",
+   "dir": "studies/pbss_provenance_20261228",
+   "title": "PBSS provenance synthetic protocol test (fuller binding)",
+   "datasets": [
+    "synthetic K=64 C=4, 100 panels x 10 clients"
+   ],
+   "seeds": [
+    50,
+    51
+   ],
+   "cap": 100,
+   "spent": "3.40",
+   "verdict": "PASS",
+   "config": "standalone numpy-only; leaf binds salt,assignment,client,version,idx,label,row (no length-prefix/domain tag in this implementation)",
+   "run": "python3 provenance.py  (writes provenance_result.json beside itself; run in a copy)",
+   "files": [
+    {
+     "path": "studies/pbss_provenance_20261228/PREREGISTRATION.md",
+     "sha256": "349798c939550e76da7ae8feda4c7d0ae55f753c0dbf933e64a8cfd8975a52ec",
+     "bytes": 2562
+    },
+    {
+     "path": "studies/pbss_provenance_20261228/PROVENANCE_REPORT.md",
+     "sha256": "68c0db687d0b104100ed80eaedd573b5bd5f576402dedf2f9f428c8dc3b9c403",
+     "bytes": 1359
+    },
+    {
+     "path": "studies/pbss_provenance_20261228/provenance.py",
+     "sha256": "24be726e04d3dd469e486210eb2ff88aa1af8402370d86f093aef4ef9f30afea",
+     "bytes": 6263
+    },
+    {
+     "path": "studies/pbss_provenance_20261228/provenance_result.json",
+     "sha256": "ad48583b638ca4a237ea430a1a3990bcb53db24f8e768acb918002025644b579",
+     "bytes": 1047
+    }
+   ],
+   "out": null
+  },
+  {
+   "id": "pbss_confirmatory",
+   "dir": "studies/pbss_confirmatory_20261228",
+   "title": "PBSS confirmatory (leaf-only schema, auditor recompute)",
+   "datasets": [
+    "CricketX",
+    "FaceAll",
+    "HandOutlines",
+    "LargeKitchenAppliances",
+    "RefrigerationDevices",
+    "ScreenType",
+    "Strawberry",
+    "UWaveGestureLibraryX"
+   ],
+   "seeds": [
+    50,
+    51,
+    52
+   ],
+   "cap": 3500,
+   "spent": "2956.92 (2927.66 tasks + 29.26 smoke)",
+   "verdict": "PASS",
+   "config": "UCR MiniRocket K=924, N=10, iid/beta0.5/beta0.1/shifted, 96 splits; leaf=SHA256(salt16||idx8LE||label4LE||float64 row); submission=(A,B,n,counts) only",
+   "run": "lab 3 workers nice-10 (historical); confirmatory.py + analyze.py; note analyze_out.json is two concatenated JSON objects (invalid single JSON), confirmatory_result.json is canonical",
+   "files": [
+    {
+     "path": "studies/pbss_confirmatory_20261228/CONFIRMATORY_REPORT.md",
+     "sha256": "f0918869bd6223ac5a7ee355fcf1340c07e4772cd939824db42f8e713ec5abca",
+     "bytes": 2958
+    },
+    {
+     "path": "studies/pbss_confirmatory_20261228/PREREGISTRATION.md",
+     "sha256": "30522ce7a0270841ebd37fef8ae3b30e03f824b6fe7037896ccec23dcf767b70",
+     "bytes": 3050
+    },
+    {
+     "path": "studies/pbss_confirmatory_20261228/analyze.py",
+     "sha256": "ef7150fd1126753ccf367c54135add75b59fb5dd6783fa4446f11fcf7799e45f",
+     "bytes": 6462
+    },
+    {
+     "path": "studies/pbss_confirmatory_20261228/analyze_out.json",
+     "sha256": "6442e05fa2d41e5a00b483711c97a9d2028f68cf65e9f20279f4f264a541b3c1",
+     "bytes": 3782
+    },
+    {
+     "path": "studies/pbss_confirmatory_20261228/confirmatory.py",
+     "sha256": "f66a81c9559e4255987ada7e2694386d439fcc4ca5eb191e9064d428b99ca5c8",
+     "bytes": 15183
+    },
+    {
+     "path": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+     "sha256": "a4d62b6ac1215eff322c7c9dc56339f04d772de08f810b1ef369cc440c0400ec",
+     "bytes": 40991
+    }
+   ],
+   "out": null
+  },
+  {
+   "id": "pbss_integration",
+   "dir": "studies/pbss_integration_20261228",
+   "title": "PBSS+Fed2RC end-to-end integration (fuller binding PBSS-LEAF-v2)",
+   "datasets": [
+    "CricketY",
+    "DistalPhalanxOutlineCorrect",
+    "MedicalImages",
+    "MiddlePhalanxTW",
+    "OSULeaf",
+    "ProximalPhalanxTW",
+    "SmallKitchenAppliances",
+    "SmoothSubspace"
+   ],
+   "seeds": [
+    60,
+    61
+   ],
+   "cap": 3500,
+   "spent": "1732.17 (1700.65 tasks + 31.52 smoke/feasibility)",
+   "verdict": "PASS 12/12 gates",
+   "config": "UCR MiniRocket K=924, N=10, iid/beta0.5/beta0.1/shifted, 64 splits, Level A by preregistered smoke ladder",
+   "run": "local single worker nice-10; integration.py --outdir <dir> [--smoke|--feasibility] then analyze.py; per-task checkpoints in out/tasks/ (referenced, not copied)",
+   "files": [
+    {
+     "path": "studies/pbss_integration_20261228/INTEGRATION_REPORT.md",
+     "sha256": "965ac045cd454208f8b802b98043a992990ba2d6698b2cc00954111947881775",
+     "bytes": 5928
+    },
+    {
+     "path": "studies/pbss_integration_20261228/PREREGISTRATION.md",
+     "sha256": "610f507cab7b9ccba2f3110547186ecc490f942a2100e3a3e395673b635881a0",
+     "bytes": 8710
+    },
+    {
+     "path": "studies/pbss_integration_20261228/analyze.py",
+     "sha256": "50c22a2fc47bb81669a7f73c2068e9a012bce1f2811f52854bc68fc7874c21dc",
+     "bytes": 9874
+    },
+    {
+     "path": "studies/pbss_integration_20261228/integration.py",
+     "sha256": "cb86e466b4bfc5654f1bc4a21059e9392f3bb0d57201ed33b0d66b9a57f1c91d",
+     "bytes": 29288
+    },
+    {
+     "path": "studies/pbss_integration_20261228/integration_result.json",
+     "sha256": "53d6f37376e9546be56899c6c3f6077642487bf56d90453f106a71d17009fc85",
+     "bytes": 10883
+    }
+   ],
+   "out": {
+    "path": "studies/pbss_integration_20261228/out",
+    "task_files": 65,
+    "note": "per-task checkpoints referenced by path, not copied/hashed individually; schedule.json/budget_ledger.json inside"
+   }
+  },
+  {
+   "id": "trusted_source_pilot",
+   "dir": "studies/trusted_source_pilot_20261228",
+   "title": "Trusted-source SAC pilot v1 (exclusion, damage gate FAIL) + v2 (salvage, PASS); Ed25519",
+   "datasets": [
+    "Adiac",
+    "AllGestureWiimoteX",
+    "FiftyWords",
+    "ShapesAll",
+    "Wafer",
+    "WordSynonyms"
+   ],
+   "seeds": [
+    70,
+    71,
+    72,
+    73
+   ],
+   "cap": "1600 (v1) + 1600 (v2); result.json cap field=1400 (smoke reserve, see report)",
+   "spent": "v1 ~613 (454.86 + smokes/crash ~158); v2 452.54 + ~10 crashed attempt",
+   "verdict": "v1 FAIL damage gate; v2 PASS",
+   "config": "UCR, local MiniRocket-style PPV feature map deviation (not sktime), pure-Python Ed25519 RFC8032, single simulated source, 48 splits/version",
+   "run": "local nice-10; pilot.py (v1), pilot_v2.py (v2); result.json holds raw rows only, aggregates recomputed by verify_package.py",
+   "files": [
+    {
+     "path": "studies/trusted_source_pilot_20261228/PILOT_REPORT.md",
+     "sha256": "f221eb0224567aa91a3f48e31d3352d97e5f9b884ff765aafe6284d8ad9b6805",
+     "bytes": 6636
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/PREREGISTRATION.md",
+     "sha256": "6357ece06c38c722e8fab1dac9a96a8facb871847622296d08d212b8638503cd",
+     "bytes": 12129
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/THEORY_NOTE.md",
+     "sha256": "482c421e6ce34bf60808776baadd076b3fb5538584da160d6a8e7130d0d9e8f0",
+     "bytes": 3389
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/V2_PREREGISTRATION.md",
+     "sha256": "3bbbc8ead7673999496a2516a455a419f3db77b35cf43f99408cd85b11fc4c7b",
+     "bytes": 2713
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/pilot.py",
+     "sha256": "30d7cb470cdcde8abfbb3ade09c8c5e4778c080fe9871a06225194fc1fd37cee",
+     "bytes": 20685
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/pilot_result.json",
+     "sha256": "37e8582d0ded8634b0de192d23e84cd0b1423648f8938c459fe191ac6c3138fd",
+     "bytes": 149045
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/pilot_v2.py",
+     "sha256": "175401fe57257584834d3351d2cb4a45dee3c0e56637fce79b038a3bcb7dcac9",
+     "bytes": 20839
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/pilot_v2_result.json",
+     "sha256": "b7158bb9499a06e3dd49c45efa0d49f05a0c8471804906b350aed189b668e75f",
+     "bytes": 149290
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/run.log",
+     "sha256": "463ed2572243d1639e66b04bde3aaf2e048d1696d1b19fd5dbbe49dc7752ea60",
+     "bytes": 2796
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/run_attempt1_crash.log",
+     "sha256": "2c08d7928c2d8701347eee987bef04406446f94fd9124511b74d36e414667a1a",
+     "bytes": 1774
+    },
+    {
+     "path": "studies/trusted_source_pilot_20261228/run_v2.log",
+     "sha256": "407b806ae53977e7ce45265bd4eae0226e57eb7debfb28b082f90992210708c5",
+     "bytes": 2796
+    }
+   ],
+   "out": null
+  },
+  {
+   "id": "pbss_sac_integration",
+   "dir": "studies/pbss_sac_integration_20261228",
+   "title": "Combined PBSS+Fed2RC+SAC-salvage integration (HMAC SAC)",
+   "datasets": [
+    "CricketX",
+    "DistalPhalanxTW",
+    "LargeKitchenAppliances",
+    "MiddlePhalanxOutlineCorrect",
+    "ProximalPhalanxOutlineCorrect",
+    "RefrigerationDevices",
+    "SwedishLeaf",
+    "SyntheticControl"
+   ],
+   "seeds": [
+    70,
+    71,
+    72,
+    73
+   ],
+   "cap": 6000,
+   "spent": "4100.49 (4065.55 tasks + 34.94 smoke/feasibility)",
+   "verdict": "PASS 10/10 gates",
+   "config": "UCR MiniRocket K=924, N=10, iid/beta0.5/beta0.1/shifted, 128 splits, Level B by smoke ladder; SAC=HMAC-SHA256 manifest, symmetric key held server-side, single source, no rotation/revocation",
+   "run": "local nice-10 1 thread; experiment.py --outdir <dir> then analyze.py; checkpoints out/tasks/ referenced not copied",
+   "files": [
+    {
+     "path": "studies/pbss_sac_integration_20261228/PREREGISTRATION.md",
+     "sha256": "de4f1e1ba1c91f571349d48f2a1f6ea4e96c20d934379eb000d01e0091fabe37",
+     "bytes": 10971
+    },
+    {
+     "path": "studies/pbss_sac_integration_20261228/REPORT.md",
+     "sha256": "f130e2d876c07c42d9a0be21e2b9522f00fa4ebb5787cd6417a6ae15759b27df",
+     "bytes": 9391
+    },
+    {
+     "path": "studies/pbss_sac_integration_20261228/analyze.py",
+     "sha256": "0cc0f0385b14e2892dd6436aa7c83bba93b585dc6d95c25f22db4c69d296aae0",
+     "bytes": 15502
+    },
+    {
+     "path": "studies/pbss_sac_integration_20261228/experiment.py",
+     "sha256": "d619903fcb0e0d83b95567d75034bdaec7a91e076f2edae3267c2b0495609224",
+     "bytes": 30054
+    },
+    {
+     "path": "studies/pbss_sac_integration_20261228/result.json",
+     "sha256": "4c1a4ebc5fa8034da55ca2bc47937e2ba77fd0eade3166c6c9f5f254f7ab7811",
+     "bytes": 34809
+    }
+   ],
+   "out": {
+    "path": "studies/pbss_sac_integration_20261228/out",
+    "task_files": 129,
+    "note": "per-task checkpoints referenced by path, not copied/hashed individually; schedule.json/budget_ledger.json inside"
+   }
+  },
+  {
+   "id": "nonucr_crosssilo",
+   "dir": "studies/nonucr_crosssilo_20261228",
+   "title": "Non-UCR simulated cross-silo-style pipeline (C0* domain-adapted)",
+   "datasets": [
+    "iris",
+    "wine",
+    "breast_cancer",
+    "digits",
+    "sonar(40)",
+    "ionosphere(59)",
+    "spambase(44)",
+    "vehicle(54)",
+    "segment(36)",
+    "pendigits(32)",
+    "letter(6)",
+    "satimage(182)"
+   ],
+   "seeds": [
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "cap": 6000,
+   "spent": "215.37 (213.30 tasks + 2.06 smoke)",
+   "verdict": "PASS 10/10 gates (evaluated C0* configuration)",
+   "config": "raw standardised features, d-aware ridge, N=10 silos, iid/noniid0.5/severe0.1/quantity_label/shifted, 300 splits, Level A; C0* removes exactly 4 [0,1]-domain codes",
+   "run": "local nice-10 1 thread; experiment.py --outdir <dir> then analyze.py; OpenML fetch needs network or sklearn cache (see README)",
+   "files": [
+    {
+     "path": "studies/nonucr_crosssilo_20261228/PREREGISTRATION.md",
+     "sha256": "42678072748c069bcbe2c8ba22e0b6b4d5d6484cb8068d42c4cd81f666ceff7f",
+     "bytes": 15914
+    },
+    {
+     "path": "studies/nonucr_crosssilo_20261228/REPORT.md",
+     "sha256": "f4c857f9bd1604e863f15fbfe991c240509e8e6098fa12c9f1b5749109755a8f",
+     "bytes": 11032
+    },
+    {
+     "path": "studies/nonucr_crosssilo_20261228/analyze.py",
+     "sha256": "2a9881d624c857481694229c12b471b7c4d87ce0978d9a539ec678873f9c6b62",
+     "bytes": 17755
+    },
+    {
+     "path": "studies/nonucr_crosssilo_20261228/experiment.py",
+     "sha256": "eab565173a2fc1e1e53e2d172473985542e678cb840715ba4666550d06283e2d",
+     "bytes": 39613
+    },
+    {
+     "path": "studies/nonucr_crosssilo_20261228/result.json",
+     "sha256": "fd565fa5ff155fbbb503de0ce2c28a41a9537d8db1039629f8cb3ef6d3217a69",
+     "bytes": 36099
+    }
+   ],
+   "out": {
+    "path": "studies/nonucr_crosssilo_20261228/out",
+    "task_files": 301,
+    "note": "per-task checkpoints referenced by path, not copied/hashed individually; schedule.json/budget_ledger.json inside"
+   }
+  },
+  {
+   "id": "ed25519_multisource_sac",
+   "dir": "studies/ed25519_multisource_sac_20261228",
+   "title": "Multi-source Ed25519 source-attested commitment simulation (reused non-UCR panel, C0*)",
+   "datasets": [
+    "breast_cancer",
+    "ionosphere",
+    "iris",
+    "sonar",
+    "vehicle",
+    "wine"
+   ],
+   "seeds": [
+    90,
+    91,
+    92
+   ],
+   "cap": 3000,
+   "spent": "29.03 (27.11 tasks + 1.92 smoke)",
+   "verdict": "PASS 9/9 gates (single-machine simulation; compromised source accepted 108/108)",
+   "config": "6 datasets reused from non-UCR panel, fresh seeds, iid/noniid0.5/severe0.1, no shifted regime, N=10, 2 malicious, raw standardised features, C0* domain-adapted weights, fuller integration leaf binding, 3 sources, registrar registry, rotation/revocation states; iris no material poison cells, omission noop 18/108 accepted",
+   "run": "local nice-10 1 thread (historical); experiment.py --outdir <fresh dir> then analyze.py; pure-Python Ed25519 (not constant-time/production)",
+   "files": [
+    {
+     "path": "studies/ed25519_multisource_sac_20261228/PREREGISTRATION.md",
+     "sha256": "6bdb4c696264cee2ea184557b7cdb0fb5501a0a4a1196d442de7ea477949fe4b",
+     "bytes": 10678
+    },
+    {
+     "path": "studies/ed25519_multisource_sac_20261228/REPORT.md",
+     "sha256": "46fd6a34ac50b318adb3bb5f429739eba545886f36f1d5cb6706cb31cfced00b",
+     "bytes": 10010
+    },
+    {
+     "path": "studies/ed25519_multisource_sac_20261228/analyze.py",
+     "sha256": "0770da6d7cb67cbd1d64b8be204dd3d5865458827d3695032211decbb590891a",
+     "bytes": 11360
+    },
+    {
+     "path": "studies/ed25519_multisource_sac_20261228/experiment.py",
+     "sha256": "ef9aee9843be8034e85e394a2b4f768701ef6a98ff45eb6d37ef807a84294e84",
+     "bytes": 31353
+    },
+    {
+     "path": "studies/ed25519_multisource_sac_20261228/result.json",
+     "sha256": "9f8cc6abe4aefe306d0dcd0e41f7ab4e20331d678bcf7fb92b646f7a167740b8",
+     "bytes": 39588
+    }
+   ],
+   "out": {
+    "path": "studies/ed25519_multisource_sac_20261228/out",
+    "task_files": 55,
+    "note": "per-task checkpoints referenced by path, not copied/hashed individually; schedule.json/budget_ledger.json inside"
+   }
+  },
+  {
+   "id": "pbss_theory",
+   "dir": "studies/pbss_theory_20261228",
+   "title": "PBSS theory note + numeric bound checks",
+   "datasets": [
+    "synthetic numeric trials"
+   ],
+   "seeds": "in verify_bound*.py",
+   "cap": "n/a",
+   "spent": "small local",
+   "verdict": "bound checks PASS (outputs saved)",
+   "config": "THEORY.md + theory_fragment.tex; verify_bound.py, verify_bound_spectral.py",
+   "run": "python3 verify_bound.py; python3 verify_bound_spectral.py (numpy only)",
+   "files": [
+    {
+     "path": "studies/pbss_theory_20261228/THEORY.md",
+     "sha256": "f2a5533320ef6a04e9681de8d2fc59e242e03317c66a0cc761d0ccd97382016a",
+     "bytes": 28755
+    },
+    {
+     "path": "studies/pbss_theory_20261228/theory_fragment.tex",
+     "sha256": "1232bbd99b09ffcbb2fbf56a8cd509097a640531c825eca0265eaff85bfff771",
+     "bytes": 6577
+    },
+    {
+     "path": "studies/pbss_theory_20261228/verify_bound.py",
+     "sha256": "0f1cfe94a09dff3a0fed70ddba1d080ba8436dfceace7fa3f202f84bfe39f48b",
+     "bytes": 6082
+    },
+    {
+     "path": "studies/pbss_theory_20261228/verify_bound_output.txt",
+     "sha256": "e7d7c8e481a3cbfde8f9bc713bf6596ac1dda36565cf754f4645fd630e32dcc3",
+     "bytes": 2373
+    },
+    {
+     "path": "studies/pbss_theory_20261228/verify_bound_spectral.py",
+     "sha256": "dc041b2ca71a1ea6199037fcc055236b53388593c4769a3ff0442c106a0346ca",
+     "bytes": 4570
+    },
+    {
+     "path": "studies/pbss_theory_20261228/verify_bound_spectral_output.txt",
+     "sha256": "f4e046861ca2599c27e714b75a35cc90feb2597ff133bcd3ee92214c64b51cb1",
+     "bytes": 159
+    }
+   ],
+   "out": null
+  }
+ ],
+ "shared_dependencies": [
+  {
+   "path": "code/common.py",
+   "sha256": "cf7db49344effe24d1824dabebfccd3c9ccb4b240bd2de079a09da6abbf4b340",
+   "bytes": 1135
+  },
+  {
+   "path": "code/run.py",
+   "sha256": "722a11b027a0c35082f3192a197c43584868bfacf1ff24d752dee35c57fb983a",
+   "bytes": 12750
+  },
+  {
+   "path": "code/run4.py",
+   "sha256": "f02178a85ab32fd12a119a1698171dcb0ef43654268c5e8a4e66504d064efe25",
+   "bytes": 13892
+  },
+  {
+   "path": "code/run5.py",
+   "sha256": "c86ae7286153dbce0b18d821cd163c02bf5fd881e4fefb995c0b084e2af240f7",
+   "bytes": 10289
+  },
+  {
+   "path": "code/run6.py",
+   "sha256": "bfab4b135d399c568cbf3917199d7ce213f7d9fe60d1603764c9121affd74b60",
+   "bytes": 11861
+  },
+  {
+   "path": "code/run8_joint.py",
+   "sha256": "633ed1bd57022f952063d7722c4769bf52d37aa60535305c414829e5bb8c7ad5",
+   "bytes": 11014
+  },
+  {
+   "path": "code/run9_joint.py",
+   "sha256": "6a05cacb13406bd56bef77bcdb87b81a6abb46d888550cf7678368283e50f641",
+   "bytes": 18445
+  },
+  {
+   "path": "code/run10_loco_diag.py",
+   "sha256": "27678501a837d4f2dfa7a7b995347c5e0bfb5838f4ef784cf52d42a855624cba",
+   "bytes": 6770
+  },
+  {
+   "path": "code/run14_loco_stage23.py",
+   "sha256": "e8b8bd78e47637ccee8ea24d10778bb5ff653e0bb79006b8cf2951a469a34fd4",
+   "bytes": 21027
+  },
+  {
+   "path": "code/validate.py",
+   "sha256": "fbc812c3a0baf3446378c65359e5fbd75a107504937c8aab0f92a4a01a2a5ff6",
+   "bytes": 43807
+  },
+  {
+   "path": "./requirements.txt",
+   "sha256": "e0a683d470ea9c172da61c4b0f1b2e0e46273b09c71afe5cd07fcb5dd4bc18f7",
+   "bytes": 62
+  },
+  {
+   "path": "./README.md",
+   "sha256": "950df0ead43292a0526b939b96aa969a7e557ef68b49dcfec11f77b1d1ee33e9",
+   "bytes": 9623
+  },
+  {
+   "path": "files/fed2rc-paper/fed2rc_paper_phase2_final.tex",
+   "sha256": "00d6a973ea276b2e505b51e1362bf839e3b33636b20691039efa16ff7c71759b",
+   "bytes": 120226
+  },
+  {
+   "path": "studies/pbss_provenance_audit_20261228.md",
+   "sha256": "af4ad906d45875ec9989186707f553c24f942ecab3c77d96d43120256456359d",
+   "bytes": 3709
+  },
+  {
+   "path": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "sha256": "f01565c808476e9aea03a6c09b069da57bf558fcec11906cbfe24af7d8d686f1",
+   "bytes": 65881
+  },
+  {
+   "path": "files/fed2rc-phase2-e6-final-20261227.md",
+   "sha256": "154280be0d599755775e0b2075e57b5a4289c771b3e0d4372fe1ccad0a334b70",
+   "bytes": 2878
+  }
+ ],
+ "data_files": [
+  {
+   "path": "code/ucr.zip",
+   "md5": "01330c39d2f2fbc18774ee4207520976",
+   "bytes": 304078648,
+   "note": "UCR 2018 archive, Zenodo 11198697 CC BY 4.0 (per ./README.md); referenced by path+md5, not copied (290MB). Code expects it at code/ucr.zip via common.BASE override, NOT beside common.py as code-package README states for the standalone package."
+  }
+ ],
+ "headline_checks": [
+  {
+   "label": "pilot1 material detected 424",
+   "file": "studies/pbss_pilot_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "material_detection",
+    "detected"
+   ],
+   "expected": 424,
+   "tol": 0
+  },
+  {
+   "label": "pilot1 material n 468",
+   "file": "studies/pbss_pilot_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "material_detection",
+    "n"
+   ],
+   "expected": 468,
+   "tol": 0
+  },
+  {
+   "label": "pilot1 rate 90.6%",
+   "file": "studies/pbss_pilot_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "material_detection",
+    "rate"
+   ],
+   "expected": 0.906,
+   "tol": 0.0005
+  },
+  {
+   "label": "pilot1 tasks 40/49 attempted splits 39",
+   "file": "studies/pbss_pilot_20261228/pilot_result.json",
+   "json_path": [
+    "splits_attempted"
+   ],
+   "expected": 39,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 realised 500/500 detected",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "material_detection",
+    "detected"
+   ],
+   "expected": 500,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 false rej 0",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "false_rejection",
+    "rejected"
+   ],
+   "expected": 0,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 false rej n 480",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "false_rejection",
+    "n"
+   ],
+   "expected": 480,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 root ok 480",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "root_ok",
+    "ok"
+   ],
+   "expected": 480,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 honest +0.58pp",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "honest_cost_pp"
+   ],
+   "expected": 0.58,
+   "tol": 0.005
+  },
+  {
+   "label": "pilot2 shifted pbss rej 0%",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "shifted",
+    "pbss_rej_rate"
+   ],
+   "expected": 0.0,
+   "tol": 0
+  },
+  {
+   "label": "pilot2 shifted c0 rej 100%",
+   "file": "studies/pbss_pilot2_20261228/pilot_result.json",
+   "json_path": [
+    "pooled",
+    "shifted",
+    "c0_rej_rate"
+   ],
+   "expected": 1.0,
+   "tol": 0
+  },
+  {
+   "label": "provenance honest 1000",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "honest",
+    "ok"
+   ],
+   "expected": 1000,
+   "tol": 0
+  },
+  {
+   "label": "provenance record_substitution 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "record_substitution",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance label_substitution 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "label_substitution",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance manifest_substitution 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "manifest_substitution",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance preprocessing_substitution 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "preprocessing_substitution",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance statistic_only 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "statistic_only",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance replay 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "replay",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance aggregate_preserving_idx_swap 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "detection",
+    "aggregate_preserving_idx_swap",
+    "detected"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "provenance precommit accept 200/200",
+   "file": "studies/pbss_provenance_20261228/provenance_result.json",
+   "json_path": [
+    "precommit_boundary",
+    "accept"
+   ],
+   "expected": 200,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory tasks 97",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "tasks_total"
+   ],
+   "expected": 97,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory splits 96",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "splits_attempted"
+   ],
+   "expected": 96,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory cpu 2956.92",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "total_cpu_s"
+   ],
+   "expected": 2956.92,
+   "tol": 0.01
+  },
+  {
+   "label": "confirmatory material 948/948",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "material_detection",
+    "detected"
+   ],
+   "expected": 948,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory false rej 0/960 n",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "false_rejection",
+    "n"
+   ],
+   "expected": 960,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory honest +0.49pp",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "honest_contrast_pp",
+    "PBSS"
+   ],
+   "expected": 0.49,
+   "tol": 0.005
+  },
+  {
+   "label": "confirmatory severe +1.06pp",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "severe_contrast_pp",
+    "PBSS"
+   ],
+   "expected": 1.06,
+   "tol": 0.005
+  },
+  {
+   "label": "confirmatory minority +1.54pp",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "minority_contrast_pp",
+    "PBSS"
+   ],
+   "expected": 1.54,
+   "tol": 0.005
+  },
+  {
+   "label": "confirmatory shifted pbss 0 c0 1",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "shifted",
+    "c0_rej_rate"
+   ],
+   "expected": 1.0,
+   "tol": 0
+  },
+  {
+   "label": "confirmatory precommit mal accept rate 1",
+   "file": "studies/pbss_confirmatory_20261228/confirmatory_result.json",
+   "json_path": [
+    "pooled",
+    "precommit",
+    "mal_accept_rate"
+   ],
+   "expected": 1.0,
+   "tol": 0
+  },
+  {
+   "label": "integration tasks 65",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "tasks_done"
+   ],
+   "expected": 65,
+   "tol": 0
+  },
+  {
+   "label": "integration splits 64",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "splits_attempted"
+   ],
+   "expected": 64,
+   "tol": 0
+  },
+  {
+   "label": "integration cpu 1732.17",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "cpu_total"
+   ],
+   "expected": 1732.17,
+   "tol": 0.01
+  },
+  {
+   "label": "integration detection 688/688",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "detection",
+    "overall",
+    "detected"
+   ],
+   "expected": 688,
+   "tol": 0
+  },
+  {
+   "label": "integration false rej n 640",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "honest_false_rejection",
+    "n"
+   ],
+   "expected": 640,
+   "tol": 0
+  },
+  {
+   "label": "integration honest contrast 0.00",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "honest_contrast",
+    "mean_pp"
+   ],
+   "expected": 0.0,
+   "tol": 0.0005
+  },
+  {
+   "label": "integration attack contrast -0.009",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "attack_contrast",
+    "mean_pp"
+   ],
+   "expected": -0.009,
+   "tol": 0.0005
+  },
+  {
+   "label": "integration attack CI lo -0.028",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "attack_contrast",
+    "ci95_pp",
+    0
+   ],
+   "expected": -0.028,
+   "tol": 0.0005
+  },
+  {
+   "label": "integration attack CI hi +0.010",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "attack_contrast",
+    "ci95_pp",
+    1
+   ],
+   "expected": 0.01,
+   "tol": 0.0005
+  },
+  {
+   "label": "integration replay 576/576",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "replay",
+    "ok"
+   ],
+   "expected": 576,
+   "tol": 0
+  },
+  {
+   "label": "integration shifted pbss stage rej 0/16 n",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "shifted",
+    "n"
+   ],
+   "expected": 16,
+   "tol": 0
+  },
+  {
+   "label": "integration shifted final rej 16",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "shifted",
+    "integrated_final_rejected"
+   ],
+   "expected": 16,
+   "tol": 0
+  },
+  {
+   "label": "integration precommit accept 128",
+   "file": "studies/pbss_integration_20261228/integration_result.json",
+   "json_path": [
+    "precommit",
+    "mal_pbss_accept"
+   ],
+   "expected": 128,
+   "tol": 0
+  },
+  {
+   "label": "sac-int tasks 129",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "tasks_done"
+   ],
+   "expected": 129,
+   "tol": 0
+  },
+  {
+   "label": "sac-int splits 128",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "splits_attempted"
+   ],
+   "expected": 128,
+   "tol": 0
+  },
+  {
+   "label": "sac-int cpu 4100.49",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "cpu_total"
+   ],
+   "expected": 4100.49,
+   "tol": 0.01
+  },
+  {
+   "label": "sac-int postcommit 1320/1320 pbss",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "postcommit_detection",
+    "pbss_overall",
+    "k"
+   ],
+   "expected": 1320,
+   "tol": 0
+  },
+  {
+   "label": "sac-int postcommit sac 1320",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "postcommit_detection",
+    "sac_overall",
+    "k"
+   ],
+   "expected": 1320,
+   "tol": 0
+  },
+  {
+   "label": "sac-int forgery 1348/1348",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "sac_forgery",
+    "overall",
+    "k"
+   ],
+   "expected": 1348,
+   "tol": 0
+  },
+  {
+   "label": "sac-int honest false rej n 1280",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "honest_false_rejection",
+    "pbss",
+    "n"
+   ],
+   "expected": 1280,
+   "tol": 0
+  },
+  {
+   "label": "sac-int rejected weight checks 2160",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "rejected_weights",
+    "n"
+   ],
+   "expected": 2160,
+   "tol": 0
+  },
+  {
+   "label": "sac-int replay 1792",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "replay",
+    "integrated",
+    "k"
+   ],
+   "expected": 1792,
+   "tol": 0
+  },
+  {
+   "label": "sac-int +1.55pp postcommit",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit_attack",
+    "sac_minus_int",
+    "mean_pp"
+   ],
+   "expected": 1.55,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int CI lo 1.34",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit_attack",
+    "sac_minus_int",
+    "ci95_pp",
+    0
+   ],
+   "expected": 1.34,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int CI hi 1.76",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit_attack",
+    "sac_minus_int",
+    "ci95_pp",
+    1
+   ],
+   "expected": 1.76,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int +1.73pp precommit",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "precommit",
+    "sac_minus_int",
+    "mean_pp"
+   ],
+   "expected": 1.73,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int precommit CI lo 1.09",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "precommit",
+    "sac_minus_int",
+    "ci95_pp",
+    0
+   ],
+   "expected": 1.09,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int precommit CI hi 2.38",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "precommit",
+    "sac_minus_int",
+    "ci95_pp",
+    1
+   ],
+   "expected": 2.38,
+   "tol": 0.005
+  },
+  {
+   "label": "sac-int compromised accept 256",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "compromised_boundary",
+    "sac_accept",
+    "k"
+   ],
+   "expected": 256,
+   "tol": 0
+  },
+  {
+   "label": "sac-int shifted final rej 32",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "shifted",
+    "sac_final_rejected"
+   ],
+   "expected": 32,
+   "tol": 0
+  },
+  {
+   "label": "sac-int verify overhead ~0.5% split cpu",
+   "file": "studies/pbss_sac_integration_20261228/result.json",
+   "json_path": [
+    "overhead",
+    "verify_s_per_split"
+   ],
+   "expected": 0.157925,
+   "tol": 0.02
+  },
+  {
+   "label": "nonucr tasks 301",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "tasks_done"
+   ],
+   "expected": 301,
+   "tol": 0
+  },
+  {
+   "label": "nonucr splits 300",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "splits_attempted"
+   ],
+   "expected": 300,
+   "tol": 0
+  },
+  {
+   "label": "nonucr postcommit 3372",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "detection_postcommit_pooled",
+    "PBSS",
+    "k"
+   ],
+   "expected": 3372,
+   "tol": 0
+  },
+  {
+   "label": "nonucr noop 228",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "detection_postcommit_pooled",
+    "PBSS",
+    "noop"
+   ],
+   "expected": 228,
+   "tol": 0
+  },
+  {
+   "label": "nonucr honest false rej n 3000",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "honest_false_rejection",
+    "PBSS",
+    "n"
+   ],
+   "expected": 3000,
+   "tol": 0
+  },
+  {
+   "label": "nonucr forgery 2756",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "sac_forgery_pooled",
+    "k"
+   ],
+   "expected": 2756,
+   "tol": 0
+  },
+  {
+   "label": "nonucr rejected weight 5392",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "rejected_weight_zero",
+    "k"
+   ],
+   "expected": 5392,
+   "tol": 0
+  },
+  {
+   "label": "nonucr replay 4200",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "replay",
+    "INTEGRATED",
+    "ok"
+   ],
+   "expected": 4200,
+   "tol": 0
+  },
+  {
+   "label": "nonucr +0.75pp postcommit",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit",
+    "SAC-INTEGRATED",
+    "mean_pp"
+   ],
+   "expected": 0.75,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr CI lo 0.61",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit",
+    "SAC-INTEGRATED",
+    "ci95_pp",
+    0
+   ],
+   "expected": 0.61,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr CI hi 0.88",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "postcommit",
+    "SAC-INTEGRATED",
+    "ci95_pp",
+    1
+   ],
+   "expected": 0.88,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr +0.79pp precommit",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "precommit",
+    "SAC-INTEGRATED",
+    "mean_pp"
+   ],
+   "expected": 0.79,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr unmodified c0 hard-reject 3000/3000",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "unmodified_c0_honest_diag",
+    "any_domain_code",
+    "k"
+   ],
+   "expected": 3000,
+   "tol": 0
+  },
+  {
+   "label": "nonucr shifted final rej 36/60",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "shifted",
+    "INTEGRATED_weight0",
+    "k"
+   ],
+   "expected": 36,
+   "tol": 0
+  },
+  {
+   "label": "nonucr honest c0star cost -0.18pp",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "contrasts",
+    "honest",
+    "C0star-PBSS",
+    "mean_pp"
+   ],
+   "expected": -0.18,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr digits honest -1.21pp",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "per_dataset",
+    "digits",
+    "honest_SAC_minus_PBSS",
+    "mean_pp"
+   ],
+   "expected": -1.21,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr vehicle salvage -0.84pp",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "per_dataset",
+    "vehicle",
+    "postcommit_SAC_minus_INTEGRATED",
+    "mean_pp"
+   ],
+   "expected": -0.84,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr segment salvage -0.15pp",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "per_dataset",
+    "segment",
+    "postcommit_SAC_minus_INTEGRATED",
+    "mean_pp"
+   ],
+   "expected": -0.15,
+   "tol": 0.005
+  },
+  {
+   "label": "nonucr compromised accept 600",
+   "file": "studies/nonucr_crosssilo_20261228/result.json",
+   "json_path": [
+    "boundaries",
+    "compromised_SAC_accept",
+    "k"
+   ],
+   "expected": 600,
+   "tol": 0
+  },
+  {
+   "label": "P01 estimate +2.06",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "estimate"
+   ],
+   "expected": 2.06,
+   "tol": 0.005
+  },
+  {
+   "label": "P01 CI lo 0.98",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "family_ci95",
+    0
+   ],
+   "expected": 0.98,
+   "tol": 0.005
+  },
+  {
+   "label": "P01 CI hi 3.48",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "family_ci95",
+    1
+   ],
+   "expected": 3.48,
+   "tol": 0.005
+  },
+  {
+   "label": "P01 datasets 23",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "n_datasets"
+   ],
+   "expected": 23,
+   "tol": 0
+  },
+  {
+   "label": "P01 families 19",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "n_families"
+   ],
+   "expected": 19,
+   "tol": 0
+  },
+  {
+   "label": "P01 positive 21",
+   "file": "studies/stage_a_confirmatory_20261223/e6_stage_a_results.json",
+   "json_path": [
+    "primaries",
+    "P01",
+    "sign_counts",
+    "pos"
+   ],
+   "expected": 21,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 tasks 55",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "tasks_done"
+   ],
+   "expected": 55,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 splits 54",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "splits"
+   ],
+   "expected": 54,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 cpu 29.03",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "cpu_total"
+   ],
+   "expected": 29.03,
+   "tol": 0.01
+  },
+  {
+   "label": "ed25519 honest 540",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "honest_acceptance",
+    "k"
+   ],
+   "expected": 540,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 honest n 540",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "honest_acceptance",
+    "n"
+   ],
+   "expected": 540,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 compromised 108",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "compromised_source_acceptance",
+    "k"
+   ],
+   "expected": 108,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 unauthorised material 73",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "attacks",
+    "unauthorised_signer",
+    "realised_material_rejection",
+    "k"
+   ],
+   "expected": 73,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 omission material 90",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "attacks",
+    "batch_omission",
+    "realised_material_rejection",
+    "k"
+   ],
+   "expected": 90,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 omission noop 18",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "attacks",
+    "batch_omission",
+    "noop_cells"
+   ],
+   "expected": 18,
+   "tol": 0
+  },
+  {
+   "label": "ed25519 honest cost 0.00",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "gates",
+    "8_honest_cost",
+    "contrast",
+    "mean_pp"
+   ],
+   "expected": 0.0,
+   "tol": 0.0005
+  },
+  {
+   "label": "ed25519 pooled +0.58pp",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "pooled_material_attack_sac_minus_integrated",
+    "mean_pp"
+   ],
+   "expected": 0.58,
+   "tol": 0.005
+  },
+  {
+   "label": "ed25519 pooled CI lo 0.29",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "pooled_material_attack_sac_minus_integrated",
+    "ci95_pp",
+    0
+   ],
+   "expected": 0.29,
+   "tol": 0.005
+  },
+  {
+   "label": "ed25519 pooled CI hi 0.87",
+   "file": "studies/ed25519_multisource_sac_20261228/result.json",
+   "json_path": [
+    "pooled_material_attack_sac_minus_integrated",
+    "ci95_pp",
+    1
+   ],
+   "expected": 0.87,
+   "tol": 0.005
+  }
+ ]
+}

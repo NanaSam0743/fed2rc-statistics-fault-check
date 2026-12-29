@@ -1,5 +1,6 @@
 import numpy as np,json,sys,time
 import run as R
+import validate as VAL
 from common import load,DS
 from sklearn.metrics import accuracy_score,f1_score
 K=924
@@ -17,12 +18,35 @@ def partition(y,N,beta,rng,minn):
    for i,pt in enumerate(parts):idx[i].extend(pt.tolist())
   if min(len(i) for i in idx)>=minn:return [np.array(i) for i in idx]
  raise RuntimeError('partition')
-def ours_w(clients,down=3.0,rej=5.0,feas=None):
- w=np.ones(len(clients)); reasons=[[] for _ in clients]
+def ours_w(clients,down=3.0,rej=5.0,feas=None,K_expected=None,C_expected=None,client_ids=None,validation_out=None,simulation_feas_basis_clients=None):
+ # simulation_feas_basis_clients: ATTACKER-SIMULATION ONLY explicit
+ # declaration that precomputed feas reasons describe those basis
+ # clients (frozen boundary_eff construction); defence callers must
+ # not pass it.  By default feas must be content-bound to the exact
+ # client or it is recomputed (Phase 1.1.2, priority 5).
+ clients=VAL.snapshot_federation(clients)
+ C_expected=VAL.require_trusted_C(C_expected)  # trusted config/metadata only
+ # Phase 1.1: step-0 validation first, even if feas was precomputed;
+ # invalid clients get weight 0 and never reach median/MAD scoring.
+ Kx=K if K_expected is None else K_expected
+ results=VAL.validate_federation(clients,Kx,C_expected,client_ids)
+ if validation_out is not None: validation_out.extend(results)
+ w=np.array([1.0 if r['accepted'] else 0.0 for r in results]); reasons=[[] for _ in clients]
  for i,c in enumerate(clients):
-  r=feas[i] if feas is not None else R.feasibility(c); reasons[i]+=list(r)
+  if not results[i]['accepted']:
+   reasons[i].append(results[i]['reason_code']); continue
+  if feas is not None:
+   if len(feas)!=len(clients): raise ValueError('feas length does not match federation size')
+   basis=(simulation_feas_basis_clients[i]
+          if simulation_feas_basis_clients is not None else c)
+   r=(list(feas[i]) if VAL.is_bound_to(feas[i],'client',
+        VAL.client_fingerprint(basis,Kx,C_expected))
+      else R.feasibility(c,K_expected=K_expected,C_expected=C_expected,client_id=i))
+  else:
+   r=R.feasibility(c,K_expected=K_expected,C_expected=C_expected,client_id=i)
+  reasons[i]+=list(r)
   if r: w[i]=0
- C=clients[0][1].shape[1]; scores=np.full(len(clients),np.nan); med={}
+ C=C_expected; scores=np.full(len(clients),np.nan); med={}
  for c in range(C):
   ms=[cl[1][:,c]/cl[3][c] for i,cl in enumerate(clients) if w[i]>0 and cl[3][c]>=3]
   if len(ms)>=5: med[c]=np.median(ms,axis=0)
@@ -38,7 +62,7 @@ def ours_w(clients,down=3.0,rej=5.0,feas=None):
     z=(scores[i]-m)/mad
     if z>rej: w[i]=0; reasons[i].append('conditional_outlier_reject')
     elif z>down: w[i]=down/z; reasons[i].append('conditional_outlier_downweight')
- return w,reasons
+ return VAL.effective_weights(w,results),reasons  # eligibility immutable
 def dnc_w(V,m):
  # Shejwalkar & Houmansadr NDSS21 Alg2: niters=1,c=1; centre, top right singular vector, remove m highest squared projections
  Vc=V-V.mean(0)
@@ -57,37 +81,76 @@ def vec_full(cl):
  r=np.random.default_rng(12345); sel=np.sort(r.choice(d,10000,replace=False))
  sa=sel[sel<len(IU[0])]; sb=sel[sel>=len(IU[0])]-len(IU[0])
  return np.stack([np.r_[c[0][IU[0][sa],IU[1][sa]]/c[2],(c[1]/c[2]).ravel()[sb]] for c in cl])
-def get_methods(cl,mal,full=True,extra=True):
+def get_methods(cl,mal,full=True,extra=True,C_expected=None):
+ C_expected=VAL.require_trusted_C(C_expected)  # trusted: caller dataset C
+ cl=VAL.snapshot_federation(cl)
  N=len(cl); m=len(mal) if mal else max(1,round(.2*N)); out={}
- def add(name,w,reasons=None):
-  t=time.time(); AB=R.agg(cl,w); out[name]=(AB,np.asarray(w,float),reasons,time.time()-t)
+ # Phase 1.1.2 (priorities 1+7): undefended baselines use the
+ # explicitly named agg_undefended_baseline and are failure-isolated
+ # (out[name]=((None,None),w,{'baseline_failure':record},t)); a
+ # baseline crash never aborts or is misreported as defence ('ours',
+ # computed through the defence agg boundary with trusted C).
+ def add(name,w,reasons=None,defence=False):
+  t=time.time()
+  if defence:
+   AB=R.agg(cl,w,C_expected=C_expected); out[name]=(AB,np.asarray(w,float),reasons,time.time()-t); return
+  try:
+   AB=R.agg_undefended_baseline(cl,w,baseline_name=name)
+   out[name]=(AB,np.asarray(w,float),reasons,time.time()-t)
+  except Exception as exc:
+   out[name]=((None,None),np.asarray(w,float),
+              {'baseline_failure':VAL.failure_record(exc)},time.time()-t)
+ def baseline(name,fn):
+  t=time.time()
+  try: fn()
+  except Exception as exc:
+   out[name]=((None,None),np.ones(N),
+              {'baseline_failure':VAL.failure_record(exc)},time.time()-t)
  t0=time.time(); add('exact',np.ones(N))
  if extra:
-  t=time.time(); norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in cl]); w=np.minimum(1,np.median(norms)/np.maximum(norms,1e-12)); add('clipping',w); out['clipping']=(out['clipping'][0],out['clipping'][1],None,time.time()-t)
-  t=time.time(); tot=sum(c[2] for c in cl); AB=(np.mean([c[0]/c[2] for c in cl],axis=0)*tot,np.mean([c[1]/c[2] for c in cl],axis=0)*tot); out['normalisation']=(AB,np.ones(N),None,time.time()-t)
- t=time.time(); V=vec_summary(cl); D=np.linalg.norm(V[:,None]-V[None],axis=2); np.fill_diagonal(D,np.inf)
- nn=max(1,N-m-2); keep=np.argsort(np.sort(D,axis=1)[:,:nn].sum(1))[:N-m]; w=np.zeros(N); w[keep]=1; add('krum',w); out['krum']=(out['krum'][0],w,None,time.time()-t)
- t=time.time(); w=dnc_w(V,m); add('dnc',w); out['dnc']=(out['dnc'][0],w,None,time.time()-t)
+  def _clipping():
+   t=time.time(); norms=np.array([np.sqrt((c[0]**2).sum()+(c[1]**2).sum())/c[2] for c in cl]); w=np.minimum(1,np.median(norms)/np.maximum(norms,1e-12)); add('clipping',w); out['clipping']=(out['clipping'][0],out['clipping'][1],out['clipping'][2],time.time()-t)
+  baseline('clipping',_clipping)
+  def _normalisation():
+   t=time.time(); tot=sum(c[2] for c in cl); AB=(np.mean([c[0]/c[2] for c in cl],axis=0)*tot,np.mean([c[1]/c[2] for c in cl],axis=0)*tot); out['normalisation']=(AB,np.ones(N),None,time.time()-t)
+  baseline('normalisation',_normalisation)
+ def _krum():
+  t=time.time(); V=vec_summary(cl); D=np.linalg.norm(V[:,None]-V[None],axis=2); np.fill_diagonal(D,np.inf)
+  nn=max(1,N-m-2); keep=np.argsort(np.sort(D,axis=1)[:,:nn].sum(1))[:N-m]; w=np.zeros(N); w[keep]=1; add('krum',w); out['krum']=(out['krum'][0],w,out['krum'][2],time.time()-t)
+ baseline('krum',_krum)
+ def _dnc():
+  t=time.time(); V=vec_summary(cl); w=dnc_w(V,m); add('dnc',w); out['dnc']=(out['dnc'][0],w,out['dnc'][2],time.time()-t)
+ baseline('dnc',_dnc)
  if full:
-  t=time.time(); w=dnc_w(vec_full(cl),m); add('dnc_full',w); out['dnc_full']=(out['dnc_full'][0],w,None,time.time()-t)
- t=time.time(); w,reasons=ours_w(cl); add('ours',w,reasons); out['ours']=(out['ours'][0],w,reasons,time.time()-t)
+  def _dnc_full():
+   t=time.time(); w=dnc_w(vec_full(cl),m); add('dnc_full',w); out['dnc_full']=(out['dnc_full'][0],w,out['dnc_full'][2],time.time()-t)
+  baseline('dnc_full',_dnc_full)
+ t=time.time(); w,reasons=ours_w(cl,C_expected=C_expected); add('ours',w,reasons,defence=True); out['ours']=(out['ours'][0],w,reasons,time.time()-t)
  w=np.ones(N); w[list(mal)]=0; add('oracle',w)
  return out
-def solve_pred(A,B,Zt,lam=1.0):
+def solve_pred(A,B,Zt,lam=1.0,K_expected=None,C_expected=None):
+ # Phase 1.1.2 final solve guard: expected K (trusted Zt features
+ # unless explicit) and trusted C_expected mandatory; snapshot so the
+ # exact guarded data is solved.
+ if K_expected is None:
+  K_expected=Zt.shape[1] if isinstance(Zt,np.ndarray) and Zt.ndim==2 else K
+ if isinstance(A,np.ndarray) and not np.ma.is_masked(A): A=VAL.snapshot_array(A)
+ if isinstance(B,np.ndarray) and not np.ma.is_masked(B): B=VAL.snapshot_array(B)
+ VAL.require_valid_aggregate(A,B,K_expected=K_expected,C_expected=C_expected)
  A=(A+A.T)/2
- try: W=np.linalg.solve(A+lam*np.eye(K),B)
- except np.linalg.LinAlgError: W=np.linalg.lstsq(A+lam*np.eye(K),B,rcond=None)[0]
+ try: W=np.linalg.solve(A+lam*np.eye(A.shape[0]),B)
+ except np.linalg.LinAlgError: W=np.linalg.lstsq(A+lam*np.eye(A.shape[0]),B,rcond=None)[0]
  W=W/(np.linalg.norm(W,axis=0,keepdims=True)+1e-10); return np.argmax(Zt@W,axis=1)
 def attack(base,mal,kind,Z,y,idx,C,rng):
  cl=[[c[0].copy(),c[1].copy(),c[2],c[3].copy()] for c in base]; meta={}
  if kind in('boundary_full','boundary_eff'):
-  feas=[R.feasibility(c) for c in base]
+  feas=[R.feasibility(c,C_expected=C) for c in base]
   Bf={i:Z[idx[i]].T@np.eye(C)[(y[idx[i]]+1)%C] for i in mal}
   best=None
   for a in np.arange(0,1.001,.01):
    trial=[[c[0],c[1],c[2],c[3]] for c in base]
    for i in mal: trial[i][1]=(1-a)*base[i][1]+a*Bf[i]
-   w,_=ours_w(trial,feas=feas); mw=w[list(mal)]
+   w,_=ours_w(trial,feas=feas,C_expected=C,simulation_feas_basis_clients=base); mw=w[list(mal)]  # attacker simulation, frozen basis declared
    if kind=='boundary_full':
     if (mw==1).all(): best=(a,mw.copy())
    else:
@@ -111,10 +174,15 @@ def attack(base,mal,kind,Z,y,idx,C,rng):
    cl[i][0]=M if kind=='A_rank1' else -M+2*np.diag(d)
  return cl,meta
 KC={k:i for i,k in enumerate(['honest','scale','gaussian','labelflip','partial50','stealth25','selfreported','boundary_full','boundary_eff','A_rank1','A_anti'])}
-def emit(rows,ds,seed,dist,N,kind,frac,mal,meta,meths,Zt,yt,test='main'):
+def emit(rows,ds,seed,dist,N,kind,frac,mal,meta,meths,Zt,yt,test='main',C_expected=None):
+ C_expected=VAL.require_trusted_C(C_expected)
  for meth,((A,B),w,reasons,ta) in meths.items():
-  pred=solve_pred(A,B,Zt)
-  rows.append(dict(test=test,ds=ds,seed=seed,dist=dist,N=N,cond=kind,frac=frac,method=meth,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=list(mal),weights=np.asarray(w).tolist(),reasons=reasons,t_agg=ta,meta=meta))
+  try:
+   pred=solve_pred(A,B,Zt,C_expected=C_expected)
+   rows.append(dict(test=test,ds=ds,seed=seed,dist=dist,N=N,cond=kind,frac=frac,method=meth,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=list(mal),weights=np.asarray(w).tolist(),reasons=reasons,t_agg=ta,meta=meta))
+  except Exception as exc:  # per-method failure accurately attributed
+   fail=(reasons.get('baseline_failure') if isinstance(reasons,dict) else None) or VAL.failure_record(exc)
+   rows.append(dict(test=test,ds=ds,seed=seed,dist=dist,N=N,cond=kind,frac=frac,method=meth,acc=None,f1=None,mal=list(mal),weights=np.asarray(w).tolist(),reasons=reasons,t_agg=ta,meta=meta,failure=fail))
 def run_conds(rows,d,seed,dist,N,base,Z,Zt,y,yt,idx,C,conds,full=True,extra=True,sens=False):
  cache={}
  for kind,frac in conds:
@@ -123,13 +191,13 @@ def run_conds(rows,d,seed,dist,N,base,Z,Zt,y,yt,idx,C,conds,full=True,extra=True
    r=np.random.default_rng(6000+seed*100+int(frac*100)+N); mal=sorted(r.choice(N,round(frac*N),replace=False).tolist())
   r=np.random.default_rng(7000+seed*1000+int(frac*100)*10+KC[kind])
   cl,meta=(base,{}) if kind=='honest' else attack(base,mal,kind,Z,y,idx,C,r)
-  meths=get_methods(cl,mal,full=full,extra=extra); emit(rows,d,seed,dist,N,kind,frac,mal,meta,meths,Zt,yt)
+  meths=get_methods(cl,mal,full=full,extra=extra,C_expected=C); emit(rows,d,seed,dist,N,kind,frac,mal,meta,meths,Zt,yt,C_expected=C)
   if sens and (kind=='honest' or (kind=='labelflip' and frac==.2)):
    for dn,rj in [(2,4),(3,5),(4,6),(5,8)]:
-    w,reasons=ours_w(cl,dn,rj); emit(rows,d,seed,dist,N,kind,frac,mal,{'down':dn,'rej':rj},{f'ours_t{dn}_{rj}':(R.agg(cl,w),w,reasons,0)},Zt,yt,test='sens_thresh')
+    w,reasons=ours_w(cl,dn,rj,C_expected=C); emit(rows,d,seed,dist,N,kind,frac,mal,{'down':dn,'rej':rj},{f'ours_t{dn}_{rj}':(R.agg(cl,w,C_expected=C),w,reasons,0)},Zt,yt,test='sens_thresh',C_expected=C)
    for lam in [1e-3,1e-2,.1,1.,10.]:
     for meth in ['exact','ours','oracle','krum','dnc']:
-     (A,B),w,_,_=meths[meth]; pred=solve_pred(A,B,Zt,lam)
+     (A,B),w,_,_=meths[meth]; pred=solve_pred(A,B,Zt,lam,C_expected=C)
      rows.append(dict(test='sens_lambda',ds=d,seed=seed,dist=dist,N=N,cond=kind,frac=frac,method=meth,lam=lam,acc=float(accuracy_score(yt,pred)),f1=float(f1_score(yt,pred,average='macro',zero_division=0)),mal=list(mal),weights=np.asarray(w).tolist()))
 def main():
  part,shard,nsh=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); rows=[]; t0=time.time()
