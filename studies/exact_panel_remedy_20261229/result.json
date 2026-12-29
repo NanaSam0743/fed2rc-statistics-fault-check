@@ -1,0 +1,73 @@
+{
+ "cpu_s": 2491,
+ "cap": 4000,
+ "tasks": 114,
+ "exact_panel": {
+  "iid_noniid": {
+   "exact": 64.06,
+   "stat": 64.41,
+   "remedy": 67.3,
+   "det": "46/420"
+  },
+  "severe": {
+   "exact": 56.67,
+   "stat": 57.78,
+   "remedy": 66.2
+  }
+ },
+ "live_B": {
+  "iid": [
+   62.43,
+   62.58,
+   67.26
+  ],
+  "severe": [
+   60.87,
+   61.78,
+   67.0
+  ],
+  "mal_rej": "84/84",
+  "honest_rej": "0/336"
+ },
+ "fresh_C": {
+  "iid": [
+   70.34,
+   70.56,
+   71.59
+  ],
+  "severe": [
+   59.88,
+   59.8,
+   68.5
+  ],
+  "mal_rej": "32/32",
+  "honest_rej": "0/128"
+ },
+ "severe_loco_D": {
+  "honest": [
+   60.06,
+   43.76,
+   60.06
+  ],
+  "labelflip": [
+   45.42,
+   33.65,
+   49.45
+  ]
+ },
+ "floor_E": {
+  "hard": 69.77,
+  "old": 69.77,
+  "verif": 69.88,
+  "full_remedy": 70.2
+ },
+ "gates": {
+  "G1_exact": "PASS",
+  "G1_fresh_iid": "FAIL +1.03",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "FAIL +0.11"
+ }
+}

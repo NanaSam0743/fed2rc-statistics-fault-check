@@ -1,0 +1,115 @@
+{
+ "tasks": 72,
+ "attempted": 72,
+ "failures": [],
+ "cpu_total": 136.365428451,
+ "cap": 2000,
+ "counts": {
+  "material_families": {
+   "inflate": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   },
+   "swap": {
+    "detected": 493,
+    "total": 493,
+    "rate": 1.0
+   },
+   "replay": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   },
+   "forged": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   }
+  },
+  "material_detected": 2653,
+  "material_total": 2653,
+  "material_rate": 1.0,
+  "all_families": {
+   "inflate": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   },
+   "swap": {
+    "detected": 493,
+    "total": 720,
+    "rate": 0.6847222222222222
+   },
+   "replay": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   },
+   "forged": {
+    "detected": 720,
+    "total": 720,
+    "rate": 1.0
+   }
+  },
+  "all_detected": 2653,
+  "all_total": 2880,
+  "all_rate": 0.9211805555555556,
+  "honest_ok": 720,
+  "honest_tot": 720,
+  "honest_accept": 1.0
+ },
+ "counts_gates": {
+  "material_rate_ge_0p90": true,
+  "honest_accept_ge_0p99": true
+ },
+ "counts_pass": true,
+ "privacy": {
+  "max_rel_err": 7.902538973859703e-09,
+  "mean_rel_err": 4.940092335153707e-09,
+  "max_acc_diff_pp": 0.0,
+  "share_corr_mean": 0.0012450168880797348,
+  "tamper_detected": 1440,
+  "tamper_total": 1440,
+  "tamper_rate": 1.0
+ },
+ "privacy_gates": {
+  "max_rel_err_lt_1e_6": true,
+  "acc_diff_le_0p1pp": true,
+  "abs_corr_mean_lt_0p1": true,
+  "tamper_rate_ge_0p90": true
+ },
+ "privacy_pass": true,
+ "per_dataset": {
+  "CricketZ": {
+   "material": "426/426",
+   "rate": 1.0,
+   "max_rel_err": 5.799775743029958e-09
+  },
+  "Crop": {
+   "material": "438/438",
+   "rate": 1.0,
+   "max_rel_err": 5.610285807508194e-09
+  },
+  "FiftyWords": {
+   "material": "462/462",
+   "rate": 1.0,
+   "max_rel_err": 6.5219798978453134e-09
+  },
+  "InlineSkate": {
+   "material": "418/418",
+   "rate": 1.0,
+   "max_rel_err": 7.164412745506582e-09
+  },
+  "SmallKitchenAppliances": {
+   "material": "441/441",
+   "rate": 1.0,
+   "max_rel_err": 7.902538973859703e-09
+  },
+  "UWaveGestureLibraryY": {
+   "material": "468/468",
+   "rate": 1.0,
+   "max_rel_err": 7.476613925790615e-09
+  }
+ }
+}

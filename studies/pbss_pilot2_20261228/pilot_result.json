@@ -1,0 +1,383 @@
+{
+ "tasks_total": 49,
+ "splits_attempted": 48,
+ "splits_failed": 0,
+ "failures": [],
+ "committed_cpu_s": 1455.977578838,
+ "synthetic": [
+  {
+   "trial": 0,
+   "max_W_diff": 6.993711165748095e-14,
+   "honest_accept": 10,
+   "root_ok": 10,
+   "label_tamper_detected": true,
+   "ok": true
+  },
+  {
+   "trial": 1,
+   "max_W_diff": 9.919842725025774e-14,
+   "honest_accept": 10,
+   "root_ok": 10,
+   "label_tamper_detected": true,
+   "ok": true
+  }
+ ],
+ "pooled": {
+  "n_tasks": 48,
+  "honest_cost_pp": 0.5826936206385415,
+  "severe_cost_pp": 0.5790411843667354,
+  "minority_cost_pp": 0.8523997136157057,
+  "honest_acc_pbss": 0.8148169935275721,
+  "honest_acc_c0": 0.8089900573211867,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 480,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 480,
+   "n": 480
+  },
+  "shifted": {
+   "n": 12,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 96,
+    "n": 96,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 96
+   },
+   "scale": {
+    "detected": 96,
+    "n": 96,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 96
+   },
+   "gaussian": {
+    "detected": 96,
+    "n": 96,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 96
+   },
+   "labelflip_stats": {
+    "detected": 58,
+    "n": 58,
+    "rate": 1.0,
+    "noop_cells": 38,
+    "total_cells": 96
+   },
+   "class_targeted_stats": {
+    "detected": 58,
+    "n": 58,
+    "rate": 1.0,
+    "noop_cells": 38,
+    "total_cells": 96
+   },
+   "moment_mimicry_stats": {
+    "detected": 96,
+    "n": 96,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 96
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 0,
+    "rate": null,
+    "noop_cells": 96,
+    "total_cells": 96
+   }
+  },
+  "material_detection": {
+   "detected": 500,
+   "n": 500,
+   "rate": 1.0
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 1.8484882143583092,
+    "c0_damage_pp": 1.5401447649525852
+   },
+   "scale": {
+    "pbss_damage_pp": 1.8484882143583092,
+    "c0_damage_pp": 1.5602478577360899
+   },
+   "gaussian": {
+    "pbss_damage_pp": 1.8484882143583092,
+    "c0_damage_pp": 1.5602478577360899
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 0.7687649285319198,
+    "c0_damage_pp": 0.7303836350237448
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 0.7687649285319198,
+    "c0_damage_pp": 0.7298411003015225
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 1.8484882143583092,
+    "c0_damage_pp": 1.4359780982859185
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": -0.000520833333333276
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.7959611179213245,
+   "c0_acc": 0.7863866224308341,
+   "pbss_damage_pp": 1.8855875606247574,
+   "c0_damage_pp": 2.2603434890352547,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "seed40": {
+  "n_tasks": 24,
+  "honest_cost_pp": 0.6108940343312977,
+  "severe_cost_pp": 0.04345151367977825,
+  "minority_cost_pp": 1.1217716272393756,
+  "honest_acc_pbss": 0.8150568234669948,
+  "honest_acc_c0": 0.8089478831236819,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 240,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 240,
+   "n": 240
+  },
+  "shifted": {
+   "n": 6,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "scale": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "gaussian": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "labelflip_stats": {
+    "detected": 29,
+    "n": 29,
+    "rate": 1.0,
+    "noop_cells": 19,
+    "total_cells": 48
+   },
+   "class_targeted_stats": {
+    "detected": 29,
+    "n": 29,
+    "rate": 1.0,
+    "noop_cells": 19,
+    "total_cells": 48
+   },
+   "moment_mimicry_stats": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 0,
+    "rate": null,
+    "noop_cells": 48,
+    "total_cells": 48
+   }
+  },
+  "material_detection": {
+   "detected": 250,
+   "n": 250,
+   "rate": 1.0
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 1.9970516150545594,
+    "c0_damage_pp": 1.6541004546505265
+   },
+   "scale": {
+    "pbss_damage_pp": 1.9970516150545594,
+    "c0_damage_pp": 1.715870214100698
+   },
+   "gaussian": {
+    "pbss_damage_pp": 1.9970516150545594,
+    "c0_damage_pp": 1.715870214100698
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 0.45574577313016035,
+    "c0_damage_pp": 0.4592035474340312
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 0.45574577313016035,
+    "c0_damage_pp": 0.4592035474340312
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 1.9970516150545594,
+    "c0_damage_pp": 1.5291004546505267
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": 0.0
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.7993237801460057,
+   "c0_acc": 0.7877681760618666,
+   "pbss_damage_pp": 1.5733043320989126,
+   "c0_damage_pp": 2.117970706181538,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "seed41_heldout": {
+  "n_tasks": 24,
+  "honest_cost_pp": 0.5544932069457852,
+  "severe_cost_pp": 1.1146308550536925,
+  "minority_cost_pp": 0.5830277999920359,
+  "honest_acc_pbss": 0.8145771635881495,
+  "honest_acc_c0": 0.8090322315186915,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 240,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 240,
+   "n": 240
+  },
+  "shifted": {
+   "n": 6,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "scale": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "gaussian": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "labelflip_stats": {
+    "detected": 29,
+    "n": 29,
+    "rate": 1.0,
+    "noop_cells": 19,
+    "total_cells": 48
+   },
+   "class_targeted_stats": {
+    "detected": 29,
+    "n": 29,
+    "rate": 1.0,
+    "noop_cells": 19,
+    "total_cells": 48
+   },
+   "moment_mimicry_stats": {
+    "detected": 48,
+    "n": 48,
+    "rate": 1.0,
+    "noop_cells": 0,
+    "total_cells": 48
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 0,
+    "rate": null,
+    "noop_cells": 48,
+    "total_cells": 48
+   }
+  },
+  "material_detection": {
+   "detected": 250,
+   "n": 250,
+   "rate": 1.0
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 1.6999248136620597,
+    "c0_damage_pp": 1.4261890752546436
+   },
+   "scale": {
+    "pbss_damage_pp": 1.6999248136620597,
+    "c0_damage_pp": 1.4046255013714817
+   },
+   "gaussian": {
+    "pbss_damage_pp": 1.6999248136620597,
+    "c0_damage_pp": 1.4046255013714817
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 1.081784083933679,
+    "c0_damage_pp": 1.0015637226134582
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 1.081784083933679,
+    "c0_damage_pp": 1.0004786531690137
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 1.6999248136620597,
+    "c0_damage_pp": 1.3428557419213103
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": -0.001041666666666552
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.7925984556966433,
+   "c0_acc": 0.7850050687998017,
+   "pbss_damage_pp": 2.1978707891506133,
+   "c0_damage_pp": 2.4027162718889827,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "gates": {
+  "exactness": true,
+  "material_detection_ge99": true,
+  "false_rejection_le1": true,
+  "honest_cost_ge_m0p5": true,
+  "severe_cost_ge_m1": true,
+  "minority_cost_ge_m0p5": true,
+  "shifted_no_rejection": true,
+  "hashes_exact": true,
+  "cap": true,
+  "completeness_49": true
+ },
+ "verdict": "PASS"
+}

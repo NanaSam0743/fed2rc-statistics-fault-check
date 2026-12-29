@@ -1,0 +1,168 @@
+{
+ "tasks": 96,
+ "attempted": 24,
+ "failures": [
+  "ArrowHead__seed90__iid",
+  "ArrowHead__seed90__noniid",
+  "ArrowHead__seed90__severe",
+  "ArrowHead__seed90__shifted",
+  "ArrowHead__seed91__iid",
+  "ArrowHead__seed91__noniid",
+  "ArrowHead__seed91__severe",
+  "ArrowHead__seed91__shifted",
+  "ArrowHead__seed92__iid",
+  "ArrowHead__seed92__noniid",
+  "ArrowHead__seed92__severe",
+  "ArrowHead__seed92__shifted",
+  "Beef__seed90__iid",
+  "Beef__seed90__noniid",
+  "Beef__seed90__severe",
+  "Beef__seed90__shifted",
+  "Beef__seed91__iid",
+  "Beef__seed91__noniid",
+  "Beef__seed91__severe",
+  "Beef__seed91__shifted",
+  "Beef__seed92__iid",
+  "Beef__seed92__noniid",
+  "Beef__seed92__severe",
+  "Beef__seed92__shifted",
+  "CBF__seed90__iid",
+  "CBF__seed90__noniid",
+  "CBF__seed90__severe",
+  "CBF__seed90__shifted",
+  "CBF__seed91__iid",
+  "CBF__seed91__noniid",
+  "CBF__seed91__severe",
+  "CBF__seed91__shifted",
+  "CBF__seed92__iid",
+  "CBF__seed92__noniid",
+  "CBF__seed92__severe",
+  "CBF__seed92__shifted",
+  "Coffee__seed90__iid",
+  "Coffee__seed90__noniid",
+  "Coffee__seed90__severe",
+  "Coffee__seed90__shifted",
+  "Coffee__seed91__iid",
+  "Coffee__seed91__noniid",
+  "Coffee__seed91__severe",
+  "Coffee__seed91__shifted",
+  "Coffee__seed92__iid",
+  "Coffee__seed92__noniid",
+  "Coffee__seed92__severe",
+  "Coffee__seed92__shifted",
+  "ECGFiveDays__seed90__iid",
+  "ECGFiveDays__seed90__noniid",
+  "ECGFiveDays__seed90__severe",
+  "ECGFiveDays__seed90__shifted",
+  "ECGFiveDays__seed91__iid",
+  "ECGFiveDays__seed91__noniid",
+  "ECGFiveDays__seed91__severe",
+  "ECGFiveDays__seed91__shifted",
+  "ECGFiveDays__seed92__iid",
+  "ECGFiveDays__seed92__noniid",
+  "ECGFiveDays__seed92__severe",
+  "ECGFiveDays__seed92__shifted",
+  "FaceFour__seed90__iid",
+  "FaceFour__seed90__noniid",
+  "FaceFour__seed90__severe",
+  "FaceFour__seed90__shifted",
+  "FaceFour__seed91__iid",
+  "FaceFour__seed91__noniid",
+  "FaceFour__seed91__severe",
+  "FaceFour__seed91__shifted",
+  "FaceFour__seed92__iid",
+  "FaceFour__seed92__noniid",
+  "FaceFour__seed92__severe",
+  "FaceFour__seed92__shifted"
+ ],
+ "cpu_total": 202.253911058,
+ "cap": 2000,
+ "counts": {
+  "material_families": {
+   "inflate": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   },
+   "swap": {
+    "detected": 143,
+    "total": 143,
+    "rate": 1.0
+   },
+   "replay": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   },
+   "forged": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   }
+  },
+  "material_detected": 863,
+  "material_total": 863,
+  "material_rate": 1.0,
+  "all_families": {
+   "inflate": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   },
+   "swap": {
+    "detected": 143,
+    "total": 240,
+    "rate": 0.5958333333333333
+   },
+   "replay": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   },
+   "forged": {
+    "detected": 240,
+    "total": 240,
+    "rate": 1.0
+   }
+  },
+  "all_detected": 863,
+  "all_total": 960,
+  "all_rate": 0.8989583333333333,
+  "honest_ok": 240,
+  "honest_tot": 240,
+  "honest_accept": 1.0
+ },
+ "counts_gates": {
+  "material_rate_ge_0p90": true,
+  "honest_accept_ge_0p99": true
+ },
+ "counts_pass": true,
+ "privacy": {
+  "max_rel_err": 6.775684968905721e-09,
+  "mean_rel_err": 5.0259437989537994e-09,
+  "max_acc_diff_pp": 0.0,
+  "share_corr_mean": -0.0011764325514544613,
+  "tamper_detected": 480,
+  "tamper_total": 480,
+  "tamper_rate": 1.0
+ },
+ "privacy_gates": {
+  "max_rel_err_lt_1e_6": true,
+  "acc_diff_le_0p1pp": true,
+  "abs_corr_mean_lt_0p1": true,
+  "tamper_rate_ge_0p90": true
+ },
+ "privacy_pass": true,
+ "per_dataset": {
+  "Adiac": {
+   "material": "425/425",
+   "rate": 1.0,
+   "max_rel_err": 6.158239785734745e-09
+  },
+  "CricketY": {
+   "material": "438/438",
+   "rate": 1.0,
+   "max_rel_err": 6.775684968905721e-09
+  }
+ }
+}

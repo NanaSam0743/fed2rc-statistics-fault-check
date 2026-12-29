@@ -1,0 +1,67 @@
+{
+ "task": {
+  "dataset": "Computers",
+  "seed": 98,
+  "dc": 0,
+  "distribution": "iid",
+  "beta": null,
+  "id": "smoke"
+ },
+ "attempted": true,
+ "C": 2,
+ "mal": [
+  1,
+  6
+ ],
+ "shifted_client": -1,
+ "counts": {
+  "honest_ok": 10,
+  "honest_tot": 10,
+  "detect": {
+   "inflate": [
+    10,
+    10
+   ],
+   "swap": [
+    0,
+    10
+   ],
+   "replay": [
+    10,
+    10
+   ],
+   "forged": [
+    10,
+    10
+   ]
+  },
+  "material": {
+   "inflate": [
+    10,
+    10
+   ],
+   "swap": [
+    0,
+    0
+   ],
+   "replay": [
+    10,
+    10
+   ],
+   "forged": [
+    10,
+    10
+   ]
+  }
+ },
+ "privacy": {
+  "rel_err": 4.324118335752495e-09,
+  "acc_shared": 0.72,
+  "acc_plain": 0.72,
+  "share_corr_mean": 0.005285457893446145,
+  "share_corr_maxabs": 0.059511675913305584,
+  "tamper_detect": 20,
+  "tamper_tot": 20
+ },
+ "cpu_s": 3.725247199
+}

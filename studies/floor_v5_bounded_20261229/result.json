@@ -1,0 +1,17 @@
+{
+ "tasks": 96,
+ "attempted": 85,
+ "partition_fail": 11,
+ "attack": {
+  "hard": 76.99,
+  "old_floor": 77.23,
+  "floor_v5": 77.12,
+  "oracle": 76.39
+ },
+ "honest": {
+  "hard": 78.45,
+  "old_floor": 78.73,
+  "floor_v5": 78.64,
+  "oracle": 76.39
+ }
+}

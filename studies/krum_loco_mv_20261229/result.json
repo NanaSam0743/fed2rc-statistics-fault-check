@@ -1,0 +1,193 @@
+{
+ "rows": 72,
+ "cpu_s": 580.121122148,
+ "failures": [],
+ "summary": {
+  "honest|exact": {
+   "dataset_mean": 73.79965035838606,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.66666666666667,
+    "FingerMovements": 57.0,
+    "LSST": 58.88077858880778,
+    "SelfRegulationSCP1": 86.68941979522184,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 41.891891891891895,
+    "NATOPS": 89.62962962962963,
+    "SelfRegulationSCP2": 53.7037037037037,
+    "EthanolConcentration": 31.05196451204056,
+    "Libras": 92.40740740740739,
+    "RacketSports": 86.40350877192982,
+    "UWaveGestureLibrary": 89.27083333333333
+   },
+   "n_ds": 12
+  },
+  "honest|base_joint": {
+   "dataset_mean": 73.85616039226711,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.66666666666667,
+    "FingerMovements": 57.0,
+    "LSST": 58.81319275479859,
+    "SelfRegulationSCP1": 87.0307167235495,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 41.891891891891895,
+    "NATOPS": 89.62962962962963,
+    "SelfRegulationSCP2": 53.7037037037037,
+    "EthanolConcentration": 30.798479087452474,
+    "Libras": 92.40740740740739,
+    "RacketSports": 87.06140350877193,
+    "UWaveGestureLibrary": 89.27083333333333
+   },
+   "n_ds": 12
+  },
+  "honest|loco": {
+   "dataset_mean": 73.82148584525494,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.66666666666667,
+    "FingerMovements": 57.0,
+    "LSST": 58.81319275479859,
+    "SelfRegulationSCP1": 87.0307167235495,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 41.891891891891895,
+    "NATOPS": 89.44444444444444,
+    "SelfRegulationSCP2": 53.7037037037037,
+    "EthanolConcentration": 30.67173637515843,
+    "Libras": 92.40740740740739,
+    "RacketSports": 87.06140350877193,
+    "UWaveGestureLibrary": 89.16666666666667
+   },
+   "n_ds": 12
+  },
+  "honest|krum": {
+   "dataset_mean": 72.92393489455102,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.66666666666667,
+    "FingerMovements": 56.333333333333336,
+    "LSST": 57.8264395782644,
+    "SelfRegulationSCP1": 88.62343572241184,
+    "Epilepsy": 99.27536231884058,
+    "HandMovementDirection": 38.28828828828829,
+    "NATOPS": 87.22222222222223,
+    "SelfRegulationSCP2": 51.2962962962963,
+    "EthanolConcentration": 32.44613434727503,
+    "Libras": 90.92592592592592,
+    "RacketSports": 85.74561403508771,
+    "UWaveGestureLibrary": 88.4375
+   },
+   "n_ds": 12
+  },
+  "honest|oracle": {
+   "dataset_mean": 73.79965035838606,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.66666666666667,
+    "FingerMovements": 57.0,
+    "LSST": 58.88077858880778,
+    "SelfRegulationSCP1": 86.68941979522184,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 41.891891891891895,
+    "NATOPS": 89.62962962962963,
+    "SelfRegulationSCP2": 53.7037037037037,
+    "EthanolConcentration": 31.05196451204056,
+    "Libras": 92.40740740740739,
+    "RacketSports": 86.40350877192982,
+    "UWaveGestureLibrary": 89.27083333333333
+   },
+   "n_ds": 12
+  },
+  "labelflip|exact": {
+   "dataset_mean": 65.26996469626452,
+   "per_dataset": {
+    "ArticularyWordRecognition": 94.33333333333333,
+    "FingerMovements": 53.333333333333336,
+    "LSST": 51.95998918626657,
+    "SelfRegulationSCP1": 70.193401592719,
+    "Epilepsy": 87.19806763285025,
+    "HandMovementDirection": 35.13513513513514,
+    "NATOPS": 80.37037037037037,
+    "SelfRegulationSCP2": 51.85185185185185,
+    "EthanolConcentration": 29.784537389100127,
+    "Libras": 79.07407407407408,
+    "RacketSports": 77.19298245614034,
+    "UWaveGestureLibrary": 72.8125
+   },
+   "n_ds": 12
+  },
+  "labelflip|base_joint": {
+   "dataset_mean": 69.61453072791586,
+   "per_dataset": {
+    "ArticularyWordRecognition": 94.33333333333333,
+    "FingerMovements": 56.0,
+    "LSST": 58.015679913490125,
+    "SelfRegulationSCP1": 84.98293515358363,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 35.585585585585584,
+    "NATOPS": 87.77777777777777,
+    "SelfRegulationSCP2": 51.85185185185185,
+    "EthanolConcentration": 30.291508238276297,
+    "Libras": 79.07407407407408,
+    "RacketSports": 84.64912280701755,
+    "UWaveGestureLibrary": 72.8125
+   },
+   "n_ds": 12
+  },
+  "labelflip|loco": {
+   "dataset_mean": 71.60430696248375,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.77777777777777,
+    "FingerMovements": 56.0,
+    "LSST": 58.015679913490125,
+    "SelfRegulationSCP1": 84.98293515358363,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 35.585585585585584,
+    "NATOPS": 87.77777777777777,
+    "SelfRegulationSCP2": 51.85185185185185,
+    "EthanolConcentration": 30.291508238276297,
+    "Libras": 89.44444444444446,
+    "RacketSports": 84.64912280701755,
+    "UWaveGestureLibrary": 81.875
+   },
+   "n_ds": 12
+  },
+  "labelflip|krum": {
+   "dataset_mean": 71.25920441284659,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.77777777777777,
+    "FingerMovements": 52.0,
+    "LSST": 58.13733441470668,
+    "SelfRegulationSCP1": 86.00682593856656,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 37.387387387387385,
+    "NATOPS": 87.77777777777777,
+    "SelfRegulationSCP2": 53.333333333333336,
+    "EthanolConcentration": 31.93916349809886,
+    "Libras": 90.37037037037038,
+    "RacketSports": 81.35964912280701,
+    "UWaveGestureLibrary": 78.02083333333333
+   },
+   "n_ds": 12
+  },
+  "labelflip|oracle": {
+   "dataset_mean": 72.92504026946567,
+   "per_dataset": {
+    "ArticularyWordRecognition": 98.77777777777777,
+    "FingerMovements": 54.666666666666664,
+    "LSST": 58.13733441470668,
+    "SelfRegulationSCP1": 86.00682593856656,
+    "Epilepsy": 100.0,
+    "HandMovementDirection": 40.54054054054054,
+    "NATOPS": 87.77777777777777,
+    "SelfRegulationSCP2": 53.333333333333336,
+    "EthanolConcentration": 31.55893536121673,
+    "Libras": 90.37037037037038,
+    "RacketSports": 84.86842105263158,
+    "UWaveGestureLibrary": 89.0625
+   },
+   "n_ds": 12
+  }
+ },
+ "gates": {
+  "g1_loco_ge_krum": true,
+  "g2_loco_ge_joint_plus_030": true,
+  "g3_honest_cost": true
+ },
+ "verdict": "PASS"
+}

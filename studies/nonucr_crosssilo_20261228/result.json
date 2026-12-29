@@ -1,0 +1,1936 @@
+{
+ "level": "A",
+ "tasks_scheduled": 301,
+ "tasks_done": 301,
+ "splits_attempted": 300,
+ "failed": [],
+ "smoke_cpu": 2.064773684,
+ "cap": 6000.0,
+ "cpu_tasks": 213.30224492700015,
+ "cpu_total": 215.36701861100013,
+ "synthetic": {
+  "exactness": {
+   "max_W_diff": 2.0816681711721685e-17,
+   "honest_accept": 10,
+   "root_ok": 10,
+   "binding_mutations_rejected": {
+    "client_id": true,
+    "assignment_id": true,
+    "nonce": true,
+    "prep_version": true,
+    "salt": true,
+    "leaf_count": true,
+    "root_commit": true
+   },
+   "padding_merkle_root_same": true,
+   "ok": true
+  },
+  "zero_influence": {
+   "integrated_hashes": [
+    "b1b35278a6e830f2c2daf1791d420b54c74b9e84ce7d5b235ae2e8decef4efba",
+    "b1b35278a6e830f2c2daf1791d420b54c74b9e84ce7d5b235ae2e8decef4efba"
+   ],
+   "integrated_identical": true,
+   "sac_hashes": [
+    "a1c55d0a0c84683a37bd6d79b6921ee0b0b1fe6caabafdeb61765362efcf67b7",
+    "a1c55d0a0c84683a37bd6d79b6921ee0b0b1fe6caabafdeb61765362efcf67b7"
+   ],
+   "sac_identical_to_honest": true,
+   "undefended_hashes": [
+    "f091ff70f601945171a0f98a509b6c04caa4e44c0520f098dd6cc2a9c809efd5",
+    "4a4a4a4473dee64204154ad0075f848e33d870046b8138840a6c9833710f8ee9"
+   ],
+   "undefended_differs": true,
+   "rejected_weight_zero": true,
+   "salvages": [
+    true,
+    true
+   ]
+  },
+  "wrong_key_reason": "manifest_sig_invalid",
+  "duplicate": {
+   "first_accept": true,
+   "second_accept": false,
+   "second_reason": "replay_seen"
+  },
+  "failure_injection": {
+   "audit_weight_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: audit core hash mismatch (weight/accepted-set tamper)"
+   },
+   "audit_accepted_set_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: audit core hash mismatch (weight/accepted-set tamper)"
+   },
+   "stats_hash_mismatch": {
+    "refused": true,
+    "error": "AuditBindingError: stats hash mismatch"
+   },
+   "rejected_nonzero_weight_audit": {
+    "refused": true,
+    "error": "AuditBindingError: rejected client nonzero weight"
+   },
+   "root_commit_mismatch": {
+    "refused": true,
+    "error": "AuditBindingError: enrolment binding failure client 1: refuse"
+   },
+   "leaf_count_mismatch": {
+    "refused": true,
+    "error": "AuditBindingError: enrolment binding failure client 1: refuse"
+   },
+   "assignment_nonce_replay": {
+    "refused": true,
+    "error": "AuditBindingError: registered assignment mismatch client 1: refuse"
+   },
+   "padding_duplicate_last": {
+    "refused": true,
+    "error": "AuditBindingError: enrolment binding failure client 1: refuse"
+   },
+   "sac_registered_manifest_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: registered manifest HMAC invalid client 1: refuse"
+   },
+   "sac_registered_manifest_missing": {
+    "refused": true,
+    "error": "AuditBindingError: registered manifest missing client 1: refuse"
+   },
+   "sac_audit_weight_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: sac audit core hash mismatch (weight/set tamper)"
+   },
+   "sac_effective_stats_hash_mismatch": {
+    "refused": true,
+    "error": "AuditBindingError: effective stats hash mismatch"
+   }
+  },
+  "audit_replay_synthetic": true,
+  "audit_replay_sac_synthetic": true,
+  "honest_weights_c0star": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ok": true
+ },
+ "detection": {
+  "class_targeted_stats:PBSS": {
+   "k": 486,
+   "n": 486,
+   "rate": 1.0,
+   "wilson95": [
+    0.9921574647804513,
+    0.9999999999999999
+   ],
+   "noop": 114
+  },
+  "class_targeted_stats:SAC": {
+   "k": 486,
+   "n": 486,
+   "rate": 1.0,
+   "wilson95": [
+    0.9921574647804513,
+    0.9999999999999999
+   ],
+   "noop": 114
+  },
+  "compromised_source:PBSS": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "noop": 600
+  },
+  "compromised_source:SAC": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "noop": 600
+  },
+  "gaussian:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "gaussian:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "labelflip_stats:PBSS": {
+   "k": 486,
+   "n": 486,
+   "rate": 1.0,
+   "wilson95": [
+    0.9921574647804513,
+    0.9999999999999999
+   ],
+   "noop": 114
+  },
+  "labelflip_stats:SAC": {
+   "k": 486,
+   "n": 486,
+   "rate": 1.0,
+   "wilson95": [
+    0.9921574647804513,
+    0.9999999999999999
+   ],
+   "noop": 114
+  },
+  "mixed:PBSS": {
+   "k": 300,
+   "n": 300,
+   "rate": 1.0,
+   "wilson95": [
+    0.9873565700022643,
+    0.9999999999999999
+   ],
+   "noop": 300
+  },
+  "mixed:SAC": {
+   "k": 516,
+   "n": 516,
+   "rate": 1.0,
+   "wilson95": [
+    0.9926100566018572,
+    1.0
+   ],
+   "noop": 84
+  },
+  "moment_mimicry_stats:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "moment_mimicry_stats:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "pair_gram_perm:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "pair_gram_perm:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "precommit_poison:PBSS": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "noop": 600
+  },
+  "precommit_poison:SAC": {
+   "k": 436,
+   "n": 436,
+   "rate": 1.0,
+   "wilson95": [
+    0.991265946649885,
+    1.0
+   ],
+   "noop": 164
+  },
+  "sac_count_inflate:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "sac_count_inflate:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "sac_omission:PBSS": {
+   "k": 520,
+   "n": 520,
+   "rate": 1.0,
+   "wilson95": [
+    0.9926664854414006,
+    0.9999999999999999
+   ],
+   "noop": 80
+  },
+  "sac_omission:SAC": {
+   "k": 520,
+   "n": 520,
+   "rate": 1.0,
+   "wilson95": [
+    0.9926664854414006,
+    0.9999999999999999
+   ],
+   "noop": 80
+  },
+  "sac_replay_other:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "sac_replay_other:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "sac_substitution:PBSS": {
+   "k": 0,
+   "n": 0,
+   "rate": null,
+   "wilson95": [
+    null,
+    null
+   ],
+   "noop": 600
+  },
+  "sac_substitution:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "scale:PBSS": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  },
+  "scale:SAC": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ],
+   "noop": 0
+  }
+ },
+ "detection_postcommit_by": {
+  "dataset": {
+   "breast_cancer:PBSS": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "breast_cancer:SAC": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "digits:PBSS": {
+    "k": 292,
+    "n": 292,
+    "rate": 1.0,
+    "wilson95": [
+     0.9870146727167513,
+     1.0
+    ],
+    "noop": 8
+   },
+   "digits:SAC": {
+    "k": 292,
+    "n": 292,
+    "rate": 1.0,
+    "wilson95": [
+     0.9870146727167513,
+     1.0
+    ],
+    "noop": 8
+   },
+   "ionosphere:PBSS": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "ionosphere:SAC": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "iris:PBSS": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811539940816791,
+     1.0
+    ],
+    "noop": 100
+   },
+   "iris:SAC": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811539940816791,
+     1.0
+    ],
+    "noop": 100
+   },
+   "letter:PBSS": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "letter:SAC": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "pendigits:PBSS": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "pendigits:SAC": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "satimage:PBSS": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "satimage:SAC": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "segment:PBSS": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811539940816791,
+     1.0
+    ],
+    "noop": 100
+   },
+   "segment:SAC": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811539940816791,
+     1.0
+    ],
+    "noop": 100
+   },
+   "sonar:PBSS": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "sonar:SAC": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "spambase:PBSS": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "spambase:SAC": {
+    "k": 300,
+    "n": 300,
+    "rate": 1.0,
+    "wilson95": [
+     0.9873565700022643,
+     0.9999999999999999
+    ],
+    "noop": 0
+   },
+   "vehicle:PBSS": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "vehicle:SAC": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "wine:PBSS": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   },
+   "wine:SAC": {
+    "k": 296,
+    "n": 296,
+    "rate": 1.0,
+    "wilson95": [
+     0.9871879018788587,
+     1.0
+    ],
+    "noop": 4
+   }
+  },
+  "seed": {
+   "80:PBSS": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   },
+   "80:SAC": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   },
+   "81:PBSS": {
+    "k": 676,
+    "n": 676,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943492719480537,
+     0.9999999999999999
+    ],
+    "noop": 44
+   },
+   "81:SAC": {
+    "k": 676,
+    "n": 676,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943492719480537,
+     0.9999999999999999
+    ],
+    "noop": 44
+   },
+   "82:PBSS": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "82:SAC": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "83:PBSS": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   },
+   "83:SAC": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   },
+   "84:PBSS": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   },
+   "84:SAC": {
+    "k": 672,
+    "n": 672,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943158278507865,
+     1.0
+    ],
+    "noop": 48
+   }
+  },
+  "regime": {
+   "iid:PBSS": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "iid:SAC": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "noniid:PBSS": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "noniid:SAC": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "quantity_label:PBSS": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "quantity_label:SAC": {
+    "k": 680,
+    "n": 680,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943823247956837,
+     0.9999999999999999
+    ],
+    "noop": 40
+   },
+   "severe:PBSS": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "wilson95": [
+     0.9941602963388148,
+     1.0
+    ],
+    "noop": 66
+   },
+   "severe:SAC": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "wilson95": [
+     0.9941602963388148,
+     1.0
+    ],
+    "noop": 66
+   },
+   "shifted:PBSS": {
+    "k": 678,
+    "n": 678,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943658468477137,
+     1.0
+    ],
+    "noop": 42
+   },
+   "shifted:SAC": {
+    "k": 678,
+    "n": 678,
+    "rate": 1.0,
+    "wilson95": [
+     0.9943658468477137,
+     1.0
+    ],
+    "noop": 42
+   }
+  }
+ },
+ "detection_postcommit_pooled": {
+  "PBSS": {
+   "k": 3372,
+   "n": 3372,
+   "rate": 1.0,
+   "wilson95": [
+    0.9988620319152414,
+    0.9999999999999999
+   ],
+   "noop": 228
+  },
+  "SAC": {
+   "k": 3372,
+   "n": 3372,
+   "rate": 1.0,
+   "wilson95": [
+    0.9988620319152414,
+    0.9999999999999999
+   ],
+   "noop": 228
+  }
+ },
+ "sac_forgery_pooled": {
+  "k": 2756,
+  "n": 2756,
+  "rate": 1.0,
+  "wilson95": [
+   0.9986080360554026,
+   1.0
+  ],
+  "noop": 244
+ },
+ "duplicate": {
+  "k": 600,
+  "n": 600,
+  "rate": 1.0,
+  "wilson95": [
+   0.9936380666717896,
+   1.0
+  ]
+ },
+ "honest_false_rejection": {
+  "PBSS": {
+   "k": 0,
+   "n": 3000,
+   "rate": 0.0,
+   "wilson95": [
+    1.0842021724855044e-19,
+    0.0012788956648046956
+   ]
+  },
+  "SAC": {
+   "k": 0,
+   "n": 3000,
+   "rate": 0.0,
+   "wilson95": [
+    1.0842021724855044e-19,
+    0.0012788956648046956
+   ]
+  }
+ },
+ "honest_false_rejection_under_attacks": {
+  "PBSS": {
+   "k": 0,
+   "n": 31200,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.00012311304643976913
+   ]
+  },
+  "SAC": {
+   "k": 0,
+   "n": 31200,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.00012311304643976913
+   ]
+  }
+ },
+ "shifted": {
+  "PBSS": {
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.06017393047793289
+   ]
+  },
+  "SAC": {
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.06017393047793289
+   ]
+  },
+  "PBSS_alone_weight0": {
+   "k": 0,
+   "n": 60,
+   "rate": 0.0,
+   "wilson95": [
+    0.0,
+    0.06017393047793289
+   ]
+  },
+  "INTEGRATED_weight0": {
+   "k": 36,
+   "n": 60,
+   "rate": 0.6,
+   "wilson95": [
+    0.47365824394206846,
+    0.714306969962345
+   ]
+  },
+  "SAC_weight0": {
+   "k": 36,
+   "n": 60,
+   "rate": 0.6,
+   "wilson95": [
+    0.47365824394206846,
+    0.714306969962345
+   ]
+  }
+ },
+ "shifted_mean_weight": {
+  "INTEGRATED": 0.37382533033166254,
+  "INTEGRATED_SAC": 0.37382533033166254
+ },
+ "rejected_weight_zero": {
+  "k": 5392,
+  "n": 5392,
+  "rate": 1.0,
+  "wilson95": [
+   0.9992880443339922,
+   1.0
+  ]
+ },
+ "salvage_hash_eq_registered": {
+  "k": 6892,
+  "n": 6892,
+  "rate": 1.0,
+  "wilson95": [
+   0.9994429106376226,
+   1.0
+  ]
+ },
+ "salvage_logged": {
+  "k": 6892,
+  "n": 6892,
+  "rate": 1.0,
+  "wilson95": [
+   0.9994429106376226,
+   1.0
+  ]
+ },
+ "replay": {
+  "INTEGRATED": {
+   "ok": 4200,
+   "produced": 4200,
+   "empty": 0,
+   "rate": 1.0
+  },
+  "INTEGRATED_SAC": {
+   "ok": 4200,
+   "produced": 4200,
+   "empty": 0,
+   "rate": 1.0
+  }
+ },
+ "empty_aggregates": {},
+ "boundaries": {
+  "precommit_PBSS_accept": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ]
+  },
+  "precommit_PBSS_accept_material": {
+   "k": 436,
+   "n": 436,
+   "rate": 1.0,
+   "wilson95": [
+    0.991265946649885,
+    1.0
+   ]
+  },
+  "compromised_SAC_accept": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ]
+  },
+  "compromised_SAC_accept_material": {
+   "k": 436,
+   "n": 436,
+   "rate": 1.0,
+   "wilson95": [
+    0.991265946649885,
+    1.0
+   ]
+  },
+  "substitution_PBSS_accept": {
+   "k": 600,
+   "n": 600,
+   "rate": 1.0,
+   "wilson95": [
+    0.9936380666717896,
+    1.0
+   ]
+  }
+ },
+ "accuracy_mean_pct": {
+  "honest": {
+   "undefended": 83.24409686122476,
+   "C0star": 83.06386736756633,
+   "PBSS": 83.24409686122476,
+   "INTEGRATED": 83.06386736756633,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 83.24409686122476
+  },
+  "pair_gram_perm": {
+   "undefended": 77.11057237710092,
+   "C0star": 81.57947083624823,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "scale": {
+   "undefended": 82.72623332377611,
+   "C0star": 82.27017975282452,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "gaussian": {
+   "undefended": 76.14878197240431,
+   "C0star": 82.17058067691652,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "labelflip_stats": {
+   "undefended": 80.16559058523,
+   "C0star": 82.10820497568928,
+   "PBSS": 82.73201229617567,
+   "INTEGRATED": 82.41511894087812,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "class_targeted_stats": {
+   "undefended": 82.91690176414981,
+   "C0star": 82.52864936071101,
+   "PBSS": 82.73201229617567,
+   "INTEGRATED": 82.41511894087812,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "moment_mimicry_stats": {
+   "undefended": 82.14347714253195,
+   "C0star": 82.17570692439716,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "precommit_poison": {
+   "undefended": 82.48478069884945,
+   "C0star": 82.27336537947006,
+   "PBSS": 82.48478069884945,
+   "INTEGRATED": 82.27336537947006,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "sac_substitution": {
+   "undefended": 81.78853575530017,
+   "C0star": 82.11777800338213,
+   "PBSS": 81.78853575530017,
+   "INTEGRATED": 82.11777800338213,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "sac_count_inflate": {
+   "undefended": 82.86302307833914,
+   "C0star": 82.27379900725809,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "sac_omission": {
+   "undefended": 83.27365573983222,
+   "C0star": 82.94748324101946,
+   "PBSS": 82.63583723713744,
+   "INTEGRATED": 82.38313179076748,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "sac_replay_other": {
+   "undefended": 82.653885441667,
+   "C0star": 82.29464878462448,
+   "PBSS": 82.5275934237509,
+   "INTEGRATED": 82.27017975282452,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "mixed": {
+   "undefended": 82.60202576656013,
+   "C0star": 82.3420163838014,
+   "PBSS": 82.38791288101814,
+   "INTEGRATED": 82.3420163838014,
+   "INTEGRATED_SAC": 83.06386736756633,
+   "oracle": 82.5275934237509
+  },
+  "compromised_source": {
+   "undefended": 82.48478069884945,
+   "C0star": 82.27336537947006,
+   "PBSS": 82.48478069884945,
+   "INTEGRATED": 82.27336537947006,
+   "INTEGRATED_SAC": 82.27336537947006,
+   "oracle": 82.5275934237509
+  }
+ },
+ "accuracy_postcommit_pooled_pct": {
+  "undefended": 80.20192619419886,
+  "C0star": 82.13879875446446,
+  "PBSS": 82.59573304789248,
+  "INTEGRATED": 82.31849281550905,
+  "INTEGRATED_SAC": 83.06386736756635,
+  "oracle": 82.52759342375091
+ },
+ "contrasts": {
+  "honest": {
+   "INTEGRATED-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-INTEGRATED": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "C0star-PBSS": {
+    "n": 300,
+    "mean_pp": -0.18022949365841617,
+    "ci95_pp": [
+     -0.35484225655801355,
+     -0.0056167307588188
+    ]
+   },
+   "SAC-PBSS": {
+    "n": 300,
+    "mean_pp": -0.18022949365841617,
+    "ci95_pp": [
+     -0.35484225655801355,
+     -0.0056167307588188
+    ]
+   }
+  },
+  "postcommit": {
+   "INTEGRATED-C0star": {
+    "n": 1800,
+    "mean_pp": 0.17969406104459676,
+    "ci95_pp": [
+     0.054680538325580896,
+     0.3047075837636126
+    ]
+   },
+   "SAC-INTEGRATED": {
+    "n": 1800,
+    "mean_pp": 0.7453745520572959,
+    "ci95_pp": [
+     0.6093239281525581,
+     0.8814251759620336
+    ]
+   },
+   "SAC-C0star": {
+    "n": 1800,
+    "mean_pp": 0.9250686131018926,
+    "ci95_pp": [
+     0.7667285737210117,
+     1.0834086524827735
+    ]
+   },
+   "C0star-PBSS": {
+    "n": 1800,
+    "mean_pp": -0.4569342934280402,
+    "ci95_pp": [
+     -0.5916201761733405,
+     -0.3222484106827399
+    ]
+   },
+   "SAC-PBSS": {
+    "n": 1800,
+    "mean_pp": 0.4681343196738524,
+    "ci95_pp": [
+     0.346463069087812,
+     0.5898055702598928
+    ]
+   }
+  },
+  "precommit": {
+   "INTEGRATED-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-INTEGRATED": {
+    "n": 300,
+    "mean_pp": 0.7905019880962764,
+    "ci95_pp": [
+     0.48755409515840453,
+     1.0934498810341482
+    ]
+   },
+   "SAC-C0star": {
+    "n": 300,
+    "mean_pp": 0.7905019880962764,
+    "ci95_pp": [
+     0.48755409515840453,
+     1.0934498810341482
+    ]
+   },
+   "C0star-PBSS": {
+    "n": 300,
+    "mean_pp": -0.21141531937939165,
+    "ci95_pp": [
+     -0.4473137745938179,
+     0.024483135835034586
+    ]
+   },
+   "SAC-PBSS": {
+    "n": 300,
+    "mean_pp": 0.5790866687168847,
+    "ci95_pp": [
+     0.24665768764552876,
+     0.9115156497882407
+    ]
+   }
+  },
+  "mixed": {
+   "INTEGRATED-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-INTEGRATED": {
+    "n": 300,
+    "mean_pp": 0.7218509837649697,
+    "ci95_pp": [
+     0.4010157220840157,
+     1.0426862454459238
+    ]
+   },
+   "SAC-C0star": {
+    "n": 300,
+    "mean_pp": 0.7218509837649697,
+    "ci95_pp": [
+     0.4010157220840157,
+     1.0426862454459238
+    ]
+   },
+   "C0star-PBSS": {
+    "n": 300,
+    "mean_pp": -0.04589649721676625,
+    "ci95_pp": [
+     -0.22949279758945407,
+     0.13769980315592156
+    ]
+   },
+   "SAC-PBSS": {
+    "n": 300,
+    "mean_pp": 0.6759544865482034,
+    "ci95_pp": [
+     0.3458329849055294,
+     1.0060759881908776
+    ]
+   }
+  },
+  "compromised": {
+   "INTEGRATED-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-INTEGRATED": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "SAC-C0star": {
+    "n": 300,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "C0star-PBSS": {
+    "n": 300,
+    "mean_pp": -0.21141531937939165,
+    "ci95_pp": [
+     -0.4473137745938179,
+     0.024483135835034586
+    ]
+   },
+   "SAC-PBSS": {
+    "n": 300,
+    "mean_pp": -0.21141531937939165,
+    "ci95_pp": [
+     -0.4473137745938179,
+     0.024483135835034586
+    ]
+   }
+  }
+ },
+ "per_dataset": {
+  "breast_cancer": {
+   "n_splits": 25,
+   "d": 30,
+   "C": 2,
+   "n": 569,
+   "honest_acc_pct": {
+    "undefended": 97.13274336283186,
+    "C0star": 97.16814159292035,
+    "PBSS": 97.13274336283186,
+    "INTEGRATED": 97.16814159292035,
+    "INTEGRATED_SAC": 97.16814159292035,
+    "oracle": 97.13274336283186
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": 0.03539823008849563,
+    "ci95_pp": [
+     -0.12230581785305195,
+     0.1931022780300432
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.5309734513274327,
+    "ci95_pp": [
+     0.23290855461772658,
+     0.8290383480371388
+    ]
+   },
+   "client_size_min": 9,
+   "client_size_max": 239
+  },
+  "digits": {
+   "n_splits": 25,
+   "d": 64,
+   "C": 10,
+   "n": 1797,
+   "honest_acc_pct": {
+    "undefended": 93.22562674094706,
+    "C0star": 92.01114206128133,
+    "PBSS": 93.22562674094706,
+    "INTEGRATED": 92.01114206128133,
+    "INTEGRATED_SAC": 92.01114206128133,
+    "oracle": 93.22562674094706
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -1.2144846796657371,
+    "ci95_pp": [
+     -1.8830584568042243,
+     -0.54591090252725
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 2.2061281337047354,
+    "ci95_pp": [
+     1.537803950923586,
+     2.874452316485885
+    ]
+   },
+   "client_size_min": 28,
+   "client_size_max": 619
+  },
+  "ionosphere": {
+   "n_splits": 25,
+   "d": 34,
+   "C": 2,
+   "n": 351,
+   "honest_acc_pct": {
+    "undefended": 83.60000000000001,
+    "C0star": 83.48571428571428,
+    "PBSS": 83.60000000000001,
+    "INTEGRATED": 83.48571428571428,
+    "INTEGRATED_SAC": 83.48571428571428,
+    "oracle": 83.60000000000001
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.11428571428571388,
+    "ci95_pp": [
+     -0.5970996881238093,
+     0.3685282595523816
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.5714285714285685,
+    "ci95_pp": [
+     -0.054250120475955343,
+     1.1971072633330924
+    ]
+   },
+   "client_size_min": 5,
+   "client_size_max": 158
+  },
+  "iris": {
+   "n_splits": 25,
+   "d": 4,
+   "C": 3,
+   "n": 150,
+   "honest_acc_pct": {
+    "undefended": 84.53333333333335,
+    "C0star": 84.53333333333335,
+    "PBSS": 84.53333333333335,
+    "INTEGRATED": 84.53333333333335,
+    "INTEGRATED_SAC": 84.53333333333335,
+    "oracle": 84.53333333333335
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.7999999999999998,
+    "ci95_pp": [
+     0.46330009097896224,
+     1.1366999090210375
+    ]
+   },
+   "client_size_min": 5,
+   "client_size_max": 51
+  },
+  "letter": {
+   "n_splits": 25,
+   "d": 16,
+   "C": 26,
+   "n": 20000,
+   "honest_acc_pct": {
+    "undefended": 55.62918540729635,
+    "C0star": 55.34432783608195,
+    "PBSS": 55.62918540729635,
+    "INTEGRATED": 55.34432783608195,
+    "INTEGRATED_SAC": 55.34432783608195,
+    "oracle": 55.62918540729635
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.2848575712143919,
+    "ci95_pp": [
+     -0.6485646430389522,
+     0.07884950061016832
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 2.680992836914876,
+    "ci95_pp": [
+     2.1101831585556505,
+     3.2518025152741012
+    ]
+   },
+   "client_size_min": 319,
+   "client_size_max": 7980
+  },
+  "pendigits": {
+   "n_splits": 25,
+   "d": 16,
+   "C": 10,
+   "n": 10992,
+   "honest_acc_pct": {
+    "undefended": 86.60663938153706,
+    "C0star": 85.95725329695316,
+    "PBSS": 86.60663938153706,
+    "INTEGRATED": 85.95725329695316,
+    "INTEGRATED_SAC": 85.95725329695316,
+    "oracle": 86.60663938153706
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.6493860845839023,
+    "ci95_pp": [
+     -1.7142675158511078,
+     0.4154953466833031
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.38320448688797953,
+    "ci95_pp": [
+     0.05964150237242416,
+     0.7067674714035349
+    ]
+   },
+   "client_size_min": 175,
+   "client_size_max": 3680
+  },
+  "satimage": {
+   "n_splits": 25,
+   "d": 36,
+   "C": 6,
+   "n": 6430,
+   "honest_acc_pct": {
+    "undefended": 78.77760497667185,
+    "C0star": 78.73716951788491,
+    "PBSS": 78.77760497667185,
+    "INTEGRATED": 78.73716951788491,
+    "INTEGRATED_SAC": 78.73716951788491,
+    "oracle": 78.77760497667185
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.040435458786935996,
+    "ci95_pp": [
+     -0.4215756802634176,
+     0.3407047626895456
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 1.1228615863141531,
+    "ci95_pp": [
+     0.8145266716024095,
+     1.4311965010258967
+    ]
+   },
+   "client_size_min": 102,
+   "client_size_max": 3721
+  },
+  "segment": {
+   "n_splits": 25,
+   "d": 19,
+   "C": 7,
+   "n": 2310,
+   "honest_acc_pct": {
+    "undefended": 83.93073593073592,
+    "C0star": 83.44588744588745,
+    "PBSS": 83.93073593073592,
+    "INTEGRATED": 83.44588744588745,
+    "INTEGRATED_SAC": 83.44588744588745,
+    "oracle": 83.93073593073592
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.4848484848484844,
+    "ci95_pp": [
+     -1.4426973143436657,
+     0.47300034464669694
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": -0.15007215007214972,
+    "ci95_pp": [
+     -0.5614579149809368,
+     0.2613136148366374
+    ]
+   },
+   "client_size_min": 36,
+   "client_size_max": 705
+  },
+  "sonar": {
+   "n_splits": 25,
+   "d": 60,
+   "C": 2,
+   "n": 208,
+   "honest_acc_pct": {
+    "undefended": 71.60975609756098,
+    "C0star": 72.1951219512195,
+    "PBSS": 71.60975609756098,
+    "INTEGRATED": 72.1951219512195,
+    "INTEGRATED_SAC": 72.1951219512195,
+    "oracle": 71.60975609756098
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": 0.5853658536585375,
+    "ci95_pp": [
+     -0.3818218593420253,
+     1.5525535666591004
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.8780487804878062,
+    "ci95_pp": [
+     0.11961463801117533,
+     1.636482922964437
+    ]
+   },
+   "client_size_min": 5,
+   "client_size_max": 86
+  },
+  "spambase": {
+   "n_splits": 25,
+   "d": 57,
+   "C": 2,
+   "n": 4601,
+   "honest_acc_pct": {
+    "undefended": 90.41476655808903,
+    "C0star": 90.46688382193268,
+    "PBSS": 90.41476655808903,
+    "INTEGRATED": 90.46688382193268,
+    "INTEGRATED_SAC": 90.46688382193268,
+    "oracle": 90.41476655808903
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": 0.05211726384364824,
+    "ci95_pp": [
+     -0.1164034533885793,
+     0.22063798107587576
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.5428881650380015,
+    "ci95_pp": [
+     0.38765478006236986,
+     0.6981215500136332
+    ]
+   },
+   "client_size_min": 73,
+   "client_size_max": 1806
+  },
+  "vehicle": {
+   "n_splits": 25,
+   "d": 18,
+   "C": 4,
+   "n": 846,
+   "honest_acc_pct": {
+    "undefended": 74.57988165680474,
+    "C0star": 74.53254437869823,
+    "PBSS": 74.57988165680474,
+    "INTEGRATED": 74.53254437869823,
+    "INTEGRATED_SAC": 74.53254437869823,
+    "oracle": 74.57988165680474
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": -0.04733727810650956,
+    "ci95_pp": [
+     -0.5059939771507577,
+     0.41131942093773854
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": -0.844181459566075,
+    "ci95_pp": [
+     -1.0925105274298283,
+     -0.5958523917023216
+    ]
+   },
+   "client_size_min": 13,
+   "client_size_max": 281
+  },
+  "wine": {
+   "n_splits": 25,
+   "d": 13,
+   "C": 3,
+   "n": 178,
+   "honest_acc_pct": {
+    "undefended": 98.88888888888889,
+    "C0star": 98.88888888888889,
+    "PBSS": 98.88888888888889,
+    "INTEGRATED": 98.88888888888889,
+    "INTEGRATED_SAC": 98.88888888888889,
+    "oracle": 98.88888888888889
+   },
+   "honest_SAC_minus_PBSS": {
+    "n": 25,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 150,
+    "mean_pp": 0.22222222222222232,
+    "ci95_pp": [
+     0.04741633932919875,
+     0.3970281051152459
+    ]
+   },
+   "client_size_min": 5,
+   "client_size_max": 51
+  }
+ },
+ "per_regime_honest": {
+  "iid": {
+   "honest_acc_pct": {
+    "undefended": 83.23190881474429,
+    "C0star": 83.28867107394574,
+    "PBSS": 83.23190881474429,
+    "INTEGRATED": 83.28867107394574,
+    "INTEGRATED_SAC": 83.28867107394574,
+    "oracle": 83.23190881474429
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 360,
+    "mean_pp": 0.44532424626899964,
+    "ci95_pp": [
+     0.22949379713384951,
+     0.6611546954041497
+    ]
+   }
+  },
+  "noniid": {
+   "honest_acc_pct": {
+    "undefended": 83.23190881474429,
+    "C0star": 83.18757919351705,
+    "PBSS": 83.23190881474429,
+    "INTEGRATED": 83.18757919351705,
+    "INTEGRATED_SAC": 83.18757919351705,
+    "oracle": 83.23190881474429
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 360,
+    "mean_pp": 0.612317247745342,
+    "ci95_pp": [
+     0.3437069709132783,
+     0.8809275245774058
+    ]
+   }
+  },
+  "quantity_label": {
+   "honest_acc_pct": {
+    "undefended": 83.23190881474429,
+    "C0star": 83.2232342782858,
+    "PBSS": 83.23190881474429,
+    "INTEGRATED": 83.2232342782858,
+    "INTEGRATED_SAC": 83.2232342782858,
+    "oracle": 83.23190881474429
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 360,
+    "mean_pp": 0.3012484522964982,
+    "ci95_pp": [
+     0.1623692485000362,
+     0.44012765609296023
+    ]
+   }
+  },
+  "severe": {
+   "honest_acc_pct": {
+    "undefended": 83.23190881474429,
+    "C0star": 82.3714669249586,
+    "PBSS": 83.23190881474429,
+    "INTEGRATED": 82.3714669249586,
+    "INTEGRATED_SAC": 82.3714669249586,
+    "oracle": 83.23190881474429
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 360,
+    "mean_pp": 1.5030729381164132,
+    "ci95_pp": [
+     1.006165892062086,
+     1.9999799841707404
+    ]
+   }
+  },
+  "shifted": {
+   "honest_acc_pct": {
+    "undefended": 83.29284904714663,
+    "C0star": 83.24838536712453,
+    "PBSS": 83.29284904714663,
+    "INTEGRATED": 83.24838536712453,
+    "INTEGRATED_SAC": 83.24838536712453,
+    "oracle": 83.29284904714663
+   },
+   "postcommit_SAC_minus_INTEGRATED": {
+    "n": 360,
+    "mean_pp": 0.864909875859226,
+    "ci95_pp": [
+     0.6017040786364654,
+     1.1281156730819866
+    ]
+   }
+  }
+ },
+ "rare_class_acc_pct": {
+  "honest": {
+   "undefended": 77.11284568154777,
+   "C0star": 76.24706993086137,
+   "PBSS": 77.11284568154777,
+   "INTEGRATED": 76.24706993086137,
+   "INTEGRATED_SAC": 76.24706993086137,
+   "oracle": 77.11284568154777
+  },
+  "precommit_poison": {
+   "undefended": 73.0305407524745,
+   "C0star": 71.98383565934127,
+   "PBSS": 73.0305407524745,
+   "INTEGRATED": 71.98383565934127,
+   "INTEGRATED_SAC": 76.24706993086137,
+   "oracle": 76.73113717172849
+  },
+  "compromised_source": {
+   "undefended": 73.0305407524745,
+   "C0star": 71.98383565934127,
+   "PBSS": 73.0305407524745,
+   "INTEGRATED": 71.98383565934127,
+   "INTEGRATED_SAC": 71.98383565934127,
+   "oracle": 76.73113717172849
+  }
+ },
+ "unmodified_c0_honest_diag": {
+  "n_clients": 3000,
+  "code_counts": {
+   "joint_Bcount": 2998,
+   "B_bound": 2996,
+   "diag_bound": 2903,
+   "B_consistency": 3000
+  },
+  "any_domain_code": {
+   "k": 3000,
+   "n": 3000,
+   "rate": 1.0,
+   "wilson95": [
+    0.9987211043351955,
+    1.0
+   ]
+  }
+ },
+ "overhead_per_split_s": {
+  "commit_sign": 0.018599906826666384,
+  "verify": 0.008158306286666429,
+  "aggregate": 0.2482481224166669,
+  "cpu": 0.7055653022400005,
+  "cache_hits_total": 7028,
+  "peak_rss_kb_max": 195812
+ },
+ "partition": {
+  "repair_moves_total": 13164,
+  "repair_moves_max": 1159,
+  "client_size_min": 5,
+  "client_size_max": 7980
+ },
+ "gates": {
+  "1_completeness_cap": true,
+  "2_zero_rejected_influence": true,
+  "3_audit_replay": true,
+  "4_postcommit_detection": true,
+  "5_honest_false_rejection": true,
+  "6_sac_forgery_replay": true,
+  "7_boundaries_reported": true,
+  "8_no_silent_fallback": true,
+  "9_honest_harm_bound": true,
+  "10_synthetic_exactness": true
+ },
+ "all_gates_pass": true
+}
