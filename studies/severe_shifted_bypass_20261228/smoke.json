@@ -1,0 +1,510 @@
+{
+ "task": {
+  "dataset": "ECG5000",
+  "seed": 99,
+  "dc": 0,
+  "distribution": "iid",
+  "beta": null,
+  "id": "smoke"
+ },
+ "attempted": true,
+ "C": 5,
+ "mal": [
+  2,
+  8
+ ],
+ "shifted_client": -1,
+ "conditions": {
+  "honest": {
+   "acc": {
+    "combined": 0.942,
+    "bypass": 0.9415555555555556,
+    "statistical": 0.942,
+    "oracle": 0.9406666666666667
+   },
+   "weights": {
+    "combined": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9789144826751109,
+     1.0,
+     1.0
+    ],
+    "bypass": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "statistical": [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9789144826751109,
+     1.0,
+     1.0
+    ]
+   },
+   "verify": [
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    }
+   ]
+  },
+  "moment_mimicry_stats": {
+   "acc": {
+    "combined": 0.9395555555555556,
+    "bypass": 0.9406666666666667,
+    "statistical": 0.9395555555555556,
+    "oracle": 0.9406666666666667
+   },
+   "weights": {
+    "combined": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ],
+    "bypass": [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "statistical": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ]
+   },
+   "verify": [
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 0.12767226762453426,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 0.10377361041407267,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    }
+   ]
+  },
+  "labelflip_stats": {
+   "acc": {
+    "combined": 0.9395555555555556,
+    "bypass": 0.9406666666666667,
+    "statistical": 0.9395555555555556,
+    "oracle": 0.9406666666666667
+   },
+   "weights": {
+    "combined": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ],
+    "bypass": [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "statistical": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ]
+   },
+   "verify": [
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 1.1461577668755576,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 1.1631160554812248,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    }
+   ]
+  },
+  "class_targeted_stats": {
+   "acc": {
+    "combined": 0.9395555555555556,
+    "bypass": 0.9406666666666667,
+    "statistical": 0.9395555555555556,
+    "oracle": 0.9406666666666667
+   },
+   "weights": {
+    "combined": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ],
+    "bypass": [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    "statistical": [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.647511061154484,
+     0.0,
+     1.0
+    ]
+   },
+   "verify": [
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 0.8104559292673368,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": false,
+     "rel": 0.8224472501377226,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    }
+   ]
+  },
+  "precommit_labelflip": {
+   "acc": {
+    "combined": 0.9406666666666667,
+    "bypass": 0.9328888888888889,
+    "statistical": 0.9406666666666667,
+    "oracle": 0.9406666666666667
+   },
+   "weights": {
+    "combined": [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9789144826751109,
+     0.0,
+     1.0
+    ],
+    "bypass": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "statistical": [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.9789144826751109,
+     0.0,
+     1.0
+    ]
+   },
+   "verify": [
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    },
+    {
+     "accept": true,
+     "rel": 0.0,
+     "root_ok": true
+    }
+   ]
+  }
+ },
+ "cpu_s": 63.038512826
+}

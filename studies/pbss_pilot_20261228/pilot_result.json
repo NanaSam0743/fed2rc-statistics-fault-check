@@ -1,0 +1,340 @@
+{
+ "tasks_total": 40,
+ "splits_attempted": 39,
+ "splits_failed": 0,
+ "failures": [],
+ "committed_cpu_s": 1182.9876004000002,
+ "synthetic": [
+  {
+   "trial": 0,
+   "max_W_diff": 6.993711165748095e-14,
+   "honest_accept": 10,
+   "root_ok": 10,
+   "label_tamper_detected": true,
+   "ok": true
+  },
+  {
+   "trial": 1,
+   "max_W_diff": 9.919842725025774e-14,
+   "honest_accept": 10,
+   "root_ok": 10,
+   "label_tamper_detected": true,
+   "ok": true
+  }
+ ],
+ "pooled": {
+  "n_tasks": 39,
+  "honest_cost_pp": 0.030687830687830386,
+  "severe_cost_pp": -0.1261071143085546,
+  "minority_cost_pp": 0.919158361018826,
+  "honest_acc_pbss": 0.8808205948062064,
+  "honest_acc_c0": 0.8805137164993281,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 390,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 390,
+   "n": 390
+  },
+  "shifted": {
+   "n": 9,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 78,
+    "n": 78,
+    "rate": 1.0
+   },
+   "scale": {
+    "detected": 78,
+    "n": 78,
+    "rate": 1.0
+   },
+   "gaussian": {
+    "detected": 78,
+    "n": 78,
+    "rate": 1.0
+   },
+   "labelflip_stats": {
+    "detected": 56,
+    "n": 78,
+    "rate": 0.717948717948718
+   },
+   "class_targeted_stats": {
+    "detected": 56,
+    "n": 78,
+    "rate": 0.717948717948718
+   },
+   "moment_mimicry_stats": {
+    "detected": 78,
+    "n": 78,
+    "rate": 1.0
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 78,
+    "rate": 0.0
+   }
+  },
+  "material_detection": {
+   "detected": 424,
+   "n": 468,
+   "rate": 0.905982905982906
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 0.49578798499661814,
+    "c0_damage_pp": 0.7080442605622465
+   },
+   "scale": {
+    "pbss_damage_pp": 0.49578798499661814,
+    "c0_damage_pp": 0.7080442605622465
+   },
+   "gaussian": {
+    "pbss_damage_pp": 0.49578798499661814,
+    "c0_damage_pp": 0.7080442605622465
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 0.2707905470495398,
+    "c0_damage_pp": 0.47015457231284585
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 0.2707905470495398,
+    "c0_damage_pp": 0.47015457231284585
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 0.49578798499661814,
+    "c0_damage_pp": 0.7080442605622465
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": 0.0
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.8692600791161943,
+   "c0_acc": 0.8779219027708237,
+   "pbss_damage_pp": 1.1560515690012152,
+   "c0_damage_pp": 0.25918137285043663,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "seed30": {
+  "n_tasks": 20,
+  "honest_cost_pp": 0.044860111910471345,
+  "severe_cost_pp": -0.14388489208633226,
+  "minority_cost_pp": 0.7458471760797343,
+  "honest_acc_pbss": 0.8765169464428458,
+  "honest_acc_c0": 0.8760683453237412,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 200,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 200,
+   "n": 200
+  },
+  "shifted": {
+   "n": 5,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 40,
+    "n": 40,
+    "rate": 1.0
+   },
+   "scale": {
+    "detected": 40,
+    "n": 40,
+    "rate": 1.0
+   },
+   "gaussian": {
+    "detected": 40,
+    "n": 40,
+    "rate": 1.0
+   },
+   "labelflip_stats": {
+    "detected": 29,
+    "n": 40,
+    "rate": 0.725
+   },
+   "class_targeted_stats": {
+    "detected": 29,
+    "n": 40,
+    "rate": 0.725
+   },
+   "moment_mimicry_stats": {
+    "detected": 40,
+    "n": 40,
+    "rate": 1.0
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 40,
+    "rate": 0.0
+   }
+  },
+  "material_detection": {
+   "detected": 218,
+   "n": 240,
+   "rate": 0.9083333333333333
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 0.33929656274980013,
+    "c0_damage_pp": 0.5842925659472425
+   },
+   "scale": {
+    "pbss_damage_pp": 0.33929656274980013,
+    "c0_damage_pp": 0.5842925659472425
+   },
+   "gaussian": {
+    "pbss_damage_pp": 0.33929656274980013,
+    "c0_damage_pp": 0.5842925659472425
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 0.1594404476418859,
+    "c0_damage_pp": 0.40707434052757785
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 0.1594404476418859,
+    "c0_damage_pp": 0.40707434052757785
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 0.33929656274980013,
+    "c0_damage_pp": 0.5842925659472425
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": 0.0
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.8551641886490808,
+   "c0_acc": 0.8742739408473224,
+   "pbss_damage_pp": 2.1352757793765,
+   "c0_damage_pp": 0.1794404476418876,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "seed31_heldout": {
+  "n_tasks": 19,
+  "honest_cost_pp": 0.01576963992715569,
+  "severe_cost_pp": -0.10832933653077692,
+  "minority_cost_pp": 1.1015911872705013,
+  "honest_acc_pbss": 0.8853507509781648,
+  "honest_acc_c0": 0.8851930545788932,
+  "false_rejection": {
+   "rejected": 0,
+   "n": 190,
+   "rate": 0.0
+  },
+  "root_ok": {
+   "ok": 190,
+   "n": 190
+  },
+  "shifted": {
+   "n": 4,
+   "pbss_rej_rate": 0.0,
+   "c0_rej_rate": 1.0
+  },
+  "detection": {
+   "pair_gram_perm": {
+    "detected": 38,
+    "n": 38,
+    "rate": 1.0
+   },
+   "scale": {
+    "detected": 38,
+    "n": 38,
+    "rate": 1.0
+   },
+   "gaussian": {
+    "detected": 38,
+    "n": 38,
+    "rate": 1.0
+   },
+   "labelflip_stats": {
+    "detected": 27,
+    "n": 38,
+    "rate": 0.7105263157894737
+   },
+   "class_targeted_stats": {
+    "detected": 27,
+    "n": 38,
+    "rate": 0.7105263157894737
+   },
+   "moment_mimicry_stats": {
+    "detected": 38,
+    "n": 38,
+    "rate": 1.0
+   },
+   "adaptive_tol": {
+    "detected": 0,
+    "n": 38,
+    "rate": 0.0
+   }
+  },
+  "material_detection": {
+   "detected": 206,
+   "n": 228,
+   "rate": 0.9035087719298246
+  },
+  "damage": {
+   "pair_gram_perm": {
+    "pbss_damage_pp": 0.6605157978880055,
+    "c0_damage_pp": 0.8383092022622505
+   },
+   "scale": {
+    "pbss_damage_pp": 0.6605157978880055,
+    "c0_damage_pp": 0.8383092022622505
+   },
+   "gaussian": {
+    "pbss_damage_pp": 0.6605157978880055,
+    "c0_damage_pp": 0.8383092022622505
+   },
+   "labelflip_stats": {
+    "pbss_damage_pp": 0.388001178004965,
+    "c0_damage_pp": 0.5365548162973387
+   },
+   "class_targeted_stats": {
+    "pbss_damage_pp": 0.388001178004965,
+    "c0_damage_pp": 0.5365548162973387
+   },
+   "moment_mimicry_stats": {
+    "pbss_damage_pp": 0.6605157978880055,
+    "c0_damage_pp": 0.8383092022622505
+   },
+   "adaptive_tol": {
+    "pbss_damage_pp": 0.0,
+    "c0_damage_pp": 0.0
+   }
+  },
+  "precommit": {
+   "pbss_acc": 0.884097858555261,
+   "c0_acc": 0.8817618626902989,
+   "pbss_damage_pp": 0.12528924229038285,
+   "c0_damage_pp": 0.34311918885943093,
+   "mal_accept_rate": 1.0
+  }
+ },
+ "gates": {
+  "exactness": true,
+  "material_detection_ge99": false,
+  "false_rejection_le1": true,
+  "honest_cost_ge_m0p5": true,
+  "severe_cost_ge_m1": true,
+  "minority_cost_ge_m0p5": true,
+  "shifted_no_rejection": true,
+  "hashes_exact": true,
+  "cap": true
+ },
+ "verdict": "FAIL"
+}

@@ -1,0 +1,74 @@
+{
+ "panels": 100,
+ "seeds": [
+  50,
+  51
+ ],
+ "honest": {
+  "ok": 1000,
+  "n": 1000
+ },
+ "honest_by_dist": {
+  "iid": {
+   "ok": 340,
+   "n": 340
+  },
+  "skewed": {
+   "ok": 340,
+   "n": 340
+  },
+  "shifted": {
+   "ok": 320,
+   "n": 320
+  }
+ },
+ "detection": {
+  "record_substitution": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "label_substitution": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "manifest_substitution": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "preprocessing_substitution": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "statistic_only": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "replay": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  },
+  "aggregate_preserving_idx_swap": {
+   "detected": 200,
+   "n": 200,
+   "rate": 1.0
+  }
+ },
+ "precommit_boundary": {
+  "accept": 200,
+  "n": 200
+ },
+ "cpu_s": 3.400744505,
+ "gates": {
+  "honest_100": true,
+  "each_family_ge99": true,
+  "aggregate_preserving_ge99": true,
+  "cpu_le100": true
+ },
+ "verdict": "PASS"
+}

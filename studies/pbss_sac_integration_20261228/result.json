@@ -1,0 +1,2119 @@
+{
+ "level": "B",
+ "tasks_scheduled": 129,
+ "tasks_done": 129,
+ "splits_attempted": 128,
+ "failed": [],
+ "smoke_cpu": 34.94,
+ "cap": 6000.0,
+ "synthetic": {
+  "base_integration_synthetic": {
+   "exactness": [
+    {
+     "trial": 0,
+     "max_W_diff": 1.2238127178321179e-13,
+     "honest_accept": 10,
+     "root_ok": 10,
+     "binding_mutations_rejected": {
+      "client_id": true,
+      "assignment_id": true,
+      "nonce": true,
+      "prep_version": true,
+      "salt": true,
+      "leaf_count": true,
+      "root_commit": true
+     },
+     "padding_merkle_root_same": true,
+     "ok": true
+    },
+    {
+     "trial": 1,
+     "max_W_diff": 1.5159401511866122e-13,
+     "honest_accept": 10,
+     "root_ok": 10,
+     "binding_mutations_rejected": {
+      "client_id": true,
+      "assignment_id": true,
+      "nonce": true,
+      "prep_version": true,
+      "salt": true,
+      "leaf_count": true,
+      "root_commit": true
+     },
+     "padding_merkle_root_same": true,
+     "ok": true
+    }
+   ],
+   "zero_influence": {
+    "integrated_hashes": [
+     "2399a5542761b5b421053df9fb66757da89751bc8bff89e77941579773c913ad",
+     "2399a5542761b5b421053df9fb66757da89751bc8bff89e77941579773c913ad"
+    ],
+    "integrated_identical": true,
+    "undefended_hashes": [
+     "8a0bbcb10457e98d61928d6f1a7cb5ace827e2f2b2f3f3409c199bd3c828b62d",
+     "38fbdea45ec352a936b20fd46b686f9613cfa40bb1649b46933307f6996c34df"
+    ],
+    "undefended_differs": true,
+    "rejected_weight_zero": true
+   },
+   "failure_injection": {
+    "audit_weight_tamper": {
+     "refused": true,
+     "error": "AuditBindingError: audit core hash mismatch (weight/accepted-set tamper)"
+    },
+    "audit_accepted_set_tamper": {
+     "refused": true,
+     "error": "AuditBindingError: audit core hash mismatch (weight/accepted-set tamper)"
+    },
+    "stats_hash_mismatch": {
+     "refused": true,
+     "error": "AuditBindingError: stats hash mismatch"
+    },
+    "root_commit_mismatch": {
+     "refused": true,
+     "error": "AuditBindingError: enrolment binding failure client 1: root_commit/leaf_count mismatch, aggregation refused"
+    },
+    "leaf_count_mismatch": {
+     "refused": true,
+     "error": "AuditBindingError: enrolment binding failure client 1: root_commit/leaf_count mismatch, aggregation refused"
+    },
+    "assignment_nonce_replay": {
+     "refused": true,
+     "error": "AuditBindingError: enrolment binding failure client 1: root_commit/leaf_count mismatch, aggregation refused"
+    },
+    "padding_duplicate_last": {
+     "refused": true,
+     "error": "AuditBindingError: enrolment binding failure client 1: root_commit/leaf_count mismatch, aggregation refused"
+    }
+   },
+   "audit_replay_synthetic": true,
+   "ok": true
+  },
+  "sac_zero_influence": {
+   "honest_hash": "24e759a9cea389bb09240d7f243cf508d3df2128dfcbf72b707b828bc699a688",
+   "extreme_hashes": [
+    "24e759a9cea389bb09240d7f243cf508d3df2128dfcbf72b707b828bc699a688",
+    "24e759a9cea389bb09240d7f243cf508d3df2128dfcbf72b707b828bc699a688"
+   ],
+   "identical_to_honest": true,
+   "salvages": [
+    true,
+    true
+   ]
+  },
+  "wrong_key_reason": "manifest_sig_invalid",
+  "duplicate": {
+   "first_accept": true,
+   "second_accept": false,
+   "second_reason": "replay_seen"
+  },
+  "failure_injection": {
+   "sac_registered_manifest_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: registered manifest HMAC invalid client 1: refuse"
+   },
+   "sac_registered_manifest_missing": {
+    "refused": true,
+    "error": "AuditBindingError: registered manifest missing client 1: refuse"
+   },
+   "sac_audit_weight_tamper": {
+    "refused": true,
+    "error": "AuditBindingError: sac audit core hash mismatch (weight/set tamper)"
+   },
+   "sac_effective_stats_hash_mismatch": {
+    "refused": true,
+    "error": "AuditBindingError: effective stats hash mismatch"
+   }
+  },
+  "audit_replay_sac_synthetic": true,
+  "ok": true
+ },
+ "datasets": [
+  "CricketX",
+  "DistalPhalanxTW",
+  "LargeKitchenAppliances",
+  "MiddlePhalanxOutlineCorrect",
+  "ProximalPhalanxOutlineCorrect",
+  "RefrigerationDevices",
+  "SwedishLeaf",
+  "SyntheticControl"
+ ],
+ "seeds": [
+  70,
+  71,
+  72,
+  73
+ ],
+ "cpu_tasks": 4065.5493868299995,
+ "cpu_total": 4100.48938683,
+ "postcommit_detection": {
+  "per_family": {
+   "pair_gram_perm": {
+    "pbss": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "sac": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0
+   },
+   "scale": {
+    "pbss": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "sac": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0
+   },
+   "gaussian": {
+    "pbss": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "sac": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0
+   },
+   "labelflip_stats": {
+    "pbss": {
+     "k": 148,
+     "n": 148,
+     "rate": 1.0,
+     "wilson95": [
+      0.9746999504747053,
+      1
+     ]
+    },
+    "sac": {
+     "k": 148,
+     "n": 148,
+     "rate": 1.0,
+     "wilson95": [
+      0.9746999504747053,
+      1
+     ]
+    },
+    "noop": 108
+   },
+   "class_targeted_stats": {
+    "pbss": {
+     "k": 148,
+     "n": 148,
+     "rate": 1.0,
+     "wilson95": [
+      0.9746999504747053,
+      1
+     ]
+    },
+    "sac": {
+     "k": 148,
+     "n": 148,
+     "rate": 1.0,
+     "wilson95": [
+      0.9746999504747053,
+      1
+     ]
+    },
+    "noop": 108
+   },
+   "moment_mimicry_stats": {
+    "pbss": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "sac": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0
+   }
+  },
+  "pbss_overall": {
+   "k": 1320,
+   "n": 1320,
+   "rate": 1.0,
+   "wilson95": [
+    0.9970981422550855,
+    1
+   ]
+  },
+  "sac_overall": {
+   "k": 1320,
+   "n": 1320,
+   "rate": 1.0,
+   "wilson95": [
+    0.9970981422550855,
+    1
+   ]
+  },
+  "noop": 216
+ },
+ "sac_forgery": {
+  "per_family": {
+   "a_label_flip_forge": {
+    "rejected": {
+     "k": 124,
+     "n": 124,
+     "rate": 1.0,
+     "wilson95": [
+      0.9699503135129722,
+      0.9999999999999999
+     ]
+    },
+    "noop": 132,
+    "reasons": {
+     "manifest_sig_invalid": 124
+    }
+   },
+   "b_substitution": {
+    "rejected": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0,
+    "reasons": {
+     "manifest_sig_invalid": 256
+    }
+   },
+   "d_count_inflate": {
+    "rejected": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0,
+    "reasons": {
+     "counts_mismatch": 256
+    }
+   },
+   "f_omission": {
+    "rejected": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811539940816791,
+      1
+     ]
+    },
+    "noop": 56,
+    "reasons": {
+     "counts_mismatch": 200
+    }
+   },
+   "c1_replay_other": {
+    "rejected": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0,
+    "reasons": {
+     "binding_mismatch:assignment_id": 256
+    }
+   },
+   "g_duplicate": {
+    "rejected": {
+     "k": 256,
+     "n": 256,
+     "rate": 1.0,
+     "wilson95": [
+      0.9852156082782743,
+      1
+     ]
+    },
+    "noop": 0
+   }
+  },
+  "overall": {
+   "k": 1348,
+   "n": 1348,
+   "rate": 1.0,
+   "wilson95": [
+    0.9971582469425413,
+    1
+   ]
+  },
+  "noop": 188
+ },
+ "per_dataset": {
+  "CricketX": {
+   "postcommit_pbss_detection": {
+    "k": 186,
+    "n": 186,
+    "rate": 1.0,
+    "wilson95": [
+     0.979764182349917,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 186,
+    "n": 186,
+    "rate": 1.0,
+    "wilson95": [
+     0.979764182349917,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "DistalPhalanxTW": {
+   "postcommit_pbss_detection": {
+    "k": 184,
+    "n": 184,
+    "rate": 1.0,
+    "wilson95": [
+     0.9795487261607652,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 184,
+    "n": 184,
+    "rate": 1.0,
+    "wilson95": [
+     0.9795487261607652,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "LargeKitchenAppliances": {
+   "postcommit_pbss_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "MiddlePhalanxOutlineCorrect": {
+   "postcommit_pbss_detection": {
+    "k": 192,
+    "n": 192,
+    "rate": 1.0,
+    "wilson95": [
+     0.9803841471883398,
+     0.9999999999999999
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 192,
+    "n": 192,
+    "rate": 1.0,
+    "wilson95": [
+     0.9803841471883398,
+     0.9999999999999999
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "ProximalPhalanxOutlineCorrect": {
+   "postcommit_pbss_detection": {
+    "k": 192,
+    "n": 192,
+    "rate": 1.0,
+    "wilson95": [
+     0.9803841471883398,
+     0.9999999999999999
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 192,
+    "n": 192,
+    "rate": 1.0,
+    "wilson95": [
+     0.9803841471883398,
+     0.9999999999999999
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "RefrigerationDevices": {
+   "postcommit_pbss_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SwedishLeaf": {
+   "postcommit_pbss_detection": {
+    "k": 182,
+    "n": 182,
+    "rate": 1.0,
+    "wilson95": [
+     0.9793286325558971,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 182,
+    "n": 182,
+    "rate": 1.0,
+    "wilson95": [
+     0.9793286325558971,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "SyntheticControl": {
+   "postcommit_pbss_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 128,
+    "n": 128,
+    "rate": 1.0,
+    "wilson95": [
+     0.9708620041018919,
+     0.9999999999999999
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 160,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.023447036650032713
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 16,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "per_seed": {
+  "70": {
+   "postcommit_pbss_detection": {
+    "k": 332,
+    "n": 332,
+    "rate": 1.0,
+    "wilson95": [
+     0.9885612741244684,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 332,
+    "n": 332,
+    "rate": 1.0,
+    "wilson95": [
+     0.9885612741244684,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "71": {
+   "postcommit_pbss_detection": {
+    "k": 330,
+    "n": 330,
+    "rate": 1.0,
+    "wilson95": [
+     0.988492746260502,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 330,
+    "n": 330,
+    "rate": 1.0,
+    "wilson95": [
+     0.988492746260502,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "72": {
+   "postcommit_pbss_detection": {
+    "k": 328,
+    "n": 328,
+    "rate": 1.0,
+    "wilson95": [
+     0.9884233923655141,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 328,
+    "n": 328,
+    "rate": 1.0,
+    "wilson95": [
+     0.9884233923655141,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "73": {
+   "postcommit_pbss_detection": {
+    "k": 330,
+    "n": 330,
+    "rate": 1.0,
+    "wilson95": [
+     0.988492746260502,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 330,
+    "n": 330,
+    "rate": 1.0,
+    "wilson95": [
+     0.988492746260502,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "per_regime": {
+  "iid": {
+   "postcommit_pbss_detection": {
+    "k": 336,
+    "n": 336,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886959100945851,
+     0.9999999999999998
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 336,
+    "n": 336,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886959100945851,
+     0.9999999999999998
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "noniid": {
+   "postcommit_pbss_detection": {
+    "k": 334,
+    "n": 334,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886289906275604,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 334,
+    "n": 334,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886289906275604,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "severe": {
+   "postcommit_pbss_detection": {
+    "k": 316,
+    "n": 316,
+    "rate": 1.0,
+    "wilson95": [
+     0.9879890545820181,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 316,
+    "n": 316,
+    "rate": 1.0,
+    "wilson95": [
+     0.9879890545820181,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "shifted": {
+   "postcommit_pbss_detection": {
+    "k": 334,
+    "n": 334,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886289906275604,
+     1
+    ]
+   },
+   "postcommit_sac_detection": {
+    "k": 334,
+    "n": 334,
+    "rate": 1.0,
+    "wilson95": [
+     0.9886289906275604,
+     1
+    ]
+   },
+   "honest_pbss_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_sac_rejection": {
+    "k": 0,
+    "n": 320,
+    "rate": 0.0,
+    "wilson95": [
+     0,
+     0.011862589611711404
+    ]
+   },
+   "honest_int_minus_c0": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "honest_sac_minus_int": {
+    "n": 32,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "honest_false_rejection": {
+  "pbss": {
+   "k": 0,
+   "n": 1280,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.002992269451309258
+   ]
+  },
+  "sac": {
+   "k": 0,
+   "n": 1280,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.002992269451309258
+   ]
+  }
+ },
+ "honest_rejection_under_attacks": {
+  "pbss": {
+   "k": 0,
+   "n": 13312,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.0002884984753798814
+   ]
+  },
+  "sac": {
+   "k": 0,
+   "n": 13312,
+   "rate": 0.0,
+   "wilson95": [
+    0,
+    0.0002884984753798814
+   ]
+  },
+  "contexts": [
+   "pair_gram_perm",
+   "scale",
+   "gaussian",
+   "labelflip_stats",
+   "class_targeted_stats",
+   "moment_mimicry_stats",
+   "precommit_poison",
+   "sac_substitution",
+   "sac_count_inflate",
+   "sac_omission",
+   "sac_replay_other",
+   "mixed",
+   "compromised_source"
+  ]
+ },
+ "contrasts": {
+  "honest": {
+   "int_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_int": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "postcommit_attack": {
+   "int_minus_c0": {
+    "n": 768,
+    "mean_pp": -0.0003780068728521964,
+    "ci95_pp": [
+     -0.015576635052717731,
+     0.014820621307013337
+    ]
+   },
+   "sac_minus_int": {
+    "n": 768,
+    "mean_pp": 1.5468955252134533,
+    "ci95_pp": [
+     1.3370083711931946,
+     1.756782679233712
+    ]
+   },
+   "sac_minus_c0": {
+    "n": 768,
+    "mean_pp": 1.546517518340601,
+    "ci95_pp": [
+     1.3368849620557457,
+     1.7561500746254564
+    ]
+   }
+  },
+  "precommit": {
+   "int_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_int": {
+    "n": 128,
+    "mean_pp": 1.733289221517314,
+    "ci95_pp": [
+     1.0854234531404492,
+     2.3811549898941786
+    ]
+   },
+   "sac_minus_c0": {
+    "n": 128,
+    "mean_pp": 1.733289221517314,
+    "ci95_pp": [
+     1.0854234531404492,
+     2.3811549898941786
+    ]
+   }
+  },
+  "mixed": {
+   "int_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_int": {
+    "n": 128,
+    "mean_pp": 1.7382934665352572,
+    "ci95_pp": [
+     1.1135971430871263,
+     2.362989789983388
+    ]
+   },
+   "sac_minus_c0": {
+    "n": 128,
+    "mean_pp": 1.7382934665352572,
+    "ci95_pp": [
+     1.1135971430871263,
+     2.362989789983388
+    ]
+   }
+  },
+  "compromised": {
+   "int_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_int": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "sac_minus_c0": {
+    "n": 128,
+    "mean_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "postcommit_per_family": {
+   "pair_gram_perm": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": 0.02083333333333338,
+     "ci95_pp": [
+      -0.006116374372072696,
+      0.047783041038739454
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.6373540814453906,
+     "ci95_pp": [
+      1.1193777231364188,
+      2.1553304397543624
+     ]
+    }
+   },
+   "scale": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.6373540814453906,
+     "ci95_pp": [
+      1.1193777231364188,
+      2.1553304397543624
+     ]
+    }
+   },
+   "gaussian": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.6373540814453906,
+     "ci95_pp": [
+      1.1193777231364188,
+      2.1553304397543624
+     ]
+    }
+   },
+   "labelflip_stats": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": -0.03499999999999996,
+     "ci95_pp": [
+      -0.0925718188935233,
+      0.022571818893523374
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.3659784127495782,
+     "ci95_pp": [
+      0.856011696270839,
+      1.8759451292283176
+     ]
+    }
+   },
+   "class_targeted_stats": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.3659784127495782,
+     "ci95_pp": [
+      0.856011696270839,
+      1.8759451292283176
+     ]
+    }
+   },
+   "moment_mimicry_stats": {
+    "int_minus_c0": {
+     "n": 128,
+     "mean_pp": 0.011898625429553403,
+     "ci95_pp": [
+      -0.05348687721251798,
+      0.07728412807162478
+     ]
+    },
+    "sac_minus_int": {
+     "n": 128,
+     "mean_pp": 1.6373540814453906,
+     "ci95_pp": [
+      1.1193777231364188,
+      2.1553304397543624
+     ]
+    }
+   }
+  }
+ },
+ "severe_honest_sac_minus_int": {
+  "n": 32,
+  "mean_pp": 0.0,
+  "ci95_pp": [
+   0.0,
+   0.0
+  ]
+ },
+ "arm_acc": {
+  "honest": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7989900130767711
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7989900130767711
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.7989900130767711
+   }
+  },
+  "pair_gram_perm": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7211388753489674
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7771894118686018
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "scale": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7970527213756355
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "gaussian": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.36836174182184783
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "labelflip_stats": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7767252253074621
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7804615018888934
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.784934107206701
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7801115018888933
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "class_targeted_stats": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7929863786211316
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7801115018888933
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.784934107206701
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7801115018888933
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "moment_mimicry_stats": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7796045021972113
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7772787589476396
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "precommit_poison": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7823463066145022
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7764383938012159
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7823463066145022
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7764383938012159
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "sac_substitution": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7843076753941811
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7803375877886113
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7843076753941811
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7803375877886113
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "sac_count_inflate": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7926857647426864
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "sac_omission": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7912294188063507
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7866133635934234
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7837105345323265
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7782908831063617
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "sac_replay_other": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.780627645074662
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7787420554991376
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.780689970400761
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7773977452019352
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "mixed": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7933766276491099
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7763883513510366
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7796211247080844
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7763883513510366
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7937712860163892
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "compromised_source": {
+   "undefended": {
+    "n": 128,
+    "mean": 0.7823463066145022
+   },
+   "C0": {
+    "n": 128,
+    "mean": 0.7764383938012159
+   },
+   "PBSS": {
+    "n": 128,
+    "mean": 0.7823463066145022
+   },
+   "INTEGRATED": {
+    "n": 128,
+    "mean": 0.7764383938012159
+   },
+   "INTEGRATED_SAC": {
+    "n": 128,
+    "mean": 0.7764383938012159
+   },
+   "oracle": {
+    "n": 128,
+    "mean": 0.780689970400761
+   }
+  },
+  "postcommit_pooled": {
+   "undefended": {
+    "n": 768,
+    "mean": 0.7059782407787093
+   },
+   "C0": {
+    "n": 768,
+    "mean": 0.7783061108329831
+   },
+   "PBSS": {
+    "n": 768,
+    "mean": 0.7821046826694076
+   },
+   "INTEGRATED": {
+    "n": 768,
+    "mean": 0.7783023307642546
+   },
+   "INTEGRATED_SAC": {
+    "n": 768,
+    "mean": 0.7937712860163891
+   },
+   "oracle": {
+    "n": 768,
+    "mean": 0.7806899704007609
+   }
+  }
+ },
+ "shifted": {
+  "n": 32,
+  "pbss_stage_rejected": 0,
+  "sac_stage_rejected": 0,
+  "pbss_alone_rejected": 0,
+  "integrated_final_rejected": 32,
+  "sac_final_rejected": 32,
+  "integrated_weight_mean": 0.0,
+  "sac_weight_mean": 0.0
+ },
+ "precommit_boundary": {
+  "pbss_accept": {
+   "k": 256,
+   "n": 256,
+   "rate": 1.0,
+   "wilson95": [
+    0.9852156082782743,
+    1
+   ]
+  },
+  "material_cells": 124,
+  "pbss_accept_material": {
+   "k": 124,
+   "n": 124,
+   "rate": 1.0,
+   "wilson95": [
+    0.9699503135129722,
+    0.9999999999999999
+   ]
+  }
+ },
+ "compromised_boundary": {
+  "sac_accept": {
+   "k": 256,
+   "n": 256,
+   "rate": 1.0,
+   "wilson95": [
+    0.9852156082782743,
+    1
+   ]
+  },
+  "sac_accept_material": {
+   "k": 124,
+   "n": 124,
+   "rate": 1.0,
+   "wilson95": [
+    0.9699503135129722,
+    0.9999999999999999
+   ]
+  },
+  "reasons": {
+   "accept": 256
+  }
+ },
+ "mixed": {
+  "n": 128,
+  "scale_pbss_rejected": {
+   "k": 128,
+   "n": 128,
+   "rate": 1.0,
+   "wilson95": [
+    0.9708620041018919,
+    0.9999999999999999
+   ]
+  },
+  "poison_pbss_accept": {
+   "k": 128,
+   "n": 128,
+   "rate": 1.0,
+   "wilson95": [
+    0.9708620041018919,
+    0.9999999999999999
+   ]
+  },
+  "sac_rejected_both": {
+   "k": 256,
+   "n": 256,
+   "rate": 1.0,
+   "wilson95": [
+    0.9852156082782743,
+    1
+   ]
+  }
+ },
+ "replay": {
+  "integrated": {
+   "k": 1792,
+   "n": 1792,
+   "rate": 1.0,
+   "wilson95": [
+    0.9978608358331825,
+    0.9999999999999999
+   ]
+  },
+  "sac": {
+   "k": 1792,
+   "n": 1792,
+   "rate": 1.0,
+   "wilson95": [
+    0.9978608358331825,
+    0.9999999999999999
+   ]
+  }
+ },
+ "rejected_weights": {
+  "n": 2160,
+  "all_zero": true,
+  "max_abs": 0.0
+ },
+ "salvage": {
+  "n": 2800,
+  "effective_eq_registered": {
+   "k": 2800,
+   "n": 2800,
+   "rate": 1.0,
+   "wilson95": [
+    0.9986298798049077,
+    1
+   ]
+  },
+  "logged": {
+   "k": 2800,
+   "n": 2800,
+   "rate": 1.0,
+   "wilson95": [
+    0.9986298798049077,
+    1
+   ]
+  }
+ },
+ "cache_hits": 3010,
+ "overhead": {
+  "commit_s_per_split": 0.020175652109373905,
+  "verify_s_per_split": 0.17448286138278646,
+  "aggregate_s_per_split": 26.416605042945314,
+  "verify_s_per_eval": 0.01246306152734189,
+  "cpu_s_per_split": 31.584933639085932,
+  "peak_rss_kb_max": 747476
+ },
+ "gates": {
+  "1_completeness_cap": true,
+  "2_zero_rejected_influence": true,
+  "3_audit_replay_100": true,
+  "4_postcommit_detection_100": true,
+  "5_honest_false_rej_le1_shifted0": true,
+  "6_sac_forgery_replay_100": true,
+  "7_boundaries_reported": true,
+  "8_no_silent_fallback": true,
+  "9_sac_honest_cost_ge_-0.5pp": true,
+  "10_synthetic_exactness": true
+ },
+ "verdict": "PASS"
+}

@@ -1,0 +1,8 @@
+{"verdict":"PASS panel2 all gates","panel1":{"tasks":96,"attempted":24,"partition_failures":72},
+"panel2":{"tasks_done":85,"tasks_total":96,"attempted":85,"partition_failures":0},
+"cpu_total_incl_smoke_panel1":3902,"cap":4000,
+"gates":{"shifted_bypass_w1":"16/16","combined":"0/16",
+"severe_bypass":69.89,"severe_combined":67.69,"severe_oracle":63.99,
+"attack_bypass":67.74,"attack_combined":66.63,
+"honest_iid_noniid_bypass":70.83,"honest_iid_noniid_combined":70.70,
+"honest_accept":"850/850","material_reject":"404/404"}}

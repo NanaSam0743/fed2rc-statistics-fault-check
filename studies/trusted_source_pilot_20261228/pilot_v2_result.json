@@ -1,0 +1,8264 @@
+{
+ "smoke_cpu_s": 10.307987869,
+ "total_cpu_s": 452.541106015,
+ "cap": 1400.0,
+ "rows": [
+  {
+   "dataset": "Adiac",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6061381074168798,
+     "pbss_alone_acc": 0.5831202046035806,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.10720720720720721,
+      "7": 0.09592760180995473
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5831202046035806
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6061381074168798,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.09067599067599066,
+    0.10015082956259427,
+    0.10608974358974359,
+    0.10064102564102563,
+    0.09438669438669438,
+    0.0923076923076923,
+    0.09592760180995473,
+    0.09592760180995473,
+    0.1126602564102564,
+    0.2641025641025641
+   ],
+   "cpu_s": 5.3107210380000005
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.49857142857142855,
+     "pbss_alone_acc": 0.49857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.0,
+      "7": 0.0
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.49857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cpu_s": 7.6603126370000005
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6901098901098901,
+     "pbss_alone_acc": 0.6857142857142857,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.17265700483091787,
+      "7": 0.3511111111111111
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6857142857142857
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6901098901098901,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.14920634920634923,
+    0.14872305140961858,
+    0.14451612903225805,
+    0.16163742690058477,
+    0.16840579710144926,
+    0.19159891598915993,
+    0.2797222222222222,
+    0.3511111111111111,
+    0.3866666666666667,
+    0.40666666666666673
+   ],
+   "cpu_s": 7.066279602000002
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.785,
+     "pbss_alone_acc": 0.785,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.0,
+      "7": 0.0
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.785
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.785
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.785
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.785
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.785,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cpu_s": 12.570853575999998
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9938351719662557,
+     "pbss_alone_acc": 0.9803698896820247,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9803698896820247
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9938351719662557,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0020099009900990117,
+    0.0020099009900990117,
+    0.0020099009900990117,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0060909090909090635,
+    0.0060909090909090635,
+    0.0060909090909090635
+   ],
+   "cpu_s": 14.730559538000001
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 72,
+   "dist": "iid",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5611285266457681,
+     "pbss_alone_acc": 0.554858934169279,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.14968358517370528,
+      "7": 0.3007270323859881
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.554858934169279
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5611285266457681,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.13305736250739209,
+    0.13305736250739209,
+    0.13139825218476905,
+    0.12755484216158372,
+    0.14877954281286324,
+    0.1802434456928839,
+    0.2458801498127341,
+    0.3007270323859881,
+    0.355805243445693,
+    0.355805243445693
+   ],
+   "cpu_s": 6.616590376000005
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6061381074168798,
+     "pbss_alone_acc": 0.5831202046035806,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4519230769230769,
+      "7": 0.48119658119658126
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5831202046035806
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6061381074168798,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5521367521367521,
+    0.6244755244755243,
+    0.47985347985347976,
+    0.4743589743589743,
+    0.45256410256410257,
+    0.5974358974358974,
+    0.39265419265419266,
+    0.48119658119658126,
+    0.5538461538461539,
+    0.28235744355147335
+   ],
+   "cpu_s": 5.023312312000002
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.49857142857142855,
+     "pbss_alone_acc": 0.49857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.2875,
+      "7": 0.65
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.49857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.55,
+    0.3648648648648649,
+    0.48000000000000004,
+    0.5,
+    0.2875,
+    0.4333333333333334,
+    0.4809523809523809,
+    0.65,
+    0.48947368421052634,
+    0.39411764705882346
+   ],
+   "cpu_s": 7.686431205000005
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6901098901098901,
+     "pbss_alone_acc": 0.6901098901098901,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5028070175438596,
+      "7": 0.4227956989247311
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6901098901098901,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.72,
+    0.6422222222222222,
+    0.6298412698412699,
+    0.4988888888888889,
+    0.5028070175438596,
+    0.4890146750524109,
+    0.5542995169082126,
+    0.4227956989247311,
+    0.651812865497076,
+    0.3614141414141413
+   ],
+   "cpu_s": 7.145328776000014
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.785,
+     "pbss_alone_acc": 0.785,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5042288557213931,
+      "7": 0.5080645161290323
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.785
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.785
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.785
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.785
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.785,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6333333333333333,
+    0.5833333333333331,
+    0.46666666666666673,
+    0.48333333333333334,
+    0.5042288557213931,
+    0.5333333333333332,
+    0.48333333333333334,
+    0.5080645161290323,
+    0.476984126984127,
+    0.27739273927392744
+   ],
+   "cpu_s": 12.262173658000009
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9938351719662557,
+     "pbss_alone_acc": 0.9722582738481506,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9722582738481506
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9938351719662557,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5926551724137932,
+    0.0848181818181818,
+    0.022047619047619066,
+    0.0918849104859335,
+    0.5067735849056604,
+    0.5696666666666668,
+    0.02748128342245991,
+    0.09699999999999999,
+    0.026411764705882357,
+    0.17572727272727273
+   ],
+   "cpu_s": 14.750704679999998
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 72,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5611285266457681,
+     "pbss_alone_acc": 0.554858934169279,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5923845193508115,
+      "7": 0.7525414660246121
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.554858934169279
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5611285266457681,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6326912787586944,
+    0.627196773264189,
+    0.451685393258427,
+    0.5315676832530765,
+    0.6292134831460674,
+    0.3667415730337079,
+    0.4447565543071161,
+    0.8052434456928839,
+    0.5814606741573034,
+    0.34503745318352064
+   ],
+   "cpu_s": 6.680635721000002
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6061381074168798,
+     "pbss_alone_acc": 0.6061381074168798,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.6918918918918918,
+      "7": 0.8179487179487178
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.6061381074168798
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6061381074168798,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.8538461538461537,
+    0.864102564102564,
+    0.7304029304029303,
+    0.7536526366715046,
+    0.6918918918918918,
+    0.617948717948718,
+    0.6490196078431372,
+    0.8179487179487178,
+    0.7205128205128205,
+    0.3812217194570136
+   ],
+   "cpu_s": 5.122902932999992
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.49857142857142855,
+     "pbss_alone_acc": 0.49857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.8,
+      "7": 0.9000000000000001
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.49857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.49857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.8,
+    0.6642857142857144,
+    0.7642857142857143,
+    0.76875,
+    0.8,
+    0.7696969696969698,
+    0.7787878787878788,
+    0.9000000000000001,
+    0.46363636363636357,
+    0.47419354838709676
+   ],
+   "cpu_s": 7.690849964999998
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6901098901098901,
+     "pbss_alone_acc": 0.6901098901098901,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.6488888888888888,
+      "7": 0.6380842911877393
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6901098901098901,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6866666666666665,
+    0.761072796934866,
+    0.8288888888888888,
+    0.6444444444444445,
+    0.7533333333333334,
+    0.7444444444444445,
+    0.7432974910394265,
+    0.6380842911877393,
+    0.8355555555555555,
+    0.3908371385083713
+   ],
+   "cpu_s": 7.307917332000017
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.785,
+     "pbss_alone_acc": 0.785,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.8333333333333331,
+      "7": 0.8012820512820511
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.785
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.785
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.785
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.785
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.785
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.785,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.7999999999999998,
+    0.7999999999999999,
+    0.7833333333333332,
+    0.7999999999999998,
+    0.8333333333333331,
+    0.6749999999999999,
+    0.7833333333333332,
+    0.8012820512820511,
+    0.7499999999999999,
+    0.4176616915422886
+   ],
+   "cpu_s": 12.513230027999981
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9938351719662557,
+     "pbss_alone_acc": 0.9644711226476315,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9644711226476315
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9938351719662557
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9938351719662557,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.09699999999999999,
+    0.09699999999999999,
+    0.903,
+    0.02454696132596687,
+    0.903,
+    0.903,
+    0.0660721649484536,
+    0.0781320754716981,
+    0.403,
+    0.03633333333333333
+   ],
+   "cpu_s": 15.191858832999998
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 72,
+   "dist": "severe",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5611285266457681,
+     "pbss_alone_acc": 0.5611285266457681,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.6978776529338327,
+      "7": 0.8014981273408239
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.5611285266457681
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5611285266457681,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.703831748775569,
+    0.8027465667915107,
+    0.7196519057061027,
+    0.5385116430548771,
+    0.6978776529338327,
+    0.8726591760299625,
+    0.7672795369424583,
+    0.8014981273408239,
+    0.6324480762683009,
+    0.4051553205551883
+   ],
+   "cpu_s": 6.692007289999992
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 0,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6035805626598465,
+     "pbss_alone_acc": 0.5805626598465473,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4282051282051281,
+      "7": 0.4988344988344988
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5805626598465473
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6035805626598465
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6035805626598465
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6035805626598465
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6035805626598465
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6035805626598465
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6035805626598465,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5743589743589743,
+    0.514102564102564,
+    0.5194570135746607,
+    0.5068376068376068,
+    0.4282051282051281,
+    0.44572649572649575,
+    0.3494172494172494,
+    0.5163170163170163,
+    0.4543589743589744,
+    0.22573778422835028
+   ],
+   "cpu_s": 5.226038536999994
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 9,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.4928571428571429,
+     "pbss_alone_acc": 0.4928571428571429,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.47435897435897434,
+      "7": 0.7090909090909091
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.4928571428571429,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6200000000000001,
+    0.6571428571428571,
+    0.46470588235294114,
+    0.4421052631578948,
+    0.47435897435897434,
+    0.6000000000000001,
+    0.46,
+    0.7090909090909091,
+    0.37777777777777777,
+    0.3659574468085106
+   ],
+   "cpu_s": 7.815612789999989
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 9,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.6901098901098901,
+     "pbss_alone_acc": 0.6879120879120879,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5504761904761906,
+      "7": 0.5233333333333334
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6879120879120879
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.6901098901098901
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.6901098901098901,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6422222222222222,
+    0.6349494949494949,
+    0.4568253968253968,
+    0.5707507507507507,
+    0.5504761904761906,
+    0.43454545454545457,
+    0.5466666666666666,
+    0.5122222222222221,
+    0.656111111111111,
+    0.3083588175331295
+   ],
+   "cpu_s": 7.1489249930000085
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 6,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.7866666666666666,
+     "pbss_alone_acc": 0.7866666666666666,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5499999999999999,
+      "7": 0.4777777777777777
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.7866666666666666
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.7866666666666666,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6166666666666667,
+    0.5333333333333333,
+    0.36194029850746273,
+    0.5833333333333333,
+    0.5499999999999999,
+    0.5333333333333333,
+    0.4236842105263159,
+    0.4777777777777777,
+    0.4117647058823529,
+    0.24374999999999997
+   ],
+   "cpu_s": 12.302145816999996
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 0,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9939974042829332,
+     "pbss_alone_acc": 0.9399740428293316,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9399740428293316
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9939974042829332
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9939974042829332
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9939974042829332
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9939974042829332
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9939974042829332
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9939974042829332,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.11352631578947368,
+    0.004851851851851864,
+    0.05878343949044586,
+    0.06966666666666665,
+    0.1172857142857143,
+    0.0751021897810219,
+    0.09699999999999999,
+    0.8363333333333334,
+    0.0324838709677419,
+    0.02557142857142858
+   ],
+   "cpu_s": 14.347619379000008
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 72,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 9,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5721003134796239,
+     "pbss_alone_acc": 0.5721003134796239,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5874799357945425,
+      "7": 0.4664623765747361
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.5721003134796239
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5721003134796239,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5117977528089888,
+    0.9325842696629214,
+    0.3397397989355411,
+    0.49812734082397003,
+    0.5874799357945425,
+    0.4154422356669548,
+    0.5967540574282147,
+    0.4664623765747361,
+    0.49531835205992514,
+    0.30313670411985016
+   ],
+   "cpu_s": 6.5572988559999885
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5728900255754475,
+     "pbss_alone_acc": 0.5473145780051151,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.10720720720720721,
+      "7": 0.09592760180995473
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5473145780051151
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5728900255754475,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.09067599067599066,
+    0.10015082956259427,
+    0.10608974358974359,
+    0.10064102564102563,
+    0.09438669438669438,
+    0.0923076923076923,
+    0.09592760180995473,
+    0.09592760180995473,
+    0.1126602564102564,
+    0.2641025641025641
+   ],
+   "cpu_s": 5.079436504
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.48857142857142855,
+     "pbss_alone_acc": 0.48857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.0,
+      "7": 0.0
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.48857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cpu_s": 7.943331501999978
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.676923076923077,
+     "pbss_alone_acc": 0.6725274725274726,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.17265700483091787,
+      "7": 0.3511111111111111
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6725274725274726
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.676923076923077,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.14920634920634923,
+    0.14872305140961858,
+    0.14451612903225805,
+    0.16163742690058477,
+    0.16840579710144926,
+    0.19159891598915993,
+    0.2797222222222222,
+    0.3511111111111111,
+    0.3866666666666667,
+    0.40666666666666673
+   ],
+   "cpu_s": 7.113514513999974
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.7783333333333333,
+     "pbss_alone_acc": 0.7783333333333333,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.0,
+      "7": 0.0
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.7783333333333333,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "cpu_s": 14.117707429000006
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9910772225827384,
+     "pbss_alone_acc": 0.9826411421155095,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9826411421155095
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9910772225827384,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.0020099009900990117,
+    0.0020099009900990117,
+    0.0020099009900990117,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0030000000000000027,
+    0.0060909090909090635,
+    0.0060909090909090635,
+    0.0060909090909090635
+   ],
+   "cpu_s": 14.419605381999986
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 73,
+   "dist": "iid",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5846394984326019,
+     "pbss_alone_acc": 0.5799373040752351,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.14968358517370528,
+      "7": 0.3007270323859881
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5799373040752351
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5846394984326019,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.13305736250739209,
+    0.13305736250739209,
+    0.13139825218476905,
+    0.12755484216158372,
+    0.14877954281286324,
+    0.1802434456928839,
+    0.2458801498127341,
+    0.3007270323859881,
+    0.355805243445693,
+    0.355805243445693
+   ],
+   "cpu_s": 6.851569325000014
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5728900255754475,
+     "pbss_alone_acc": 0.5473145780051151,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4407925407925408,
+      "7": 0.5451923076923076
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5473145780051151
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5728900255754475,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5955334987593052,
+    0.522367703218767,
+    0.560728744939271,
+    0.4775020678246485,
+    0.4361305361305362,
+    0.4401414677276746,
+    0.509090909090909,
+    0.5451923076923076,
+    0.6547785547785547,
+    0.21794871794871795
+   ],
+   "cpu_s": 5.004868415999965
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.48857142857142855,
+     "pbss_alone_acc": 0.48857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.38333333333333336,
+      "7": 0.7230769230769232
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.48857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6076923076923078,
+    0.562962962962963,
+    0.6375,
+    0.42857142857142855,
+    0.38333333333333336,
+    0.3363636363636363,
+    0.23103448275862065,
+    0.7230769230769232,
+    0.4666666666666667,
+    0.3575757575757576
+   ],
+   "cpu_s": 8.755457347000004
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.676923076923077,
+     "pbss_alone_acc": 0.6725274725274726,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.588673835125448,
+      "7": 0.37186440677966104
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.6725274725274726
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.676923076923077,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5688888888888889,
+    0.6298412698412698,
+    0.6187096774193548,
+    0.47916666666666663,
+    0.6098207885304658,
+    0.5349305555555555,
+    0.6373611111111112,
+    0.37186440677966104,
+    0.634920634920635,
+    0.3322705314009662
+   ],
+   "cpu_s": 8.139742774000013
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.7783333333333333,
+     "pbss_alone_acc": 0.7783333333333333,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.6166666666666666,
+      "7": 0.477860696517413
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.7783333333333333,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.48333333333333334,
+    0.5166666666666666,
+    0.46666666666666673,
+    0.46111111111111097,
+    0.6166666666666666,
+    0.5499999999999999,
+    0.5499999999999999,
+    0.477860696517413,
+    0.5999999999999999,
+    0.23636363636363641
+   ],
+   "cpu_s": 14.124101295999992
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9910772225827384,
+     "pbss_alone_acc": 0.9388384166125893,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9388384166125893
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9910772225827384,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.04188888888888888,
+    0.09699999999999999,
+    0.09699999999999999,
+    0.08883673469387754,
+    0.07800000000000003,
+    0.3367349397590361,
+    0.15300000000000002,
+    0.025774928774928742,
+    0.046999999999999965,
+    0.08112698412698409
+   ],
+   "cpu_s": 14.895932653999978
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 73,
+   "dist": "noniid",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5846394984326019,
+     "pbss_alone_acc": 0.5783699059561128,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4548481065334998,
+      "7": 0.6538885217008151
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5783699059561128
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5846394984326019,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5004681647940076,
+    0.5307116104868914,
+    0.4312177345885211,
+    0.6419475655430712,
+    0.4731585518102372,
+    0.35720973782771537,
+    0.6395131086142323,
+    0.6939854593522802,
+    0.5449438202247191,
+    0.19409561577439965
+   ],
+   "cpu_s": 6.816515159000005
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5728900255754475,
+     "pbss_alone_acc": 0.5728900255754475,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.7568376068376068,
+      "7": 0.755128205128205
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.5728900255754475
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5728900255754475,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.7999999999999999,
+    0.6999999999999998,
+    0.62924168030551,
+    0.8179487179487179,
+    0.7568376068376068,
+    0.6889798145117294,
+    0.7102564102564101,
+    0.755128205128205,
+    0.8487179487179487,
+    0.4102564102564102
+   ],
+   "cpu_s": 5.114137157000016
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.48857142857142855,
+     "pbss_alone_acc": 0.48857142857142855,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5888888888888889,
+      "7": 0.6947368421052632
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.48857142857142855
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.48857142857142855,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.8,
+    0.7090909090909091,
+    0.5419354838709678,
+    0.8333333333333335,
+    0.5888888888888889,
+    0.5260869565217392,
+    0.8062500000000001,
+    0.6947368421052632,
+    0.7,
+    0.593939393939394
+   ],
+   "cpu_s": 8.823559449000015
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.676923076923077,
+     "pbss_alone_acc": 0.676923076923077,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5460481099656358,
+      "7": 0.7305050505050507
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.676923076923077,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6688888888888889,
+    0.7866666666666666,
+    0.7545219638242895,
+    0.9022222222222223,
+    0.5460481099656358,
+    0.851111111111111,
+    0.7616993464052287,
+    0.7305050505050507,
+    0.8288888888888888,
+    0.39314553990610324
+   ],
+   "cpu_s": 7.776468861000012
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.7783333333333333,
+     "pbss_alone_acc": 0.7783333333333333,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.7833333333333332,
+      "7": 0.6861111111111109
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.7783333333333333,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.7999999999999999,
+    0.7384615384615383,
+    0.7166666666666666,
+    0.7833333333333333,
+    0.7833333333333332,
+    0.7071428571428571,
+    0.7666666666666664,
+    0.6861111111111109,
+    0.7333333333333333,
+    0.3702702702702704
+   ],
+   "cpu_s": 12.960903957000028
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9910772225827384,
+     "pbss_alone_acc": 0.9570084360804673,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9570084360804673
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9910772225827384
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9910772225827384,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.09699999999999999,
+    0.09699999999999999,
+    0.09699999999999999,
+    0.09699999999999999,
+    0.903,
+    0.0030000000000000027,
+    0.2832816901408451,
+    0.903,
+    0.903,
+    0.01366666666666664
+   ],
+   "cpu_s": 14.468437442000038
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 73,
+   "dist": "severe",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": -1,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5846394984326019,
+     "pbss_alone_acc": 0.5846394984326019,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.8014981273408239,
+      "7": 0.7790262172284645
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5846394984326019,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6142322097378278,
+    0.6928838951310861,
+    0.5955056179775282,
+    0.700374531835206,
+    0.8014981273408239,
+    0.7191011235955056,
+    0.6299462628236445,
+    0.7790262172284645,
+    0.7819966421283739,
+    0.4962945254601961
+   ],
+   "cpu_s": 7.246034874000031
+  },
+  {
+   "dataset": "Adiac",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 37,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 0,
+   "rare": 22,
+   "majority": 16,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.578005115089514,
+     "pbss_alone_acc": 0.5447570332480819,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4163170163170164,
+      "7": 0.5846153846153845
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5447570332480819
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.578005115089514
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.578005115089514
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.578005115089514
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.578005115089514
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.578005115089514
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.578005115089514,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.582051282051282,
+    0.5245421245421243,
+    0.4897435897435897,
+    0.388034188034188,
+    0.41923076923076924,
+    0.5932778932778934,
+    0.4589743589743589,
+    0.6102564102564102,
+    0.514235190097259,
+    0.22004662004662004
+   ],
+   "cpu_s": 5.038468041999977
+  },
+  {
+   "dataset": "AllGestureWiimoteX",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 10,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 2,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.4928571428571429,
+     "pbss_alone_acc": 0.4928571428571429,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5153846153846154,
+      "7": 0.48372093023255813
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.4928571428571429
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.4928571428571429,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6000000000000001,
+    0.42093023255813955,
+    0.3695652173913043,
+    0.42727272727272725,
+    0.5153846153846154,
+    0.38888888888888884,
+    0.34074074074074073,
+    0.48372093023255813,
+    0.5333333333333333,
+    0.4
+   ],
+   "cpu_s": 7.718014219999986
+  },
+  {
+   "dataset": "FiftyWords",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 50,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 9,
+   "rare": 14,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.676923076923077,
+     "pbss_alone_acc": 0.676923076923077,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.5653968253968255,
+      "7": 0.5621505376344086
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "ok",
+      "7": "ok"
+     },
+     "sac_acc": 0.676923076923077
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.676923076923077,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.5944061302681992,
+    0.6456209150326798,
+    0.5823529411764705,
+    0.45071895424836605,
+    0.5653968253968255,
+    0.5555555555555556,
+    0.49127371273712744,
+    0.5621505376344086,
+    0.4848648648648649,
+    0.3583574879227053
+   ],
+   "cpu_s": 7.590100433000032
+  },
+  {
+   "dataset": "ShapesAll",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 60,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 1,
+   "rare": 0,
+   "majority": 0,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.7783333333333333,
+     "pbss_alone_acc": 0.7783333333333333,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4105633802816901,
+      "7": 0.5666666666666665
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": false,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.7783333333333333
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.7783333333333333,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6166666666666665,
+    0.38934426229508207,
+    0.4833333333333334,
+    0.47634408602150535,
+    0.4105633802816901,
+    0.45,
+    0.5666666666666667,
+    0.5666666666666665,
+    0.5010416666666666,
+    0.24793814432989686
+   ],
+   "cpu_s": 15.109462520000022
+  },
+  {
+   "dataset": "Wafer",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 2,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 2,
+   "rare": 0,
+   "majority": 1,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.9920506164828033,
+     "pbss_alone_acc": 0.9333225178455549,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.09699999999999999,
+      "7": 0.09699999999999999
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.9333225178455549
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9920506164828033
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.9920506164828033
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.9920506164828033
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9920506164828033
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.9920506164828033
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.9920506164828033,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.06474193548387097,
+    0.09699999999999999,
+    0.3120909090909091,
+    0.05300000000000002,
+    0.052974842767295596,
+    0.253,
+    0.09699999999999999,
+    0.6126774193548388,
+    0.03449999999999999,
+    0.04436842105263154
+   ],
+   "cpu_s": 14.360758288
+  },
+  {
+   "dataset": "WordSynonyms",
+   "seed": 73,
+   "dist": "shifted",
+   "attempted": true,
+   "C": 25,
+   "mal": [
+    4,
+    7
+   ],
+   "shifted": 6,
+   "rare": 8,
+   "majority": 11,
+   "attacks": {
+    "a_label_flip_forge": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "source_sig_invalid",
+      "7": "source_sig_invalid"
+     },
+     "sac_acc": 0.5862068965517241,
+     "pbss_alone_acc": 0.5846394984326019,
+     "pbss_alone_accept": {
+      "4": true,
+      "7": true
+     },
+     "screen_tv_poison": {
+      "4": 0.4985434873075322,
+      "7": 0.40823970037453183
+     }
+    },
+    "e_compromised_source": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": true,
+      "7": true
+     },
+     "sac_acc": 0.5846394984326019
+    },
+    "b_record_substitute_forge": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5862068965517241
+    },
+    "c1_replay_other_client": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "binding_mismatch:client_id",
+      "7": "binding_mismatch:client_id"
+     },
+     "sac_acc": 0.5862068965517241
+    },
+    "c2_replay_other_dataset": {
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "cert_not_pinned",
+      "7": "cert_not_pinned"
+     },
+     "sac_acc": 0.5862068965517241
+    },
+    "d_count_inflate_mix": {
+     "material": {
+      "4": true,
+      "7": true
+     },
+     "sac_accept": {
+      "4": false,
+      "7": false
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "count_mismatch"
+     },
+     "sac_acc": 0.5862068965517241
+    },
+    "f_omission_subset": {
+     "material": {
+      "4": true,
+      "7": false
+     },
+     "sac_accept": {
+      "4": false,
+      "7": true
+     },
+     "sac_reasons": {
+      "4": "count_mismatch",
+      "7": "ok"
+     },
+     "sac_acc": 0.5862068965517241
+    },
+    "g_duplicate_resubmit": {
+     "per_client": {
+      "4": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      },
+      "7": {
+       "first_accept": true,
+       "second_accept": false,
+       "second_reason": "replay_seen"
+      }
+     }
+    }
+   },
+   "honest": {
+    "acc": 0.5862068965517241,
+    "weights": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "reasons": [
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok",
+     "ok"
+    ]
+   },
+   "screen_tv_honest": [
+    0.6790262172284645,
+    0.4157303370786517,
+    0.42461209202782235,
+    0.41888428937512323,
+    0.5168539325842696,
+    0.38849165815457953,
+    0.622792937399679,
+    0.40823970037453183,
+    0.4624027657735523,
+    0.22045118021078303
+   ],
+   "cpu_s": 7.32524392900001
+  }
+ ],
+ "prereg_sha256": "3bbbc8ead7673999496a2516a455a419f3db77b35cf43f99408cd85b11fc4c7b"
+}
