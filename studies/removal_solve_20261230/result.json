@@ -1,0 +1,5570 @@
+{
+ "rows": [
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8851425438596492
+    },
+    "hard_removal": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "downweight_floor": {
+     "overall": 0.86,
+     "removed": 0.8695175438596491
+    },
+    "class_reweight": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "verified": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "combined": {
+     "overall": 0.86,
+     "removed": 0.8695175438596491
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3157894736842105,
+    0.6842105263157895
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8851425438596492
+    },
+    "hard_removal": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "downweight_floor": {
+     "overall": 0.86,
+     "removed": 0.8675986842105263
+    },
+    "class_reweight": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "verified": {
+     "overall": 0.87,
+     "removed": 0.8763706140350878
+    },
+    "combined": {
+     "overall": 0.86,
+     "removed": 0.8675986842105263
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3157894736842105,
+    0.6842105263157895
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.87,
+     "removed": 0.8578317901234568
+    },
+    "hard_removal": {
+     "overall": 0.89,
+     "removed": 0.8751929012345679
+    },
+    "downweight_floor": {
+     "overall": 0.88,
+     "removed": 0.8628472222222222
+    },
+    "class_reweight": {
+     "overall": 0.89,
+     "removed": 0.8825231481481481
+    },
+    "verified": {
+     "overall": 0.89,
+     "removed": 0.8751929012345679
+    },
+    "combined": {
+     "overall": 0.89,
+     "removed": 0.8825231481481481
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4444444444444444,
+    0.5555555555555556
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.87,
+     "removed": 0.8578317901234568
+    },
+    "hard_removal": {
+     "overall": 0.89,
+     "removed": 0.8751929012345679
+    },
+    "downweight_floor": {
+     "overall": 0.87,
+     "removed": 0.8578317901234568
+    },
+    "class_reweight": {
+     "overall": 0.89,
+     "removed": 0.8825231481481481
+    },
+    "verified": {
+     "overall": 0.89,
+     "removed": 0.8751929012345679
+    },
+    "combined": {
+     "overall": 0.87,
+     "removed": 0.8578317901234568
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4444444444444444,
+    0.5555555555555556
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    },
+    "hard_removal": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "downweight_floor": {
+     "overall": 0.88,
+     "removed": 0.8947916666666667
+    },
+    "class_reweight": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "verified": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "combined": {
+     "overall": 0.88,
+     "removed": 0.8947916666666667
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    },
+    "hard_removal": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "downweight_floor": {
+     "overall": 0.89,
+     "removed": 0.8979166666666666
+    },
+    "class_reweight": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "verified": {
+     "overall": 0.9,
+     "removed": 0.90625
+    },
+    "combined": {
+     "overall": 0.89,
+     "removed": 0.8979166666666666
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.87,
+     "removed": 0.8629261363636365
+    },
+    "hard_removal": {
+     "overall": 0.89,
+     "removed": 0.8835227272727273
+    },
+    "downweight_floor": {
+     "overall": 0.87,
+     "removed": 0.8607954545454546
+    },
+    "class_reweight": {
+     "overall": 0.9,
+     "removed": 0.8970170454545455
+    },
+    "verified": {
+     "overall": 0.89,
+     "removed": 0.8835227272727273
+    },
+    "combined": {
+     "overall": 0.86,
+     "removed": 0.8536931818181819
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4090909090909091,
+    0.5909090909090909
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.87,
+     "removed": 0.8629261363636365
+    },
+    "hard_removal": {
+     "overall": 0.89,
+     "removed": 0.8835227272727273
+    },
+    "downweight_floor": {
+     "overall": 0.88,
+     "removed": 0.8721590909090909
+    },
+    "class_reweight": {
+     "overall": 0.9,
+     "removed": 0.8970170454545455
+    },
+    "verified": {
+     "overall": 0.89,
+     "removed": 0.8835227272727273
+    },
+    "combined": {
+     "overall": 0.9,
+     "removed": 0.8970170454545455
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4090909090909091,
+    0.5909090909090909
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    },
+    "hard_removal": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    },
+    "downweight_floor": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    },
+    "class_reweight": {
+     "overall": 0.85,
+     "removed": 0.8619791666666666
+    },
+    "verified": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    },
+    "combined": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    },
+    "hard_removal": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    },
+    "downweight_floor": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    },
+    "class_reweight": {
+     "overall": 0.85,
+     "removed": 0.8619791666666666
+    },
+    "verified": {
+     "overall": 0.86,
+     "removed": 0.8703124999999999
+    },
+    "combined": {
+     "overall": 0.88,
+     "removed": 0.8869791666666667
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3,
+    0.7
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.9106182795698925
+    },
+    "hard_removal": {
+     "overall": 0.9,
+     "removed": 0.9045698924731183
+    },
+    "downweight_floor": {
+     "overall": 0.83,
+     "removed": 0.8057795698924731
+    },
+    "class_reweight": {
+     "overall": 0.83,
+     "removed": 0.9314516129032258
+    },
+    "verified": {
+     "overall": 0.9,
+     "removed": 0.9045698924731183
+    },
+    "combined": {
+     "overall": 0.85,
+     "removed": 0.9368279569892473
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.0967741935483871,
+    0.9032258064516129
+   ]
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.88,
+     "removed": 0.9106182795698925
+    },
+    "hard_removal": {
+     "overall": 0.9,
+     "removed": 0.9045698924731183
+    },
+    "downweight_floor": {
+     "overall": 0.88,
+     "removed": 0.9106182795698925
+    },
+    "class_reweight": {
+     "overall": 0.83,
+     "removed": 0.9314516129032258
+    },
+    "verified": {
+     "overall": 0.9,
+     "removed": 0.9045698924731183
+    },
+    "combined": {
+     "overall": 0.83,
+     "removed": 0.9200268817204301
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.0967741935483871,
+    0.9032258064516129
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4838709677419355,
+    0.5161290322580645
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4838709677419355,
+    0.5161290322580645
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 0.9587301587301588,
+     "removed": 0.9567613636363635
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 0.9587301587301588,
+     "removed": 0.9574621212121213
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.53125,
+    0.46875
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.53125,
+    0.46875
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.48148148148148145,
+    0.5185185185185185
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5172413793103449,
+    0.4827586206896552
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5172413793103449,
+    0.4827586206896552
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.56,
+    0.44
+   ]
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.56,
+    0.44
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "hard_removal": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "downweight_floor": {
+     "overall": 0.996140350877193,
+     "removed": 0.996140350877193
+    },
+    "class_reweight": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "verified": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "combined": {
+     "overall": 0.996140350877193,
+     "removed": 0.996140350877193
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "hard_removal": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "downweight_floor": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "class_reweight": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "verified": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "combined": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982819116757411
+    },
+    "hard_removal": {
+     "overall": 0.9898245614035087,
+     "removed": 0.9901270417422867
+    },
+    "downweight_floor": {
+     "overall": 0.9743859649122807,
+     "removed": 0.9751966122202057
+    },
+    "class_reweight": {
+     "overall": 0.9894736842105263,
+     "removed": 0.9898124621899577
+    },
+    "verified": {
+     "overall": 0.9898245614035087,
+     "removed": 0.9901270417422867
+    },
+    "combined": {
+     "overall": 0.9740350877192983,
+     "removed": 0.9748820326678767
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5172413793103449,
+    0.4827586206896552
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982819116757411
+    },
+    "hard_removal": {
+     "overall": 0.9898245614035087,
+     "removed": 0.9901270417422867
+    },
+    "downweight_floor": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9976043557168784
+    },
+    "class_reweight": {
+     "overall": 0.9894736842105263,
+     "removed": 0.9898124621899577
+    },
+    "verified": {
+     "overall": 0.9898245614035087,
+     "removed": 0.9901270417422867
+    },
+    "combined": {
+     "overall": 0.9964912280701754,
+     "removed": 0.9965880217785844
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5172413793103449,
+    0.4827586206896552
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "hard_removal": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "downweight_floor": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9971929824561403
+    },
+    "class_reweight": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "verified": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "combined": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9971929824561403
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "hard_removal": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "downweight_floor": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    },
+    "class_reweight": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "verified": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9975438596491228
+    },
+    "combined": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9982456140350877
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9983075335397317
+    },
+    "hard_removal": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9972755417956656
+    },
+    "downweight_floor": {
+     "overall": 0.9792982456140351,
+     "removed": 0.9803508771929824
+    },
+    "class_reweight": {
+     "overall": 0.9950877192982456,
+     "removed": 0.9953353973168215
+    },
+    "verified": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9972755417956656
+    },
+    "combined": {
+     "overall": 0.9733333333333334,
+     "removed": 0.9747781217750258
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5294117647058824,
+    0.47058823529411764
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9983075335397317
+    },
+    "hard_removal": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9972755417956656
+    },
+    "downweight_floor": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9979772961816306
+    },
+    "class_reweight": {
+     "overall": 0.9950877192982456,
+     "removed": 0.9953353973168215
+    },
+    "verified": {
+     "overall": 0.9971929824561403,
+     "removed": 0.9972755417956656
+    },
+    "combined": {
+     "overall": 0.9975438596491228,
+     "removed": 0.9976470588235294
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5294117647058824,
+    0.47058823529411764
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9990694126620899
+    },
+    "hard_removal": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9984439359267734
+    },
+    "downweight_floor": {
+     "overall": 0.9936842105263158,
+     "removed": 0.9892906178489702
+    },
+    "class_reweight": {
+     "overall": 0.9094736842105263,
+     "removed": 0.9803203661327231
+    },
+    "verified": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9984439359267734
+    },
+    "combined": {
+     "overall": 0.9656140350877193,
+     "removed": 0.9919755911517925
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.8913043478260869,
+    0.10869565217391304
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9990694126620899
+    },
+    "hard_removal": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9984439359267734
+    },
+    "downweight_floor": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9984439359267734
+    },
+    "class_reweight": {
+     "overall": 0.9094736842105263,
+     "removed": 0.9803203661327231
+    },
+    "verified": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9984439359267734
+    },
+    "combined": {
+     "overall": 0.9747368421052631,
+     "removed": 0.9939588100686498
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.8913043478260869,
+    0.10869565217391304
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "hard_removal": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "downweight_floor": {
+     "overall": 0.9936842105263158,
+     "removed": 0.9936842105263157
+    },
+    "class_reweight": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "verified": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "combined": {
+     "overall": 0.9936842105263158,
+     "removed": 0.9936842105263157
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "hard_removal": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "downweight_floor": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "class_reweight": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "verified": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    },
+    "combined": {
+     "overall": 0.9978947368421053,
+     "removed": 0.9978947368421052
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "hard_removal": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "downweight_floor": {
+     "overall": 0.9978947368421053,
+     "removed": 0.998047292143402
+    },
+    "class_reweight": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "verified": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "combined": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6086956521739131,
+    0.391304347826087
+   ]
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "hard_removal": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "downweight_floor": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "class_reweight": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "verified": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    },
+    "combined": {
+     "overall": 0.9982456140350877,
+     "removed": 0.9984744469870329
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6086956521739131,
+    0.391304347826087
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7543313621744995
+    },
+    "hard_removal": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7259570494864612
+    },
+    "downweight_floor": {
+     "overall": 0.6857142857142857,
+     "removed": 0.688608776844071
+    },
+    "class_reweight": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7166199813258637
+    },
+    "verified": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7259570494864612
+    },
+    "combined": {
+     "overall": 0.6857142857142857,
+     "removed": 0.688608776844071
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.47619047619047616,
+    0.5238095238095238
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7543313621744995
+    },
+    "hard_removal": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7259570494864612
+    },
+    "downweight_floor": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7446311858076564
+    },
+    "class_reweight": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7166199813258637
+    },
+    "verified": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7259570494864612
+    },
+    "combined": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7446311858076564
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.47619047619047616,
+    0.5238095238095238
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7407407407407407
+    },
+    "hard_removal": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7518760590656015
+    },
+    "downweight_floor": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7300895666908739
+    },
+    "class_reweight": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7187121762285161
+    },
+    "verified": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7518760590656015
+    },
+    "combined": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7460663277656742
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5555555555555556,
+    0.4444444444444444
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7407407407407407
+    },
+    "hard_removal": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7518760590656015
+    },
+    "downweight_floor": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7545388525780683
+    },
+    "class_reweight": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7187121762285161
+    },
+    "verified": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7518760590656015
+    },
+    "combined": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7542967804405712
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5555555555555556,
+    0.4444444444444444
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7541915316851379
+    },
+    "hard_removal": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7269110542767832
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7166808752486502
+    },
+    "class_reweight": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7362887183859051
+    },
+    "verified": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7269110542767832
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7166808752486502
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4782608695652174,
+    0.5217391304347826
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7541915316851379
+    },
+    "hard_removal": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7269110542767832
+    },
+    "downweight_floor": {
+     "overall": 0.7904761904761904,
+     "removed": 0.7925547030406366
+    },
+    "class_reweight": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7362887183859051
+    },
+    "verified": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7269110542767832
+    },
+    "combined": {
+     "overall": 0.7904761904761904,
+     "removed": 0.7925547030406366
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4782608695652174,
+    0.5217391304347826
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7428571428571429,
+     "removed": 0.731729055258467
+    },
+    "hard_removal": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7485640720934839
+    },
+    "downweight_floor": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7187561893444245
+    },
+    "class_reweight": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7278669043374926
+    },
+    "verified": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7485640720934839
+    },
+    "combined": {
+     "overall": 0.7428571428571429,
+     "removed": 0.731729055258467
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5454545454545454,
+    0.45454545454545453
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7428571428571429,
+     "removed": 0.731729055258467
+    },
+    "hard_removal": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7485640720934839
+    },
+    "downweight_floor": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7485640720934839
+    },
+    "class_reweight": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7278669043374926
+    },
+    "verified": {
+     "overall": 0.7619047619047619,
+     "removed": 0.7485640720934839
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7087542087542087
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5454545454545454,
+    0.45454545454545453
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7730054984956946
+    },
+    "hard_removal": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "downweight_floor": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7255939412802158
+    },
+    "class_reweight": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "verified": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "combined": {
+     "overall": 0.7238095238095238,
+     "removed": 0.7255939412802158
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.47619047619047616,
+    0.5238095238095238
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7714285714285715,
+     "removed": 0.7730054984956946
+    },
+    "hard_removal": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "downweight_floor": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7543313621744995
+    },
+    "class_reweight": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "verified": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7449942940139018
+    },
+    "combined": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7543313621744995
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.47619047619047616,
+    0.5238095238095238
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7681372549019608
+    },
+    "hard_removal": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7801742919389979
+    },
+    "downweight_floor": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7405773420479304
+    },
+    "class_reweight": {
+     "overall": 0.7428571428571429,
+     "removed": 0.8043572984749455
+    },
+    "verified": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7801742919389979
+    },
+    "combined": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7940087145969499
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7428571428571429,
+     "removed": 0.7681372549019608
+    },
+    "hard_removal": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7801742919389979
+    },
+    "downweight_floor": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7801742919389979
+    },
+    "class_reweight": {
+     "overall": 0.7428571428571429,
+     "removed": 0.8043572984749455
+    },
+    "verified": {
+     "overall": 0.7523809523809524,
+     "removed": 0.7801742919389979
+    },
+    "combined": {
+     "overall": 0.7333333333333333,
+     "removed": 0.7871459694989107
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "downweight_floor": {
+     "overall": 0.9620253164556962,
+     "removed": 0.961698717948718
+    },
+    "class_reweight": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "verified": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "combined": {
+     "overall": 0.9651898734177216,
+     "removed": 0.9649038461538462
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "downweight_floor": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "class_reweight": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "verified": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "combined": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9732905982905983
+    },
+    "hard_removal": {
+     "overall": 0.9810126582278481,
+     "removed": 0.967948717948718
+    },
+    "downweight_floor": {
+     "overall": 0.9430379746835443,
+     "removed": 0.9081463675213676
+    },
+    "class_reweight": {
+     "overall": 0.9525316455696202,
+     "removed": 0.984375
+    },
+    "verified": {
+     "overall": 0.9810126582278481,
+     "removed": 0.967948717948718
+    },
+    "combined": {
+     "overall": 0.9430379746835443,
+     "removed": 0.9683493589743589
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.16666666666666666,
+    0.8333333333333334
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9732905982905983
+    },
+    "hard_removal": {
+     "overall": 0.9810126582278481,
+     "removed": 0.967948717948718
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.967948717948718
+    },
+    "class_reweight": {
+     "overall": 0.9525316455696202,
+     "removed": 0.984375
+    },
+    "verified": {
+     "overall": 0.9810126582278481,
+     "removed": 0.967948717948718
+    },
+    "combined": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9916666666666667
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.16666666666666666,
+    0.8333333333333334
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9814439946018894
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9798920377867747
+    },
+    "class_reweight": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "combined": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9772604588394062
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.42105263157894735,
+    0.5789473684210527
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 190,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9814439946018894
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9788124156545209
+    },
+    "class_reweight": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9761808367071525
+    },
+    "combined": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9788124156545209
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.42105263157894735,
+    0.5789473684210527
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "downweight_floor": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9745192307692307
+    },
+    "class_reweight": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "verified": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "combined": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9745192307692307
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "downweight_floor": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9776442307692308
+    },
+    "class_reweight": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "verified": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9744391025641026
+    },
+    "combined": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9776442307692308
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9797570850202428
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.97165991902834
+    },
+    "downweight_floor": {
+     "overall": 0.9588607594936709,
+     "removed": 0.9491143724696356
+    },
+    "class_reweight": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9838056680161943
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.97165991902834
+    },
+    "combined": {
+     "overall": 0.9683544303797469,
+     "removed": 0.9630060728744939
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3684210526315789,
+    0.631578947368421
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.9797570850202428
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.97165991902834
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9757085020242915
+    },
+    "class_reweight": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9838056680161943
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.97165991902834
+    },
+    "combined": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9838056680161943
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.3684210526315789,
+    0.631578947368421
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.980849358974359
+    },
+    "class_reweight": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "verified": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "combined": {
+     "overall": 0.9810126582278481,
+     "removed": 0.980849358974359
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9841772151898734,
+     "removed": 0.983974358974359
+    },
+    "hard_removal": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "downweight_floor": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "class_reweight": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "verified": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    },
+    "combined": {
+     "overall": 0.9873417721518988,
+     "removed": 0.9871794871794872
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9920299145299145
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9861965811965813
+    },
+    "downweight_floor": {
+     "overall": 0.9746835443037974,
+     "removed": 0.974957264957265
+    },
+    "class_reweight": {
+     "overall": 0.9715189873417721,
+     "removed": 0.9907478632478632
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9861965811965813
+    },
+    "combined": {
+     "overall": 0.9746835443037974,
+     "removed": 0.9857692307692308
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.9333333333333333,
+    0.06666666666666667
+   ]
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9920299145299145
+    },
+    "hard_removal": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9861965811965813
+    },
+    "downweight_floor": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9861965811965813
+    },
+    "class_reweight": {
+     "overall": 0.9715189873417721,
+     "removed": 0.9907478632478632
+    },
+    "verified": {
+     "overall": 0.9778481012658228,
+     "removed": 0.9861965811965813
+    },
+    "combined": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9920299145299145
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.9333333333333333,
+    0.06666666666666667
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "downweight_floor": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9611111111111111
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "combined": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9611111111111111
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "downweight_floor": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9833333333333334
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "combined": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9833333333333334
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777776
+    },
+    "downweight_floor": {
+     "overall": 0.8611111111111112,
+     "removed": 0.8606209150326797
+    },
+    "class_reweight": {
+     "overall": 0.9555555555555556,
+     "removed": 0.957516339869281
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777776
+    },
+    "combined": {
+     "overall": 0.8777777777777778,
+     "removed": 0.884640522875817
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5441176470588235,
+    0.45588235294117646
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777776
+    },
+    "downweight_floor": {
+     "overall": 0.9888888888888889,
+     "removed": 0.987908496732026
+    },
+    "class_reweight": {
+     "overall": 0.9555555555555556,
+     "removed": 0.957516339869281
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777776
+    },
+    "combined": {
+     "overall": 0.9722222222222222,
+     "removed": 0.9727124183006535
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5441176470588235,
+    0.45588235294117646
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "downweight_floor": {
+     "overall": 0.9666666666666667,
+     "removed": 0.9666666666666667
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "combined": {
+     "overall": 0.9666666666666667,
+     "removed": 0.9666666666666667
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "downweight_floor": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777779
+    },
+    "combined": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9935897435897436
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.8444444444444444,
+     "removed": 0.8410256410256409
+    },
+    "class_reweight": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9670940170940171
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.8055555555555556,
+     "removed": 0.8217948717948717
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5769230769230769,
+    0.4230769230769231
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9935897435897436
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9935897435897436
+    },
+    "class_reweight": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9670940170940171
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9841880341880341
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5769230769230769,
+    0.4230769230769231
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "downweight_floor": {
+     "overall": 0.9722222222222222,
+     "removed": 0.9730994152046784
+    },
+    "class_reweight": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "verified": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "combined": {
+     "overall": 0.9666666666666667,
+     "removed": 0.9678362573099415
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5263157894736842,
+    0.47368421052631576
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "downweight_floor": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "class_reweight": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "verified": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9836257309941521
+    },
+    "combined": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5263157894736842,
+    0.47368421052631576
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "downweight_floor": {
+     "overall": 0.9333333333333333,
+     "removed": 0.9333333333333333
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "combined": {
+     "overall": 0.9333333333333333,
+     "removed": 0.9333333333333333
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "downweight_floor": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "verified": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    },
+    "combined": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9777777777777777
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9488888888888889
+    },
+    "class_reweight": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9968888888888889
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9808888888888888
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.28,
+    0.72
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "class_reweight": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9968888888888889
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.9944444444444445,
+     "removed": 0.9968888888888889
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.28,
+    0.72
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.9833333333333333,
+     "removed": 0.9811728395061727
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9864197530864197
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.9611111111111111,
+     "removed": 0.9719135802469137
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6944444444444444,
+    0.3055555555555556
+   ]
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "hard_removal": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "downweight_floor": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "class_reweight": {
+     "overall": 0.9777777777777777,
+     "removed": 0.9864197530864197
+    },
+    "verified": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9888888888888889
+    },
+    "combined": {
+     "overall": 0.9888888888888889,
+     "removed": 0.9932098765432099
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6944444444444444,
+    0.3055555555555556
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "downweight_floor": {
+     "overall": 0.9936708860759493,
+     "removed": 0.993666517923546
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "combined": {
+     "overall": 0.9936708860759493,
+     "removed": 0.993666517923546
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "downweight_floor": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "combined": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9952936746987953
+    },
+    "downweight_floor": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9905873493975903
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9952936746987953
+    },
+    "combined": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9952936746987953
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.78125,
+    0.21875
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9952936746987953
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9952936746987953
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.78125,
+    0.21875
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "downweight_floor": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "verified": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "combined": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 0.9683544303797469,
+     "removed": 0.9789156626506024
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9978915662650603
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 0.9683544303797469,
+     "removed": 0.9789156626506024
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9978915662650603
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.35,
+    0.65
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9958165997322624
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6944444444444444,
+    0.3055555555555556
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.6944444444444444,
+    0.3055555555555556
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "downweight_floor": {
+     "overall": 0.990506329113924,
+     "removed": 0.9906291834002676
+    },
+    "class_reweight": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "verified": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "combined": {
+     "overall": 0.990506329113924,
+     "removed": 0.9906291834002676
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "hard_removal": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "downweight_floor": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    },
+    "class_reweight": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "verified": {
+     "overall": 0.9936708860759493,
+     "removed": 0.9937527889335118
+    },
+    "combined": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9968763944667558
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.5185185185185185,
+    0.48148148148148145
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9706666666666666
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9983935742971888
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 0.9810126582278481,
+     "removed": 0.9837965194109772
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.26666666666666666,
+    0.7333333333333333
+   ]
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "hard_removal": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "downweight_floor": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "class_reweight": {
+     "overall": 0.9968354430379747,
+     "removed": 0.9983935742971888
+    },
+    "verified": {
+     "overall": 1.0,
+     "removed": 1.0
+    },
+    "combined": {
+     "overall": 1.0,
+     "removed": 1.0
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.26666666666666666,
+    0.7333333333333333
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7140151515151516
+    },
+    "hard_removal": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "downweight_floor": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6622474747474748
+    },
+    "class_reweight": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "verified": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "combined": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6622474747474748
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4166666666666667,
+    0.5833333333333334
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7140151515151516
+    },
+    "hard_removal": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7140151515151516
+    },
+    "class_reweight": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "verified": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6755050505050505
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7140151515151516
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4166666666666667,
+    0.5833333333333334
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.708845208845209
+    },
+    "hard_removal": {
+     "overall": 0.6753246753246753,
+     "removed": 0.606879606879607
+    },
+    "downweight_floor": {
+     "overall": 0.6753246753246753,
+     "removed": 0.57002457002457
+    },
+    "class_reweight": {
+     "overall": 0.6363636363636364,
+     "removed": 0.7653562653562653
+    },
+    "verified": {
+     "overall": 0.6753246753246753,
+     "removed": 0.606879606879607
+    },
+    "combined": {
+     "overall": 0.6363636363636364,
+     "removed": 0.7100737100737101
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.08108108108108109,
+    0.918918918918919
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.708845208845209
+    },
+    "hard_removal": {
+     "overall": 0.6753246753246753,
+     "removed": 0.606879606879607
+    },
+    "downweight_floor": {
+     "overall": 0.7012987012987013,
+     "removed": 0.6670761670761671
+    },
+    "class_reweight": {
+     "overall": 0.6363636363636364,
+     "removed": 0.7653562653562653
+    },
+    "verified": {
+     "overall": 0.6753246753246753,
+     "removed": 0.606879606879607
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7985257985257986
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.08108108108108109,
+    0.918918918918919
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7532467532467533,
+     "removed": 0.798513986013986
+    },
+    "hard_removal": {
+     "overall": 0.7402597402597403,
+     "removed": 0.6889568764568764
+    },
+    "downweight_floor": {
+     "overall": 0.6623376623376623,
+     "removed": 0.49635780885780884
+    },
+    "class_reweight": {
+     "overall": 0.4675324675324675,
+     "removed": 0.8175990675990675
+    },
+    "verified": {
+     "overall": 0.7402597402597403,
+     "removed": 0.6889568764568764
+    },
+    "combined": {
+     "overall": 0.5324675324675324,
+     "removed": 0.7738927738927738
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.8269230769230769,
+    0.17307692307692307
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 190,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    3,
+    9
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7532467532467533,
+     "removed": 0.798513986013986
+    },
+    "hard_removal": {
+     "overall": 0.7402597402597403,
+     "removed": 0.6889568764568764
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7022144522144522
+    },
+    "class_reweight": {
+     "overall": 0.4675324675324675,
+     "removed": 0.8175990675990675
+    },
+    "verified": {
+     "overall": 0.7402597402597403,
+     "removed": 0.6889568764568764
+    },
+    "combined": {
+     "overall": 0.5064935064935064,
+     "removed": 0.8293997668997668
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.8269230769230769,
+    0.17307692307692307
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7008599508599509
+    },
+    "hard_removal": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7145782145782146
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "verified": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7145782145782146
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.43243243243243246,
+    0.5675675675675675
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7008599508599509
+    },
+    "hard_removal": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    },
+    "downweight_floor": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "verified": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    },
+    "combined": {
+     "overall": 0.7402597402597403,
+     "removed": 0.73996723996724
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.43243243243243246,
+    0.5675675675675675
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7192331478045765
+    },
+    "hard_removal": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6351267779839209
+    },
+    "downweight_floor": {
+     "overall": 0.6493506493506493,
+     "removed": 0.5924551638837353
+    },
+    "class_reweight": {
+     "overall": 0.6883116883116883,
+     "removed": 0.7291280148423006
+    },
+    "verified": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6351267779839209
+    },
+    "combined": {
+     "overall": 0.6493506493506493,
+     "removed": 0.653061224489796
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.2653061224489796,
+    0.7346938775510204
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7192331478045765
+    },
+    "hard_removal": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6351267779839209
+    },
+    "downweight_floor": {
+     "overall": 0.6883116883116883,
+     "removed": 0.6858379715522573
+    },
+    "class_reweight": {
+     "overall": 0.6883116883116883,
+     "removed": 0.7291280148423006
+    },
+    "verified": {
+     "overall": 0.6623376623376623,
+     "removed": 0.6351267779839209
+    },
+    "combined": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7371675943104515
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.2653061224489796,
+    0.7346938775510204
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7163495419309373
+    },
+    "hard_removal": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7415433403805497
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.6955602536997886
+    },
+    "class_reweight": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7130021141649049
+    },
+    "verified": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7415433403805497
+    },
+    "combined": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7327343199436223
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.32558139534883723,
+    0.6744186046511628
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 191,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    1,
+    5
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7163495419309373
+    },
+    "hard_removal": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7415433403805497
+    },
+    "downweight_floor": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7415433403805497
+    },
+    "class_reweight": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7130021141649049
+    },
+    "verified": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7415433403805497
+    },
+    "combined": {
+     "overall": 0.6753246753246753,
+     "removed": 0.6878083157152924
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.32558139534883723,
+    0.6744186046511628
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7133838383838385
+    },
+    "hard_removal": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "downweight_floor": {
+     "overall": 0.6883116883116883,
+     "removed": 0.6887626262626263
+    },
+    "class_reweight": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "verified": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "combined": {
+     "overall": 0.6883116883116883,
+     "removed": 0.6887626262626263
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4166666666666667,
+    0.5833333333333334
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "iid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7133838383838385
+    },
+    "hard_removal": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "downweight_floor": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7146464646464648
+    },
+    "class_reweight": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "verified": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7537878787878788
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7146464646464648
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.4166666666666667,
+    0.5833333333333334
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7327343199436223
+    },
+    "hard_removal": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "downweight_floor": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7163495419309373
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7327343199436223
+    },
+    "verified": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "combined": {
+     "overall": 0.6883116883116883,
+     "removed": 0.6922128259337562
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.32558139534883723,
+    0.6744186046511628
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "noniid",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7327343199436223
+    },
+    "hard_removal": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "downweight_floor": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7327343199436223
+    },
+    "verified": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7272727272727273
+    },
+    "combined": {
+     "overall": 0.7142857142857143,
+     "removed": 0.7174066243833686
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.32558139534883723,
+    0.6744186046511628
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "attack",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7736185383244206
+    },
+    "hard_removal": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7094474153297683
+    },
+    "downweight_floor": {
+     "overall": 0.7272727272727273,
+     "removed": 0.6737967914438502
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7807486631016042
+    },
+    "verified": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7094474153297683
+    },
+    "combined": {
+     "overall": 0.7012987012987013,
+     "removed": 0.7344028520499107
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.7647058823529411,
+    0.23529411764705882
+   ]
+  },
+  {
+   "ds": "WormsTwoClass",
+   "seed": 192,
+   "regime": "severe",
+   "cond": "honest",
+   "C": 2,
+   "mal": [
+    2,
+    8
+   ],
+   "acc": {
+    "clean": {
+     "overall": 0.7532467532467533,
+     "removed": 0.7736185383244206
+    },
+    "hard_removal": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7094474153297683
+    },
+    "downweight_floor": {
+     "overall": 0.7402597402597403,
+     "removed": 0.7504456327985739
+    },
+    "class_reweight": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7807486631016042
+    },
+    "verified": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7094474153297683
+    },
+    "combined": {
+     "overall": 0.7272727272727273,
+     "removed": 0.7807486631016042
+    }
+   },
+   "arm_failures": {},
+   "bias_capped": {
+    "hard": false,
+    "floor": false
+   },
+   "class_w": [
+    0.7647058823529411,
+    0.23529411764705882
+   ]
+  }
+ ],
+ "failures": [
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  }
+ ],
+ "cpu_s": 93.33162208800002,
+ "summary": {
+  "iid_attack": {
+   "clean": {
+    "overall": 91.45896338467958,
+    "removed": 91.55205459253978,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 89.74488324121901,
+    "removed": 89.9191053478102,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.94241849829791,
+    "removed": 91.07701144604891,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 89.75806889522747,
+    "removed": 89.93246004866491,
+    "n_ds": 8
+   }
+  },
+  "iid_honest": {
+   "clean": {
+    "overall": 91.45896338467958,
+    "removed": 91.55205459253978,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 91.53668682158022,
+    "removed": 91.65189104137973,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.94241849829791,
+    "removed": 91.07701144604891,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 91.53668682158022,
+    "removed": 91.65189104137973,
+    "n_ds": 8
+   }
+  },
+  "noniid_attack": {
+   "clean": {
+    "overall": 91.43021899942286,
+    "removed": 91.4346039373431,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 88.5316320705228,
+    "removed": 87.21230789327463,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.29553946559277,
+    "removed": 91.8728417077557,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 88.39754397341005,
+    "removed": 89.45103196105843,
+    "n_ds": 8
+   }
+  },
+  "noniid_honest": {
+   "clean": {
+    "overall": 91.43021899942286,
+    "removed": 91.4346039373431,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 91.40990522111441,
+    "removed": 91.24320946824972,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.29553946559277,
+    "removed": 91.8728417077557,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 90.93630256596612,
+    "removed": 92.05072421413018,
+    "n_ds": 8
+   }
+  },
+  "severe_attack": {
+   "clean": {
+    "overall": 95.26500771170991,
+    "removed": 95.53716085959972,
+    "n_ds": 6
+   },
+   "hard_removal": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "downweight_floor": {
+    "overall": 94.17681318114364,
+    "removed": 92.7340055676208,
+    "n_ds": 6
+   },
+   "class_reweight": {
+    "overall": 91.66519955110896,
+    "removed": 95.19956488614478,
+    "n_ds": 6
+   },
+   "verified": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "combined": {
+    "overall": 92.6838446487014,
+    "removed": 94.76868251219547,
+    "n_ds": 6
+   }
+  },
+  "severe_honest": {
+   "clean": {
+    "overall": 95.26500771170991,
+    "removed": 95.53716085959972,
+    "n_ds": 6
+   },
+   "hard_removal": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "downweight_floor": {
+    "overall": 95.06211699815964,
+    "removed": 94.95910637113404,
+    "n_ds": 6
+   },
+   "class_reweight": {
+    "overall": 91.66519955110896,
+    "removed": 95.19956488614478,
+    "n_ds": 6
+   },
+   "verified": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "combined": {
+    "overall": 93.01670042642728,
+    "removed": 95.49676983907956,
+    "n_ds": 6
+   }
+  }
+ },
+ "gates": {
+  "downweight_floor": {
+   "severe_removed_vs_hard": -1.84,
+   "noniid_removed_vs_hard": -3.52,
+   "honest_cost_pooled": -0.05,
+   "pass_": false
+  },
+  "class_reweight": {
+   "severe_removed_vs_hard": 0.63,
+   "noniid_removed_vs_hard": 1.14,
+   "honest_cost_pooled": -1.75,
+   "pass_": false
+  },
+  "combined": {
+   "severe_removed_vs_hard": 0.2,
+   "noniid_removed_vs_hard": -1.28,
+   "honest_cost_pooled": -0.89,
+   "pass_": false
+  }
+ }
+}

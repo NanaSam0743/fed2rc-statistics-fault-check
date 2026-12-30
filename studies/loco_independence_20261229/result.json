@@ -1,0 +1,889 @@
+{
+ "n_rows": 144,
+ "sources": {
+  "saved_shard": 108,
+  "log_recovered_2dp": 34,
+  "rerun_after_restart": 2
+ },
+ "cpu_ledger": {
+  "pre_panel_approx": 230,
+  "shard0": 881.9,
+  "shard1": 876.8,
+  "shard2_last_logged": 880,
+  "shard3_last_logged": 864,
+  "lost_construction_upper_each": 55,
+  "rerun_missing": 311.775327004
+ },
+ "cpu_total_upper_approx": 4154.475327004,
+ "arm_failures": {
+  "joint_smart/indep_med": 2,
+  "labelflip/indep": 2,
+  "labelflip/indep_med": 2
+ },
+ "arm_failure_cells": [
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 170,
+   "dist": "iid",
+   "cond": "joint_smart",
+   "arm": "indep_med"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 170,
+   "dist": "iid",
+   "cond": "labelflip",
+   "arm": "indep"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 170,
+   "dist": "iid",
+   "cond": "labelflip",
+   "arm": "indep_med"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 172,
+   "dist": "iid",
+   "cond": "joint_smart",
+   "arm": "indep_med"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 172,
+   "dist": "iid",
+   "cond": "labelflip",
+   "arm": "indep"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 172,
+   "dist": "iid",
+   "cond": "labelflip",
+   "arm": "indep_med"
+  }
+ ],
+ "summary": {
+  "honest": {
+   "base_joint": {
+    "mean_completed": 91.553556782251,
+    "per_ds": {
+     "ECG200": 86.83333333333333,
+     "FreezerRegularTrain": 99.8187134502924,
+     "GunPointAgeSpan": 98.36497890295361,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.23809523809524,
+     "PowerCons": 98.795,
+     "WormsTwoClass": 73.37833333333333
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.553556782251,
+    "n_cells_fallback": 48
+   },
+   "current": {
+    "mean_completed": 91.64553412143226,
+    "per_ds": {
+     "ECG200": 86.83333333333333,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.36497890295361,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.23809523809524,
+     "PowerCons": 98.88833333333332,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.64553412143226,
+    "n_cells_fallback": 48
+   },
+   "indep": {
+    "mean_completed": 91.55065651999197,
+    "per_ds": {
+     "ECG200": 87.16666666666667,
+     "FreezerRegularTrain": 99.77777777777779,
+     "GunPointAgeSpan": 98.31223628691986,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.76190476190477,
+     "PowerCons": 98.795,
+     "WormsTwoClass": 73.59166666666665
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.55065651999197,
+    "n_cells_fallback": 48
+   },
+   "indep_med": {
+    "mean_completed": 91.61845078809894,
+    "per_ds": {
+     "ECG200": 86.83333333333333,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.36497890295361,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.23809523809524,
+     "PowerCons": 98.88833333333332,
+     "WormsTwoClass": 73.81
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.61845078809894,
+    "n_cells_fallback": 48
+   },
+   "oracle": {
+    "mean_completed": 91.68553777640304,
+    "per_ds": {
+     "ECG200": 87.66666666666667,
+     "FreezerRegularTrain": 99.82456140350877,
+     "GunPointAgeSpan": 98.36497890295361,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.23809523809524,
+     "PowerCons": 98.795,
+     "WormsTwoClass": 73.595
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.68553777640304,
+    "n_cells_fallback": 48
+   },
+   "delta_indep_minus_current_completed": -0.09487760144028812,
+   "delta_indep_med_minus_current_completed": -0.027083333333322912,
+   "delta_indep_minus_current_fallback": -0.09487760144028812,
+   "delta_indep_med_minus_current_fallback": -0.027083333333322912
+  },
+  "labelflip": {
+   "base_joint": {
+    "mean_completed": 90.48344463479373,
+    "per_ds": {
+     "ECG200": 86.5,
+     "FreezerRegularTrain": 98.36842105263158,
+     "GunPointAgeSpan": 97.25738396624472,
+     "GunPointMaleVersusFemale": 98.68143459915613,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 70.79365079365078,
+     "PowerCons": 98.24,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.48344463479373,
+    "n_cells_fallback": 48
+   },
+   "current": {
+    "mean_completed": 90.96439721402663,
+    "per_ds": {
+     "ECG200": 86.16666666666667,
+     "FreezerRegularTrain": 99.76608187134502,
+     "GunPointAgeSpan": 97.78481012658227,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.38095238095238,
+     "PowerCons": 98.24,
+     "WormsTwoClass": 73.37666666666667
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.96439721402663,
+    "n_cells_fallback": 48
+   },
+   "indep": {
+    "mean_completed": 90.55417008370081,
+    "per_ds": {
+     "ECG200": 86.16666666666667,
+     "FreezerRegularTrain": 99.57894736842105,
+     "GunPointAgeSpan": 97.78481012658227,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 69.84126984126983,
+     "PowerCons": 97.685,
+     "WormsTwoClass": 73.37666666666667
+    },
+    "n_cells": 46,
+    "mean_basejoint_fallback": 90.55417008370081,
+    "n_cells_fallback": 48
+   },
+   "indep_med": {
+    "mean_completed": 90.98922325592463,
+    "per_ds": {
+     "ECG200": 86.5,
+     "FreezerRegularTrain": 99.73684210526316,
+     "GunPointAgeSpan": 97.67932489451476,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.38095238095237,
+     "PowerCons": 98.24,
+     "WormsTwoClass": 73.37666666666667
+    },
+    "n_cells": 46,
+    "mean_basejoint_fallback": 90.98922325592463,
+    "n_cells_fallback": 48
+   },
+   "oracle": {
+    "mean_completed": 91.48974004103084,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.76608187134502,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.71428571428571,
+     "PowerCons": 98.24,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.48974004103084,
+    "n_cells_fallback": 48
+   },
+   "delta_indep_minus_current_completed": -0.41022713032582203,
+   "delta_indep_med_minus_current_completed": 0.02482604189799531,
+   "delta_indep_minus_current_fallback": -0.41022713032582203,
+   "delta_indep_med_minus_current_fallback": 0.02482604189799531
+  },
+  "joint_smart": {
+   "base_joint": {
+    "mean_completed": 89.14509247202201,
+    "per_ds": {
+     "ECG200": 84.16666666666667,
+     "FreezerRegularTrain": 98.30409356725146,
+     "GunPointAgeSpan": 96.46624472573838,
+     "GunPointMaleVersusFemale": 96.51898734177216,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 69.36507936507935,
+     "PowerCons": 97.77722222222224,
+     "WormsTwoClass": 70.56244588744589
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 89.14509247202201,
+    "n_cells_fallback": 48
+   },
+   "current": {
+    "mean_completed": 90.42863075249818,
+    "per_ds": {
+     "ECG200": 84.66666666666667,
+     "FreezerRegularTrain": 99.78947368421052,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 98.57594936708863,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.85714285714286,
+     "PowerCons": 98.05648148148147,
+     "WormsTwoClass": 71.64577922077923
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.42863075249818,
+    "n_cells_fallback": 48
+   },
+   "indep": {
+    "mean_completed": 90.7788754901334,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.77777777777777,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.69841269841271,
+     "PowerCons": 98.0548148148148,
+     "WormsTwoClass": 71.8624458874459
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.7788754901334,
+    "n_cells_fallback": 48
+   },
+   "indep_med": {
+    "mean_completed": 90.45549325181321,
+    "per_ds": {
+     "ECG200": 84.5,
+     "FreezerRegularTrain": 99.78947368421052,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 99.05063291139241,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.85714285714285,
+     "PowerCons": 97.96314814814815,
+     "WormsTwoClass": 71.64599567099567
+    },
+    "n_cells": 46,
+    "mean_basejoint_fallback": 90.45549325181321,
+    "n_cells_fallback": 48
+   },
+   "oracle": {
+    "mean_completed": 91.4898142954801,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.76608187134502,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.71428571428571,
+     "PowerCons": 98.2398148148148,
+     "WormsTwoClass": 74.02744588744588
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.4898142954801,
+    "n_cells_fallback": 48
+   },
+   "delta_indep_minus_current_completed": 0.35024473763522224,
+   "delta_indep_med_minus_current_completed": 0.02686249931502971,
+   "delta_indep_minus_current_fallback": 0.35024473763522224,
+   "delta_indep_med_minus_current_fallback": 0.02686249931502971
+  },
+  "attack_pooled": {
+   "base_joint": {
+    "mean_completed": 89.81426855340789,
+    "per_ds": {
+     "ECG200": 85.33333333333333,
+     "FreezerRegularTrain": 98.33625730994153,
+     "GunPointAgeSpan": 96.86181434599156,
+     "GunPointMaleVersusFemale": 97.60021097046415,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 70.07936507936509,
+     "PowerCons": 98.00861111111112,
+     "WormsTwoClass": 72.29455627705629
+    },
+    "n_cells": 96,
+    "mean_basejoint_fallback": 89.81426855340789,
+    "n_cells_fallback": 96
+   },
+   "current": {
+    "mean_completed": 90.6965139832624,
+    "per_ds": {
+     "ECG200": 85.41666666666667,
+     "FreezerRegularTrain": 99.77777777777781,
+     "GunPointAgeSpan": 97.81118143459916,
+     "GunPointMaleVersusFemale": 99.2879746835443,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.61904761904762,
+     "PowerCons": 98.14824074074075,
+     "WormsTwoClass": 72.51122294372294
+    },
+    "n_cells": 96,
+    "mean_basejoint_fallback": 90.6965139832624,
+    "n_cells_fallback": 96
+   },
+   "indep": {
+    "mean_completed": 90.66652278691711,
+    "per_ds": {
+     "ECG200": 86.08333333333333,
+     "FreezerRegularTrain": 99.67836257309943,
+     "GunPointAgeSpan": 97.81118143459916,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 71.26984126984127,
+     "PowerCons": 97.86990740740742,
+     "WormsTwoClass": 72.61955627705628
+    },
+    "n_cells": 94,
+    "mean_basejoint_fallback": 90.66652278691711,
+    "n_cells_fallback": 96
+   },
+   "indep_med": {
+    "mean_completed": 90.72235825386892,
+    "per_ds": {
+     "ECG200": 85.5,
+     "FreezerRegularTrain": 99.76315789473688,
+     "GunPointAgeSpan": 97.75843881856541,
+     "GunPointMaleVersusFemale": 99.5253164556962,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.61904761904763,
+     "PowerCons": 98.10157407407407,
+     "WormsTwoClass": 72.51133116883119
+    },
+    "n_cells": 92,
+    "mean_basejoint_fallback": 90.72235825386892,
+    "n_cells_fallback": 96
+   },
+   "oracle": {
+    "mean_completed": 91.48977716825547,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.76608187134507,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.71428571428572,
+     "PowerCons": 98.23990740740743,
+     "WormsTwoClass": 74.02705627705627
+    },
+    "n_cells": 96,
+    "mean_basejoint_fallback": 91.48977716825547,
+    "n_cells_fallback": 96
+   },
+   "delta_indep_minus_current_completed": -0.029991196345292792,
+   "delta_indep_med_minus_current_completed": 0.02584427060651251,
+   "delta_indep_minus_current_fallback": -0.029991196345292792,
+   "delta_indep_med_minus_current_fallback": 0.02584427060651251
+  },
+  "attack_iid": {
+   "base_joint": {
+    "mean_completed": 88.69935441848293,
+    "per_ds": {
+     "ECG200": 84.66666666666667,
+     "FreezerRegularTrain": 96.90058479532165,
+     "GunPointAgeSpan": 96.14978902953585,
+     "GunPointMaleVersusFemale": 95.56962025316456,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 67.93650793650792,
+     "PowerCons": 97.59166666666668,
+     "WormsTwoClass": 70.78
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 88.69935441848293,
+    "n_cells_fallback": 48
+   },
+   "current": {
+    "mean_completed": 90.42211874623268,
+    "per_ds": {
+     "ECG200": 86.16666666666667,
+     "FreezerRegularTrain": 99.77777777777779,
+     "GunPointAgeSpan": 97.78481012658227,
+     "GunPointMaleVersusFemale": 98.57594936708863,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.6984126984127,
+     "PowerCons": 97.59333333333332,
+     "WormsTwoClass": 70.78000000000002
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.42211874623268,
+    "n_cells_fallback": 48
+   },
+   "indep": {
+    "mean_completed": 90.27146331678352,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.74269005847952,
+     "GunPointAgeSpan": 97.78481012658227,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 69.68253968253968,
+     "PowerCons": 97.31500000000001,
+     "WormsTwoClass": 71.64666666666668
+    },
+    "n_cells": 46,
+    "mean_basejoint_fallback": 90.27146331678352,
+    "n_cells_fallback": 48
+   },
+   "indep_med": {
+    "mean_completed": 90.6275884066707,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.77777777777779,
+     "GunPointAgeSpan": 97.62658227848101,
+     "GunPointMaleVersusFemale": 99.05063291139241,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.28571428571429,
+     "PowerCons": 97.5,
+     "WormsTwoClass": 70.78000000000002
+    },
+    "n_cells": 44,
+    "mean_basejoint_fallback": 90.6275884066707,
+    "n_cells_fallback": 48
+   },
+   "oracle": {
+    "mean_completed": 91.20508539280692,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.77777777777779,
+     "GunPointAgeSpan": 97.78481012658227,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.23809523809524,
+     "PowerCons": 97.77666666666669,
+     "WormsTwoClass": 72.73
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.20508539280692,
+    "n_cells_fallback": 48
+   },
+   "delta_indep_minus_current_completed": -0.15065542944915933,
+   "delta_indep_med_minus_current_completed": 0.20546966043801262,
+   "delta_indep_minus_current_fallback": -0.15065542944915933,
+   "delta_indep_med_minus_current_fallback": 0.20546966043801262
+  },
+  "attack_noniid": {
+   "base_joint": {
+    "mean_completed": 90.92918268833284,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.77192982456141,
+     "GunPointAgeSpan": 97.57383966244726,
+     "GunPointMaleVersusFemale": 99.63080168776371,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.22222222222221,
+     "PowerCons": 98.42555555555555,
+     "WormsTwoClass": 73.80911255411255
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.92918268833284,
+    "n_cells_fallback": 48
+   },
+   "current": {
+    "mean_completed": 90.97090922029213,
+    "per_ds": {
+     "ECG200": 84.66666666666667,
+     "FreezerRegularTrain": 99.77777777777777,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.53968253968254,
+     "PowerCons": 98.70314814814814,
+     "WormsTwoClass": 74.24244588744588
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.97090922029213,
+    "n_cells_fallback": 48
+   },
+   "indep": {
+    "mean_completed": 91.0615822570507,
+    "per_ds": {
+     "ECG200": 86.16666666666667,
+     "FreezerRegularTrain": 99.6140350877193,
+     "GunPointAgeSpan": 97.83755274261603,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 72.85714285714286,
+     "PowerCons": 98.42481481481481,
+     "WormsTwoClass": 73.59244588744589
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.0615822570507,
+    "n_cells_fallback": 48
+   },
+   "indep_med": {
+    "mean_completed": 90.81712810106714,
+    "per_ds": {
+     "ECG200": 85.0,
+     "FreezerRegularTrain": 99.74853801169591,
+     "GunPointAgeSpan": 97.89029535864978,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 70.95238095238095,
+     "PowerCons": 98.70314814814814,
+     "WormsTwoClass": 74.24266233766234
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 90.81712810106714,
+    "n_cells_fallback": 48
+   },
+   "oracle": {
+    "mean_completed": 91.77446894370402,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.75438596491227,
+     "GunPointAgeSpan": 97.89029535864978,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 76.19047619047619,
+     "PowerCons": 98.70314814814814,
+     "WormsTwoClass": 75.32411255411255
+    },
+    "n_cells": 48,
+    "mean_basejoint_fallback": 91.77446894370402,
+    "n_cells_fallback": 48
+   },
+   "delta_indep_minus_current_completed": 0.09067303675857374,
+   "delta_indep_med_minus_current_completed": -0.1537811192249876,
+   "delta_indep_minus_current_fallback": 0.09067303675857374,
+   "delta_indep_med_minus_current_fallback": -0.1537811192249876
+  },
+  "honest_iid": {
+   "base_joint": {
+    "mean_completed": 91.4612465367004,
+    "per_ds": {
+     "ECG200": 87.33333333333333,
+     "FreezerRegularTrain": 99.82456140350877,
+     "GunPointAgeSpan": 98.31223628691983,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.6031746031746,
+     "PowerCons": 98.88666666666666,
+     "WormsTwoClass": 72.73
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.4612465367004,
+    "n_cells_fallback": 24
+   },
+   "current": {
+    "mean_completed": 91.68686788172964,
+    "per_ds": {
+     "ECG200": 87.66666666666667,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.31223628691983,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.6031746031746,
+     "PowerCons": 99.07333333333332,
+     "WormsTwoClass": 74.02666666666667
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.68686788172964,
+    "n_cells_fallback": 24
+   },
+   "indep": {
+    "mean_completed": 91.28160411577466,
+    "per_ds": {
+     "ECG200": 87.33333333333333,
+     "FreezerRegularTrain": 99.76608187134502,
+     "GunPointAgeSpan": 98.20675105485232,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 73.33333333333333,
+     "PowerCons": 98.88666666666666,
+     "WormsTwoClass": 72.72666666666667
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.28160411577466,
+    "n_cells_fallback": 24
+   },
+   "indep_med": {
+    "mean_completed": 91.68686788172964,
+    "per_ds": {
+     "ECG200": 87.66666666666667,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.31223628691983,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.6031746031746,
+     "PowerCons": 99.07333333333332,
+     "WormsTwoClass": 74.02666666666667
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.68686788172964,
+    "n_cells_fallback": 24
+   },
+   "oracle": {
+    "mean_completed": 91.51687519167115,
+    "per_ds": {
+     "ECG200": 87.33333333333333,
+     "FreezerRegularTrain": 99.83625730994152,
+     "GunPointAgeSpan": 98.31223628691983,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 74.6031746031746,
+     "PowerCons": 98.88666666666666,
+     "WormsTwoClass": 73.16333333333334
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.51687519167115,
+    "n_cells_fallback": 24
+   },
+   "delta_indep_minus_current_completed": -0.4052637659549845,
+   "delta_indep_med_minus_current_completed": 0.0,
+   "delta_indep_minus_current_fallback": -0.4052637659549845,
+   "delta_indep_med_minus_current_fallback": 0.0
+  },
+  "honest_noniid": {
+   "base_joint": {
+    "mean_completed": 91.64586702780156,
+    "per_ds": {
+     "ECG200": 86.33333333333333,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.41772151898734,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.87301587301587,
+     "PowerCons": 98.70333333333333,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.64586702780156,
+    "n_cells_fallback": 24
+   },
+   "current": {
+    "mean_completed": 91.6042003611349,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.41772151898734,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.87301587301587,
+     "PowerCons": 98.70333333333333,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.6042003611349,
+    "n_cells_fallback": 24
+   },
+   "indep": {
+    "mean_completed": 91.81970892420927,
+    "per_ds": {
+     "ECG200": 87.0,
+     "FreezerRegularTrain": 99.78947368421052,
+     "GunPointAgeSpan": 98.41772151898734,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 76.19047619047619,
+     "PowerCons": 98.70333333333333,
+     "WormsTwoClass": 74.45666666666666
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.81970892420927,
+    "n_cells_fallback": 24
+   },
+   "indep_med": {
+    "mean_completed": 91.55003369446823,
+    "per_ds": {
+     "ECG200": 86.0,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.41772151898734,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.87301587301587,
+     "PowerCons": 98.70333333333333,
+     "WormsTwoClass": 73.59333333333333
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.55003369446823,
+    "n_cells_fallback": 24
+   },
+   "oracle": {
+    "mean_completed": 91.8542003611349,
+    "per_ds": {
+     "ECG200": 88.0,
+     "FreezerRegularTrain": 99.81286549707602,
+     "GunPointAgeSpan": 98.41772151898734,
+     "GunPointMaleVersusFemale": 100.0,
+     "GunPointOldVersusYoung": 100.0,
+     "Ham": 75.87301587301587,
+     "PowerCons": 98.70333333333333,
+     "WormsTwoClass": 74.02666666666666
+    },
+    "n_cells": 24,
+    "mean_basejoint_fallback": 91.8542003611349,
+    "n_cells_fallback": 24
+   },
+   "delta_indep_minus_current_completed": 0.2155085630743656,
+   "delta_indep_med_minus_current_completed": -0.054166666666674246,
+   "delta_indep_minus_current_fallback": 0.2155085630743656,
+   "delta_indep_med_minus_current_fallback": -0.054166666666674246
+  }
+ },
+ "n_rows_with_weights": 110,
+ "weight_stats": {
+  "honest": {
+   "base_joint": {
+    "mal_mean": null,
+    "mal_zero_rate": null,
+    "hon_mean": 0.9732590771700999,
+    "hon_down_rate": 0.06666666666666667,
+    "hon_zero_rate": 0.016666666666666666,
+    "n_mal": 0,
+    "n_hon": 360
+   },
+   "current": {
+    "mal_mean": null,
+    "mal_zero_rate": null,
+    "hon_mean": 0.9397164420507365,
+    "hon_down_rate": 0.12222222222222222,
+    "hon_zero_rate": 0.044444444444444446,
+    "n_mal": 0,
+    "n_hon": 360
+   },
+   "indep": {
+    "mal_mean": null,
+    "mal_zero_rate": null,
+    "hon_mean": 0.9187907510442325,
+    "hon_down_rate": 0.17222222222222222,
+    "hon_zero_rate": 0.06388888888888888,
+    "n_mal": 0,
+    "n_hon": 360
+   },
+   "indep_med": {
+    "mal_mean": null,
+    "mal_zero_rate": null,
+    "hon_mean": 0.938174518055713,
+    "hon_down_rate": 0.14722222222222223,
+    "hon_zero_rate": 0.041666666666666664,
+    "n_mal": 0,
+    "n_hon": 360
+   }
+  },
+  "labelflip": {
+   "base_joint": {
+    "mal_mean": 0.17587370089433654,
+    "mal_zero_rate": 0.8194444444444444,
+    "hon_mean": 0.9910153378286692,
+    "hon_down_rate": 0.03819444444444445,
+    "hon_zero_rate": 0.0,
+    "n_mal": 72,
+    "n_hon": 288
+   },
+   "current": {
+    "mal_mean": 0.023436208529155258,
+    "mal_zero_rate": 0.9722222222222222,
+    "hon_mean": 0.9679607857626473,
+    "hon_down_rate": 0.08680555555555555,
+    "hon_zero_rate": 0.017361111111111112,
+    "n_mal": 72,
+    "n_hon": 288
+   },
+   "indep": {
+    "mal_mean": 0.038946938517428475,
+    "mal_zero_rate": 0.9583333333333334,
+    "hon_mean": 0.8515205133646497,
+    "hon_down_rate": 0.2152777777777778,
+    "hon_zero_rate": 0.13194444444444445,
+    "n_mal": 72,
+    "n_hon": 288
+   },
+   "indep_med": {
+    "mal_mean": 0.013888888888888888,
+    "mal_zero_rate": 0.9861111111111112,
+    "hon_mean": 0.8860698418941867,
+    "hon_down_rate": 0.17708333333333334,
+    "hon_zero_rate": 0.09722222222222222,
+    "n_mal": 72,
+    "n_hon": 288
+   }
+  },
+  "joint_smart": {
+   "base_joint": {
+    "mal_mean": 0.8602908508256378,
+    "mal_zero_rate": 0.09210526315789473,
+    "hon_mean": 0.994881607950726,
+    "hon_down_rate": 0.009868421052631578,
+    "hon_zero_rate": 0.003289473684210526,
+    "n_mal": 76,
+    "n_hon": 304
+   },
+   "current": {
+    "mal_mean": 0.33720520310516433,
+    "mal_zero_rate": 0.618421052631579,
+    "hon_mean": 0.9881856275679791,
+    "hon_down_rate": 0.02631578947368421,
+    "hon_zero_rate": 0.006578947368421052,
+    "n_mal": 76,
+    "n_hon": 304
+   },
+   "indep": {
+    "mal_mean": 0.21150180331384003,
+    "mal_zero_rate": 0.75,
+    "hon_mean": 0.951332431136576,
+    "hon_down_rate": 0.10197368421052631,
+    "hon_zero_rate": 0.03289473684210526,
+    "n_mal": 76,
+    "n_hon": 304
+   },
+   "indep_med": {
+    "mal_mean": 0.3016831458928242,
+    "mal_zero_rate": 0.6578947368421053,
+    "hon_mean": 0.9016178772750231,
+    "hon_down_rate": 0.13157894736842105,
+    "hon_zero_rate": 0.08881578947368421,
+    "n_mal": 76,
+    "n_hon": 304
+   }
+  }
+ },
+ "mirror_full_w_maxdiff": 5.8178392992047634e-08,
+ "current_excess_recompute_maxdiff": 4.529709940470639e-14,
+ "t_current_cpu_mean": 1.3848849493545472,
+ "t_indep_cpu_mean": 5.026668588354551,
+ "action_flips": {
+  "loco_downweight -> loco_keep": 15,
+  "loco_downweight -> loco_reject": 14,
+  "loco_keep -> loco_downweight": 35,
+  "loco_keep -> loco_reject": 27,
+  "loco_reject -> loco_downweight": 6,
+  "loco_reject -> loco_keep": 5
+ },
+ "verdict_completed": "neutral",
+ "verdict_fallback": "neutral",
+ "verdict": "neutral"
+}

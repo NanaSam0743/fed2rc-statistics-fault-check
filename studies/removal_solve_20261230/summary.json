@@ -1,0 +1,305 @@
+{
+ "rows": 114,
+ "failures": [
+  {
+   "ds": "ECG200",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 191,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "PowerCons",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 190,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 192,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  }
+ ],
+ "cpu_s": 93.33162208800002,
+ "summary": {
+  "iid_attack": {
+   "clean": {
+    "overall": 91.45896338467958,
+    "removed": 91.55205459253978,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 89.74488324121901,
+    "removed": 89.9191053478102,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.94241849829791,
+    "removed": 91.07701144604891,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 89.75806889522747,
+    "removed": 89.93246004866491,
+    "n_ds": 8
+   }
+  },
+  "iid_honest": {
+   "clean": {
+    "overall": 91.45896338467958,
+    "removed": 91.55205459253978,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 91.53668682158022,
+    "removed": 91.65189104137973,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.94241849829791,
+    "removed": 91.07701144604891,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.03819771907713,
+    "removed": 91.16445832137941,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 91.53668682158022,
+    "removed": 91.65189104137973,
+    "n_ds": 8
+   }
+  },
+  "noniid_attack": {
+   "clean": {
+    "overall": 91.43021899942286,
+    "removed": 91.4346039373431,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 88.5316320705228,
+    "removed": 87.21230789327463,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.29553946559277,
+    "removed": 91.8728417077557,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 88.39754397341005,
+    "removed": 89.45103196105843,
+    "n_ds": 8
+   }
+  },
+  "noniid_honest": {
+   "clean": {
+    "overall": 91.43021899942286,
+    "removed": 91.4346039373431,
+    "n_ds": 8
+   },
+   "hard_removal": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "downweight_floor": {
+    "overall": 91.40990522111441,
+    "removed": 91.24320946824972,
+    "n_ds": 8
+   },
+   "class_reweight": {
+    "overall": 90.29553946559277,
+    "removed": 91.8728417077557,
+    "n_ds": 8
+   },
+   "verified": {
+    "overall": 91.27088486623796,
+    "removed": 90.73212722986554,
+    "n_ds": 8
+   },
+   "combined": {
+    "overall": 90.93630256596612,
+    "removed": 92.05072421413018,
+    "n_ds": 8
+   }
+  },
+  "severe_attack": {
+   "clean": {
+    "overall": 95.26500771170991,
+    "removed": 95.53716085959972,
+    "n_ds": 6
+   },
+   "hard_removal": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "downweight_floor": {
+    "overall": 94.17681318114364,
+    "removed": 92.7340055676208,
+    "n_ds": 6
+   },
+   "class_reweight": {
+    "overall": 91.66519955110896,
+    "removed": 95.19956488614478,
+    "n_ds": 6
+   },
+   "verified": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "combined": {
+    "overall": 92.6838446487014,
+    "removed": 94.76868251219547,
+    "n_ds": 6
+   }
+  },
+  "severe_honest": {
+   "clean": {
+    "overall": 95.26500771170991,
+    "removed": 95.53716085959972,
+    "n_ds": 6
+   },
+   "hard_removal": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "downweight_floor": {
+    "overall": 95.06211699815964,
+    "removed": 94.95910637113404,
+    "n_ds": 6
+   },
+   "class_reweight": {
+    "overall": 91.66519955110896,
+    "removed": 95.19956488614478,
+    "n_ds": 6
+   },
+   "verified": {
+    "overall": 95.03522815797966,
+    "removed": 94.56996599940851,
+    "n_ds": 6
+   },
+   "combined": {
+    "overall": 93.01670042642728,
+    "removed": 95.49676983907956,
+    "n_ds": 6
+   }
+  }
+ }
+}

@@ -1,0 +1,386 @@
+{
+ "rows": 180,
+ "failures": [
+  {
+   "ds": "ECG200",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "ECG200",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointOldVersusYoung",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "FreezerRegularTrain",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "Ham",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointAgeSpan",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 210,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 211,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  },
+  {
+   "ds": "GunPointMaleVersusFemale",
+   "seed": 212,
+   "regime": "severe",
+   "type": "partition",
+   "reason": "partition"
+  }
+ ],
+ "cpu_s": 93.369782715,
+ "summary": {
+  "pooled|iid|attack|removed": {
+   "clean": 85.5,
+   "hard_removal": 84.39,
+   "perclass_oracle": 83.83,
+   "perclass_detected": 81.1,
+   "perclass_detected_reweight": 79.87
+  },
+  "pooled|iid|attack|overall": {
+   "clean": 85.3,
+   "hard_removal": 84.16,
+   "perclass_oracle": 83.68,
+   "perclass_detected": 81.11,
+   "perclass_detected_reweight": 79.67
+  },
+  "pooled|iid|honest|removed": {
+   "clean": 85.5,
+   "hard_removal": 84.39,
+   "perclass_oracle": 85.5,
+   "perclass_detected": 85.5,
+   "perclass_detected_reweight": 85.48
+  },
+  "pooled|iid|honest|overall": {
+   "clean": 85.3,
+   "hard_removal": 84.16,
+   "perclass_oracle": 85.3,
+   "perclass_detected": 85.3,
+   "perclass_detected_reweight": 85.27
+  },
+  "pooled|noniid|attack|removed": {
+   "clean": 85.49,
+   "hard_removal": 82.53,
+   "perclass_oracle": 81.15,
+   "perclass_detected": 74.43,
+   "perclass_detected_reweight": 75.92
+  },
+  "pooled|noniid|attack|overall": {
+   "clean": 85.09,
+   "hard_removal": 83.71,
+   "perclass_oracle": 82.96,
+   "perclass_detected": 78.56,
+   "perclass_detected_reweight": 76.02
+  },
+  "pooled|noniid|honest|removed": {
+   "clean": 85.49,
+   "hard_removal": 82.53,
+   "perclass_oracle": 85.49,
+   "perclass_detected": 85.54,
+   "perclass_detected_reweight": 85.46
+  },
+  "pooled|noniid|honest|overall": {
+   "clean": 85.09,
+   "hard_removal": 83.71,
+   "perclass_oracle": 85.09,
+   "perclass_detected": 85.12,
+   "perclass_detected_reweight": 85.1
+  },
+  "pooled|severe|attack|removed": {
+   "clean": 79.14,
+   "hard_removal": 67.24,
+   "perclass_oracle": 63.51,
+   "perclass_detected": 46.96,
+   "perclass_detected_reweight": 50.55
+  },
+  "pooled|severe|attack|overall": {
+   "clean": 77.02,
+   "hard_removal": 75.01,
+   "perclass_oracle": 73.45,
+   "perclass_detected": 67.15,
+   "perclass_detected_reweight": 67.74
+  },
+  "pooled|severe|honest|removed": {
+   "clean": 79.14,
+   "hard_removal": 67.24,
+   "perclass_oracle": 79.14,
+   "perclass_detected": 79.05,
+   "perclass_detected_reweight": 79.1
+  },
+  "pooled|severe|honest|overall": {
+   "clean": 77.02,
+   "hard_removal": 75.01,
+   "perclass_oracle": 77.0,
+   "perclass_detected": 76.87,
+   "perclass_detected_reweight": 76.94
+  },
+  "binary|iid|attack|removed": {
+   "clean": 91.89,
+   "hard_removal": 91.45,
+   "perclass_oracle": 90.67,
+   "perclass_detected": 88.61,
+   "perclass_detected_reweight": 87.79
+  },
+  "binary|iid|attack|overall": {
+   "clean": 91.82,
+   "hard_removal": 91.37,
+   "perclass_oracle": 90.62,
+   "perclass_detected": 88.57,
+   "perclass_detected_reweight": 87.52
+  },
+  "binary|iid|honest|removed": {
+   "clean": 91.89,
+   "hard_removal": 91.45,
+   "perclass_oracle": 91.89,
+   "perclass_detected": 91.89,
+   "perclass_detected_reweight": 91.86
+  },
+  "binary|iid|honest|overall": {
+   "clean": 91.82,
+   "hard_removal": 91.37,
+   "perclass_oracle": 91.82,
+   "perclass_detected": 91.82,
+   "perclass_detected_reweight": 91.78
+  },
+  "binary|noniid|attack|removed": {
+   "clean": 91.63,
+   "hard_removal": 90.09,
+   "perclass_oracle": 88.49,
+   "perclass_detected": 82.69,
+   "perclass_detected_reweight": 87.29
+  },
+  "binary|noniid|attack|overall": {
+   "clean": 91.45,
+   "hard_removal": 90.57,
+   "perclass_oracle": 89.55,
+   "perclass_detected": 85.4,
+   "perclass_detected_reweight": 83.49
+  },
+  "binary|noniid|honest|removed": {
+   "clean": 91.63,
+   "hard_removal": 90.09,
+   "perclass_oracle": 91.63,
+   "perclass_detected": 91.71,
+   "perclass_detected_reweight": 91.57
+  },
+  "binary|noniid|honest|overall": {
+   "clean": 91.45,
+   "hard_removal": 90.57,
+   "perclass_oracle": 91.45,
+   "perclass_detected": 91.5,
+   "perclass_detected_reweight": 91.45
+  },
+  "binary|severe|attack|removed": {
+   "clean": 86.76,
+   "hard_removal": 86.77,
+   "perclass_oracle": 84.0,
+   "perclass_detected": 76.03,
+   "perclass_detected_reweight": 86.79
+  },
+  "binary|severe|attack|overall": {
+   "clean": 86.06,
+   "hard_removal": 86.8,
+   "perclass_oracle": 84.11,
+   "perclass_detected": 78.83,
+   "perclass_detected_reweight": 80.59
+  },
+  "binary|severe|honest|removed": {
+   "clean": 86.76,
+   "hard_removal": 86.77,
+   "perclass_oracle": 86.76,
+   "perclass_detected": 86.49,
+   "perclass_detected_reweight": 86.63
+  },
+  "binary|severe|honest|overall": {
+   "clean": 86.06,
+   "hard_removal": 86.8,
+   "perclass_oracle": 86.06,
+   "perclass_detected": 85.65,
+   "perclass_detected_reweight": 85.87
+  },
+  "many|iid|attack|removed": {
+   "clean": 72.73,
+   "hard_removal": 70.27,
+   "perclass_oracle": 70.14,
+   "perclass_detected": 66.07,
+   "perclass_detected_reweight": 64.03
+  },
+  "many|iid|attack|overall": {
+   "clean": 72.25,
+   "hard_removal": 69.75,
+   "perclass_oracle": 69.8,
+   "perclass_detected": 66.2,
+   "perclass_detected_reweight": 63.96
+  },
+  "many|iid|honest|removed": {
+   "clean": 72.73,
+   "hard_removal": 70.27,
+   "perclass_oracle": 72.73,
+   "perclass_detected": 72.73,
+   "perclass_detected_reweight": 72.73
+  },
+  "many|iid|honest|overall": {
+   "clean": 72.25,
+   "hard_removal": 69.75,
+   "perclass_oracle": 72.25,
+   "perclass_detected": 72.25,
+   "perclass_detected_reweight": 72.25
+  },
+  "many|noniid|attack|removed": {
+   "clean": 73.22,
+   "hard_removal": 67.39,
+   "perclass_oracle": 66.48,
+   "perclass_detected": 57.91,
+   "perclass_detected_reweight": 53.18
+  },
+  "many|noniid|attack|overall": {
+   "clean": 72.37,
+   "hard_removal": 69.99,
+   "perclass_oracle": 69.77,
+   "perclass_detected": 64.89,
+   "perclass_detected_reweight": 61.09
+  },
+  "many|noniid|honest|removed": {
+   "clean": 73.22,
+   "hard_removal": 67.39,
+   "perclass_oracle": 73.22,
+   "perclass_detected": 73.21,
+   "perclass_detected_reweight": 73.24
+  },
+  "many|noniid|honest|overall": {
+   "clean": 72.37,
+   "hard_removal": 69.99,
+   "perclass_oracle": 72.37,
+   "perclass_detected": 72.35,
+   "perclass_detected_reweight": 72.4
+  },
+  "many|severe|attack|removed": {
+   "clean": 75.33,
+   "hard_removal": 57.47,
+   "perclass_oracle": 53.26,
+   "perclass_detected": 32.43,
+   "perclass_detected_reweight": 32.43
+  },
+  "many|severe|attack|overall": {
+   "clean": 72.5,
+   "hard_removal": 69.11,
+   "perclass_oracle": 68.12,
+   "perclass_detected": 61.32,
+   "perclass_detected_reweight": 61.32
+  },
+  "many|severe|honest|removed": {
+   "clean": 75.33,
+   "hard_removal": 57.47,
+   "perclass_oracle": 75.33,
+   "perclass_detected": 75.33,
+   "perclass_detected_reweight": 75.33
+  },
+  "many|severe|honest|overall": {
+   "clean": 72.5,
+   "hard_removal": 69.11,
+   "perclass_oracle": 72.48,
+   "perclass_detected": 72.48,
+   "perclass_detected_reweight": 72.48
+  }
+ }
+}

@@ -58,9 +58,32 @@ and `studies/floor_v6_coreval_20261229/`.
   mismatch is the manuscript source, which changed after the manifest was
   hashed. Study scripts were path-adapted to this repository layout for
   upload, so manifest hashes refer to the pre-upload originals.
-- Runtime benchmark and LOCO-independence ablation studies are in
-  progress and will be added in a follow-up commit; they are not claimed
-  here.
+- `studies/runtime_benchmark_20261229/` — server runtime/memory
+  benchmark (median of 5 repeats; at K=924, N=10: exact aggregation
+  0.11 s, full statistical check 3.19 s, +joint 5.08 s, +joint+LOCO
+  4.80 s).
+- `studies/loco_independence_20261229/` — LOCO independence ablation
+  (fresh seeds 170-172): fully independent LOCO was neutral pooled
+  (attack -0.03 points, honest -0.09 points) with an all-zero-weights
+  failure mode in 2/48 label-flip cells; current LOCO stands.
+- `studies/coordinated_colluder_20261230/` — coordinated feasible
+  colluders at 20/30/40% fault: statistical check 88.87/80.55/74.34%,
+  Krum 86.07/74.94/59.72%, verified aggregation 91.41/90.35/90.39%
+  (fresh seeds 180-182, simulated verification).
+- `studies/runtime_optimize_20261230/` — exact-equivalence runtime
+  optimisation: full+joint+LOCO at N=10/20/50 in 1.49/3.04/11.13 s
+  (2.2-3.1x within-session speedup, weight agreement 100%, accuracy
+  difference 0.0; absolute seconds are machine-state dependent).
+- Removal-compensation studies (all failed their preregistered gates;
+  non-IID removal loss remains unsolved and is reported honestly):
+  `studies/removal_solve_20261230/` (downweight/class reweight),
+  `studies/removal_imputation_20261230/` (class-mean imputation),
+  `studies/removal_perclass_20261231/` (per-class B weighting, oracle
+  also below hard removal), `studies/removal_lambda_logit_20261231/`
+  (lambda rescale + partial logit adjustment),
+  `studies/removal_fbc_20261231/` (feasibility-bounded compensation,
+  design note included), and `studies/removal_deepsearch_20261231/`
+  (literature review: removal cost is partly an information price).
 
 ## Headline numbers and where they come from
 
@@ -77,6 +100,11 @@ and `studies/floor_v6_coreval_20261229/`.
   `studies/pbss_confirmatory_20261228/`.
 - Exact-panel remedy 67.30% overall / 66.20% severe:
   `studies/exact_panel_remedy_20261229/`.
+- Runtime/memory at K=924, N=10 (exact 0.11 s / 97 MiB; full check
+  3.19 s / 202 MiB; +joint 5.08 s / 204 MiB; +joint+LOCO 4.80 s /
+  338 MiB): `studies/runtime_benchmark_20261229/`.
+- LOCO independence ablation (neutral pooled, failure mode recorded):
+  `studies/loco_independence_20261229/`.
 
 ## Settings
 
